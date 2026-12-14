@@ -1,0 +1,19 @@
+{
+ "when.title": "Gepland",
+ "when.intro": "Wat je later gedaan wilt hebben – één keer, elke werkdag om 7 uur of op de dagen die je kiest. Zeg ‘wat heb je gepland?’ om het te horen.",
+ "when.planned": "Hierna",
+ "when.planned_empty": "Nog niets. Zeg bijvoorbeeld ‘doe het licht in de keuken aan elke werkdag om half zeven’.",
+ "when.skip": "Sla de volgende over",
+ "when.skipped": "Overgeslagen.",
+ "when.cancel": "Annuleren",
+ "when.cancelled": "Geannuleerd.",
+ "when.add": "Iets plannen",
+ "when.utterance": "Wat en wanneer",
+ "when.utterance_hint": "Zoals je het zou zeggen – ‘vertel me het weer elke werkdag om 7 uur’.",
+ "when.add_button": "Plannen",
+ "when.settings": "Instellingen",
+ "when.show": "Toon de plannen op het scherm",
+ "when.show_hint": "En een korte melding als er een gedaan is.",
+ "when.say_before": "Zeg ‘Zoals gepland’ voordat het gebeurt",
+ "when.say_before_hint": "Anders gebeurt het gewoon, alsof je het net vroeg."
+}

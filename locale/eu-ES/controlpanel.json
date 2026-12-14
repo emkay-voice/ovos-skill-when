@@ -1,0 +1,19 @@
+{
+ "when.title": "Aurreikusita",
+ "when.intro": "Geroago egiteko eskatu duzuna – behin, astegunetan 7etan edo zuk aukeratutako egunetan. Esan «zer duzu aurreikusita?» entzuteko.",
+ "when.planned": "Hurrengoak",
+ "when.planned_empty": "Ezer ez oraindik. Esan adibidez «piztu sukaldeko argia astegunetan seiak eta erdietan».",
+ "when.skip": "Saltatu hurrengoa",
+ "when.skipped": "Saltatuta.",
+ "when.cancel": "Bertan behera utzi",
+ "when.cancelled": "Bertan behera.",
+ "when.add": "Zerbait aurreikusi",
+ "when.utterance": "Zer eta noiz",
+ "when.utterance_hint": "Esango zenukeen bezala – «esan eguraldia astegunetan 7etan».",
+ "when.add_button": "Aurreikusi",
+ "when.settings": "Ezarpenak",
+ "when.show": "Erakutsi planak pantailan",
+ "when.show_hint": "Eta mezu labur bat bat egin denean.",
+ "when.say_before": "Esan «Aurreikusi bezala» egin aurretik",
+ "when.say_before_hint": "Bestela besterik gabe egiten da, une horretan eskatu izan bazenu bezala."
+}

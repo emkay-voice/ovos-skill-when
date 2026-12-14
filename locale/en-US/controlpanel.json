@@ -1,0 +1,19 @@
+{
+ "when.title": "Planned",
+ "when.intro": "What you've asked to have done later – once, every weekday at 7, or on the days you choose. Say \"what have you planned?\" to hear it.",
+ "when.planned": "Coming up",
+ "when.planned_empty": "Nothing yet. Say for example \"turn on the light in the kitchen every weekday at 6:30\".",
+ "when.skip": "Skip the next one",
+ "when.skipped": "Skipped.",
+ "when.cancel": "Cancel",
+ "when.cancelled": "Cancelled.",
+ "when.add": "Plan something",
+ "when.utterance": "What and when",
+ "when.utterance_hint": "As you would say it – \"tell me the weather every weekday at 7\".",
+ "when.add_button": "Plan it",
+ "when.settings": "Settings",
+ "when.show": "Show the plans on the screen",
+ "when.show_hint": "And a short note when one has been done.",
+ "when.say_before": "Say \"As planned\" before doing it",
+ "when.say_before_hint": "Otherwise it is just done, as if you had asked right then."
+}

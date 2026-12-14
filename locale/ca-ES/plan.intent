@@ -1,0 +1,11 @@
+{command} (d'aquí a|en) {duration}
+(d'aquí a|en) {duration} {command}
+{command} a (les|la) {time}
+a (les|la) {time} {command}
+{command} (avui|aquest vespre|aquesta nit|demà|demà al matí) a (les|la) {time}
+(avui|aquest vespre|aquesta nit|demà|demà al matí) a (les|la) {time} {command}
+{command} el {day} a (les|la) {time}
+el {day} a (les|la) {time} {command}
+{command} (cada|tots els|totes les) {repeat}
+(cada|tots els|totes les) {repeat} {command}
+{command} a (dos quarts de|un quart de|tres quarts de) {time}

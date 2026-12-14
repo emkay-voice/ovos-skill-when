@@ -1,0 +1,11 @@
+{command} (en|dentro de) {duration}
+(en|dentro de) {duration} {command}
+{command} a (las|la) {time}
+a (las|la) {time} {command}
+{command} (hoy|esta noche|mañana|mañana por la mañana) a (las|la) {time}
+(hoy|esta noche|mañana|mañana por la mañana) a (las|la) {time} {command}
+{command} el {day} a (las|la) {time}
+el {day} a (las|la) {time} {command}
+{command} (cada|todos los|todas las) {repeat}
+(cada|todos los|todas las) {repeat} {command}
+{command} a las {time} y (media|cuarto)

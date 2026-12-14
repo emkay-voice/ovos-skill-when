@@ -1,0 +1,7 @@
+{"utterance": "acende a calefacción do coche dentro dunha hora", "lang": "gl-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "dime o tempo cada día laborable ás 7", "lang": "gl-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "pon a radio o sábado ás 9", "lang": "gl-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "que tes planificado", "lang": "gl-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "cancela a calefacción do coche", "lang": "gl-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent", "machine_generated": true}
+{"utterance": "sáltao mañá", "lang": "gl-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent", "machine_generated": true}
+{"utterance": "cancela todos os plans", "lang": "gl-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent", "machine_generated": true}

@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Aurreikusita",
+  "description": "Esan orain, egin geroago: eska dezakezun guztia, ordu bat barru, 7etan edo astegunetan – «piztu autoko berogailua ordu bat barru». Galdetu zer dagoen aurreikusita, ezeztatu, saltatu edo mugitu.",
+  "examples": [
+    "piztu autoko berogailua ordu bat barru",
+    "esan eguraldia astegunetan 7etan",
+    "jarri irratia larunbatean 9etan",
+    "zer duzu aurreikusita",
+    "ezeztatu autoko berogailua",
+    "saltatu hori bihar"
+  ],
+  "tags": [
+    "emkay",
+    "planak",
+    "geroago",
+    "errutinak"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

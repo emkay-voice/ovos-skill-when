@@ -1,0 +1,46 @@
+{
+ "say": {
+  "and": "et",
+  "every_day": "tous les jours à {time}",
+  "every_weekday": "tous les jours de semaine à {time}",
+  "every_weekend": "tous les week-ends à {time}",
+  "every_days": "chaque {days} à {time}",
+  "repeating": "régulièrement à {time}",
+  "today_at": "aujourd'hui à {time}",
+  "day_at": "{day} à {time}",
+  "planned": [
+   "D'accord – {when} : {command}.",
+   "C'est noté – {when} : {command}."
+  ],
+  "no_when": "Je n'ai pas compris quand.",
+  "no_what": "Que dois-je faire alors ?",
+  "need_time": "À quelle heure ? Dis-le avec une heure – par exemple tous les jours à 7 heures.",
+  "cant": "Je ne peux pas faire ça – ni plus tard : {command}.",
+  "doing": "Comme prévu : {command}.",
+  "missed": "J'étais éteint, alors j'ai manqué : {commands}.",
+  "nothing": "Rien n'est prévu.",
+  "item": "{when}: {command}",
+  "list_one": "Une chose est prévue. {items}.",
+  "list_many": "{count} choses sont prévues. {items}.",
+  "list_more": "Et {count} de plus – vois-les dans le panneau de contrôle.",
+  "which": "Lequel ? J'ai : {items}.",
+  "cancelled": "D'accord, annulé : {command}.",
+  "confirm_all": "Dois-je annuler les {count} projets ?",
+  "cancelled_all": "Tous les projets sont annulés.",
+  "kept": "D'accord, je les garde.",
+  "skipped": "D'accord – pas {when} : {command}.",
+  "moved": "Déplacé – {when} : {command}.",
+  "screen_title": "Prévu",
+  "screen_empty": "Rien de prévu",
+  "screen_done": "Comme prévu"
+ },
+ "words": {
+  "it": [
+   "le",
+   "la",
+   "ça",
+   "celui-là",
+   "celle-là"
+  ]
+ }
+}

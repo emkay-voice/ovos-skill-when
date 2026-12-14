@@ -1,0 +1,36 @@
+"""Writes test/end2end/golden_utterances_<lang>.jsonl from each language's
+skill.json examples (each example says which intent it starts) and the
+"cancel all" intent. Machine generated rows say so.
+
+    python tools/golden.py
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILL_ID = "ovos-skill-when.emkay-voice"
+# the examples, in order, per shape of the list in tools/texts.py / texts_more.py
+LONG = ["plan", "plan", "plan", "plan", "list", "cancel", "skip", "move"]
+SHORT = ["plan", "plan", "plan", "list", "cancel", "skip"]
+
+
+def main():
+    for folder in sorted((ROOT / "locale").iterdir()):
+        lang = folder.name
+        examples = json.loads((folder / "skill.json").read_text(encoding="utf-8"))["examples"]
+        labels = LONG if len(examples) == len(LONG) else SHORT
+        rows = [{"utterance": e.rstrip("?"), "lang": lang, "skill_id": SKILL_ID, "intent_label": f"{i}.intent"}
+                for e, i in zip(examples, labels)]
+        first = (folder / "cancel_all.intent").read_text(encoding="utf-8").splitlines()[0]
+        rows.append({"utterance": first, "lang": lang, "skill_id": SKILL_ID, "intent_label": "cancel_all.intent"})
+        if lang not in ("en-US", "da-DK"):
+            for row in rows:
+                row["machine_generated"] = True
+        out = ROOT / "test" / "end2end" / f"golden_utterances_{lang}.jsonl"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+        print(lang, len(rows))
+
+
+if __name__ == "__main__":
+    main()

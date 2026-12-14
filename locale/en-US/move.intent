@@ -1,0 +1,4 @@
+move {plan} to {when}
+change {plan} to {when}
+make {plan} {when} instead
+move it to {when}

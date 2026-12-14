@@ -1,0 +1,19 @@
+{
+ "when.title": "Planlagt",
+ "when.intro": "Det du har bedt om å få gjort senere – én gang, hver hverdag klokka 7 eller på de dagene du velger. Si «hva har du planlagt?» for å høre det.",
+ "when.planned": "Det neste",
+ "when.planned_empty": "Ingenting ennå. Si for eksempel «slå på lyset på kjøkkenet hver hverdag klokka halv sju».",
+ "when.skip": "Hopp over den neste",
+ "when.skipped": "Hoppet over.",
+ "when.cancel": "Avlys",
+ "when.cancelled": "Avlyst.",
+ "when.add": "Planlegg noe",
+ "when.utterance": "Hva og når",
+ "when.utterance_hint": "Som du ville sagt det – «fortell meg været hver hverdag klokka 7».",
+ "when.add_button": "Planlegg det",
+ "when.settings": "Innstillinger",
+ "when.show": "Vis planene på skjermen",
+ "when.show_hint": "Og en kort beskjed når en er gjort.",
+ "when.say_before": "Si «Som avtalt» før det gjøres",
+ "when.say_before_hint": "Ellers blir det bare gjort, som om du hadde spurt akkurat da."
+}

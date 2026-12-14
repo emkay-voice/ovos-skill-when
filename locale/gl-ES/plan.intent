@@ -1,0 +1,11 @@
+{command} (dentro de|dentro dunha|dentro dun|en) {duration}
+(dentro de|dentro dunha|dentro dun|en) {duration} {command}
+{command} (ás|á) {time}
+(ás|á) {time} {command}
+{command} (hoxe|esta noite|mañá|mañá pola mañá) (ás|á) {time}
+(hoxe|esta noite|mañá|mañá pola mañá) (ás|á) {time} {command}
+{command} o {day} (ás|á) {time}
+o {day} (ás|á) {time} {command}
+{command} (cada|todos os|todas as) {repeat}
+(cada|todos os|todas as) {repeat} {command}
+{command} ás {time} e (media|cuarto)

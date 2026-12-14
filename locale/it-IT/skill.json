@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "In programma",
+  "description": "Dillo adesso, fallo fare più tardi: tutto ciò che puoi chiedere, tra un'ora, alle 7 o ogni giorno feriale – «accendi il riscaldamento in macchina tra un'ora». Chiedi cosa è in programma, annullalo, saltalo o spostalo.",
+  "examples": [
+    "accendi il riscaldamento in macchina tra un'ora",
+    "dimmi il meteo ogni giorno feriale alle 7",
+    "metti la radio sabato alle 9",
+    "cosa hai in programma",
+    "annulla il riscaldamento in macchina",
+    "saltalo domani"
+  ],
+  "tags": [
+    "emkay",
+    "piani",
+    "più tardi",
+    "routine"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

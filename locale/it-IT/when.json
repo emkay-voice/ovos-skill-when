@@ -1,0 +1,46 @@
+{
+ "say": {
+  "and": "e",
+  "every_day": "ogni giorno alle {time}",
+  "every_weekday": "ogni giorno feriale alle {time}",
+  "every_weekend": "ogni fine settimana alle {time}",
+  "every_days": "ogni {days} alle {time}",
+  "repeating": "regolarmente alle {time}",
+  "today_at": "oggi alle {time}",
+  "day_at": "{day} alle {time}",
+  "planned": [
+   "Va bene – {when}: {command}.",
+   "Fatto – {when}: {command}."
+  ],
+  "no_when": "Non ho capito quando.",
+  "no_what": "Cosa devo fare allora?",
+  "need_time": "A che ora? Dillo con un orario – per esempio ogni giorno alle 7.",
+  "cant": "Non posso farlo – nemmeno più tardi: {command}.",
+  "doing": "Come previsto: {command}.",
+  "missed": "Ero spento, quindi ho perso: {commands}.",
+  "nothing": "Non c'è niente in programma.",
+  "item": "{when}: {command}",
+  "list_one": "C'è una cosa in programma. {items}.",
+  "list_many": "Ci sono {count} cose in programma. {items}.",
+  "list_more": "E altre {count} – guardale nel pannello di controllo.",
+  "which": "Quale? Ho: {items}.",
+  "cancelled": "Va bene, annullato: {command}.",
+  "confirm_all": "Annullo tutti i {count} piani?",
+  "cancelled_all": "Tutti i piani sono annullati.",
+  "kept": "Va bene, restano.",
+  "skipped": "Va bene – non {when}: {command}.",
+  "moved": "Spostato – {when}: {command}.",
+  "screen_title": "In programma",
+  "screen_empty": "Niente in programma",
+  "screen_done": "Come previsto"
+ },
+ "words": {
+  "it": [
+   "lo",
+   "la",
+   "quello",
+   "quella",
+   "questo"
+  ]
+ }
+}

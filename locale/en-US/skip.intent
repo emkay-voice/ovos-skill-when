@@ -1,0 +1,4 @@
+skip {plan}
+skip {plan} (tomorrow|today|next time)
+skip it (tomorrow|today|next time)
+not {plan} (tomorrow|today|next time)

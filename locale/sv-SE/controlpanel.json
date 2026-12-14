@@ -1,0 +1,19 @@
+{
+ "when.title": "Planerat",
+ "when.intro": "Det du har bett om att få gjort senare – en gång, varje vardag klockan 7 eller de dagar du väljer. Säg ”vad har du planerat?” för att höra det.",
+ "when.planned": "Det som kommer",
+ "when.planned_empty": "Inget än. Säg till exempel ”tänd lampan i köket varje vardag klockan halv sju”.",
+ "when.skip": "Hoppa över nästa",
+ "when.skipped": "Överhoppad.",
+ "when.cancel": "Ställ in",
+ "when.cancelled": "Inställt.",
+ "when.add": "Planera något",
+ "when.utterance": "Vad och när",
+ "when.utterance_hint": "Som du skulle säga det – ”berätta om vädret varje vardag klockan 7”.",
+ "when.add_button": "Planera det",
+ "when.settings": "Inställningar",
+ "when.show": "Visa planerna på skärmen",
+ "when.show_hint": "Och ett kort meddelande när en är gjord.",
+ "when.say_before": "Säg ”Som planerat” innan det görs",
+ "when.say_before_hint": "Annars görs det bara, som om du hade frågat just då."
+}

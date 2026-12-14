@@ -1,0 +1,4 @@
+sla {plan} over
+sla {plan} (morgen|vandaag|de volgende keer) over
+sla het (morgen|vandaag|de volgende keer) over
+niet {plan} (morgen|vandaag|de volgende keer)

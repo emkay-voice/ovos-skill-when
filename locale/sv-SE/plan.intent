@@ -1,0 +1,11 @@
+{command} om {duration}
+om {duration} {command}
+{command} (klockan|kl) {time}
+(klockan|kl) {time} {command}
+{command} (i dag|i kväll|i morgon|i morgon bitti) (klockan|kl) {time}
+(i dag|i kväll|i morgon|i morgon bitti) (klockan|kl) {time} {command}
+{command} på {day} (klockan|kl) {time}
+på {day} (klockan|kl) {time} {command}
+{command} (varje|var) {repeat}
+(varje|var) {repeat} {command}
+{command} (halv|kvart över|kvart i) {time}

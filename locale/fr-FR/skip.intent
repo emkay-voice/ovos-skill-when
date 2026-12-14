@@ -1,0 +1,4 @@
+saute {plan}
+saute {plan} (demain|aujourd'hui|la prochaine fois)
+saute-le (demain|aujourd'hui|la prochaine fois)
+pas {plan} (demain|aujourd'hui|la prochaine fois)

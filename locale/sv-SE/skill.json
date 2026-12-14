@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Planerat",
+  "description": "Säg det nu, få det gjort senare: allt du kan fråga om, om en timme, klockan 7 eller varje vardag – ”sätt på värmen i bilen om en timme”. Fråga vad som är planerat, ställ in, hoppa över eller flytta det.",
+  "examples": [
+    "sätt på värmen i bilen om en timme",
+    "berätta om vädret varje vardag klockan 7",
+    "spela radio på lördag klockan 9",
+    "vad har du planerat",
+    "ställ in värmen i bilen",
+    "hoppa över den i morgon"
+  ],
+  "tags": [
+    "emkay",
+    "planer",
+    "senare",
+    "rutiner"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

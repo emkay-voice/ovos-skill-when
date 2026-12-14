@@ -1,0 +1,7 @@
+{"utterance": "zet de verwarming in de auto aan over een uur", "lang": "nl-NL", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "vertel me het weer elke werkdag om 7 uur", "lang": "nl-NL", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "speel radio op zaterdag om 9 uur", "lang": "nl-NL", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "wat heb je gepland", "lang": "nl-NL", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "annuleer de verwarming in de auto", "lang": "nl-NL", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent", "machine_generated": true}
+{"utterance": "sla het morgen over", "lang": "nl-NL", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent", "machine_generated": true}
+{"utterance": "annuleer alle plannen", "lang": "nl-NL", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent", "machine_generated": true}

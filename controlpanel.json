@@ -1,0 +1,54 @@
+{
+ "controlpanel": 1,
+ "id": "when",
+ "title": "when.title",
+ "group": "home",
+ "groups": [
+  {
+   "id": "home",
+   "title": {
+    "key": "nav.group.home",
+    "label": "Home"
+   },
+   "order": 9,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.when.",
+ "blocks": [
+  {"type": "text", "text": "when.intro"},
+  {
+   "type": "list",
+   "heading": "when.planned",
+   "query": "ovos.when.plans",
+   "key": "id",
+   "title": "{title}",
+   "text": "{text}",
+   "meta": "{said}",
+   "empty": "when.planned_empty",
+   "refresh": 10,
+   "actions": [
+    {"label": "when.skip", "send": "ovos.when.skip", "done": "when.skipped"},
+    {"label": "when.cancel", "send": "ovos.when.cancel", "done": "when.cancelled"}
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "when.add",
+   "save": {"send": "ovos.when.add", "label": "when.add_button"},
+   "fields": [
+    {"name": "utterance", "label": "when.utterance", "type": "text", "hint": "when.utterance_hint"}
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "when.settings",
+   "save": {"settings": true},
+   "fields": [
+    {"name": "show", "label": "when.show", "type": "checkbox", "default": true, "hint": "when.show_hint"},
+    {"name": "say_before", "label": "when.say_before", "type": "checkbox", "default": false, "hint": "when.say_before_hint"}
+   ]
+  }
+ ]
+}

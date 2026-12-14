@@ -1,0 +1,9 @@
+{"utterance": "turn on the heat in the car in an hour", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "tell me the weather every weekday at 7", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "set the living room to 21 degrees at 8", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "play the radio on Saturday at 9", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "what have you planned", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent"}
+{"utterance": "cancel the heat in the car", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent"}
+{"utterance": "skip it tomorrow", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent"}
+{"utterance": "move it to half past eight", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "move.intent"}
+{"utterance": "cancel all plans", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent"}

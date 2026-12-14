@@ -1,0 +1,19 @@
+{
+ "when.title": "Previsto",
+ "when.intro": "O que pediches que se faga máis tarde – unha vez, cada día laborable ás 7 ou nos días que escollas. Di «que tes planificado?» para oílo.",
+ "when.planned": "Proximamente",
+ "when.planned_empty": "Nada aínda. Di por exemplo «acende a luz da cociña cada día laborable ás seis e media».",
+ "when.skip": "Saltar o seguinte",
+ "when.skipped": "Saltado.",
+ "when.cancel": "Cancelar",
+ "when.cancelled": "Cancelado.",
+ "when.add": "Planificar algo",
+ "when.utterance": "Que e cando",
+ "when.utterance_hint": "Como o dirías – «dime o tempo cada día laborable ás 7».",
+ "when.add_button": "Planificalo",
+ "when.settings": "Configuración",
+ "when.show": "Amosar os plans na pantalla",
+ "when.show_hint": "E unha mensaxe curta cando se faga un.",
+ "when.say_before": "Dicir «Como estaba previsto» antes de facelo",
+ "when.say_before_hint": "Se non, simplemente faise, como se o acabases de pedir."
+}

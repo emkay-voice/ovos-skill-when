@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Gepland",
+  "description": "Zeg het nu, laat het later doen: alles wat je kunt vragen, over een uur, om 7 uur of elke werkdag – ‘zet de verwarming in de auto aan over een uur’. Vraag wat er gepland is, annuleer, sla over of verplaats het.",
+  "examples": [
+    "zet de verwarming in de auto aan over een uur",
+    "vertel me het weer elke werkdag om 7 uur",
+    "speel radio op zaterdag om 9 uur",
+    "wat heb je gepland",
+    "annuleer de verwarming in de auto",
+    "sla het morgen over"
+  ],
+  "tags": [
+    "emkay",
+    "plannen",
+    "later",
+    "routines"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

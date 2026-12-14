@@ -1,0 +1,44 @@
+{
+ "say": {
+  "and": "eta",
+  "every_day": "egunero {time}etan",
+  "every_weekday": "astegunetan {time}etan",
+  "every_weekend": "asteburuetan {time}etan",
+  "every_days": "{days} {time}etan",
+  "repeating": "aldiro {time}etan",
+  "today_at": "gaur {time}etan",
+  "day_at": "{day} {time}etan",
+  "planned": [
+   "Ados – {when}: {command}.",
+   "Eginda – {when}: {command}."
+  ],
+  "no_when": "Ez dut ulertu noiz.",
+  "no_what": "Zer egin behar dut orduan?",
+  "need_time": "Zer ordutan? Esan ordu batekin – adibidez egunero 7etan.",
+  "cant": "Ezin dut hori egin – geroago ere ez: {command}.",
+  "doing": "Aurreikusi bezala: {command}.",
+  "missed": "Itzalita nengoen, beraz galdu dut: {commands}.",
+  "nothing": "Ez dago ezer aurreikusita.",
+  "item": "{when}: {command}",
+  "list_one": "Gauza bat dago aurreikusita. {items}.",
+  "list_many": "{count} gauza daude aurreikusita. {items}.",
+  "list_more": "Eta beste {count} – ikusi kontrol-panelean.",
+  "which": "Zein? Hauek ditut: {items}.",
+  "cancelled": "Ados, bertan behera: {command}.",
+  "confirm_all": "{count} planak bertan behera utziko ditut?",
+  "cancelled_all": "Plan guztiak bertan behera daude.",
+  "kept": "Ados, geratzen dira.",
+  "skipped": "Ados – ez {when}: {command}.",
+  "moved": "Aldatuta – {when}: {command}.",
+  "screen_title": "Aurreikusita",
+  "screen_empty": "Ezer ez aurreikusita",
+  "screen_done": "Aurreikusi bezala"
+ },
+ "words": {
+  "it": [
+   "hori",
+   "hau",
+   "hura"
+  ]
+ }
+}

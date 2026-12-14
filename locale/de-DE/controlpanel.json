@@ -1,0 +1,19 @@
+{
+ "when.title": "Geplant",
+ "when.intro": "Was du später erledigt haben möchtest – einmal, jeden Werktag um 7 oder an den Tagen, die du wählst. Sag „Was hast du geplant?“, um es zu hören.",
+ "when.planned": "Als Nächstes",
+ "when.planned_empty": "Noch nichts. Sag zum Beispiel „Schalte das Licht in der Küche jeden Werktag um halb sieben ein“.",
+ "when.skip": "Den nächsten überspringen",
+ "when.skipped": "Übersprungen.",
+ "when.cancel": "Absagen",
+ "when.cancelled": "Abgesagt.",
+ "when.add": "Etwas planen",
+ "when.utterance": "Was und wann",
+ "when.utterance_hint": "So, wie du es sagen würdest – „Sag mir das Wetter jeden Werktag um 7“.",
+ "when.add_button": "Planen",
+ "when.settings": "Einstellungen",
+ "when.show": "Die Pläne auf dem Bildschirm zeigen",
+ "when.show_hint": "Und eine kurze Meldung, wenn einer erledigt ist.",
+ "when.say_before": "„Wie geplant“ sagen, bevor es erledigt wird",
+ "when.say_before_hint": "Sonst wird es einfach erledigt, als hättest du gerade gefragt."
+}

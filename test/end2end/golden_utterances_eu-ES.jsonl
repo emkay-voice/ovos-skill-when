@@ -1,0 +1,7 @@
+{"utterance": "piztu autoko berogailua ordu bat barru", "lang": "eu-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "esan eguraldia astegunetan 7etan", "lang": "eu-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "jarri irratia larunbatean 9etan", "lang": "eu-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "zer duzu aurreikusita", "lang": "eu-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "ezeztatu autoko berogailua", "lang": "eu-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent", "machine_generated": true}
+{"utterance": "saltatu hori bihar", "lang": "eu-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent", "machine_generated": true}
+{"utterance": "ezeztatu plan guztiak", "lang": "eu-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent", "machine_generated": true}

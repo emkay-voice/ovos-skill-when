@@ -1,0 +1,13 @@
+{command} in {duration}
+in {duration} {command}
+{command} at {time}
+at {time} {command}
+{command} (today|tonight|tomorrow|tomorrow morning) at {time}
+(today|tonight|tomorrow|tomorrow morning) at {time} {command}
+{command} on {day} at {time}
+on {day} at {time} {command}
+{command} every {repeat}
+every {repeat} {command}
+{command} on (weekdays|weekends) at {time}
+on (weekdays|weekends) at {time} {command}
+{command} (half|quarter) (past|to) {time}

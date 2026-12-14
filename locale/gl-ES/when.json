@@ -1,0 +1,46 @@
+{
+ "say": {
+  "and": "e",
+  "every_day": "todos os días ás {time}",
+  "every_weekday": "todos os días laborables ás {time}",
+  "every_weekend": "todas as fins de semana ás {time}",
+  "every_days": "cada {days} ás {time}",
+  "repeating": "regularmente ás {time}",
+  "today_at": "hoxe ás {time}",
+  "day_at": "{day} ás {time}",
+  "planned": [
+   "Vale – {when}: {command}.",
+   "Feito – {when}: {command}."
+  ],
+  "no_when": "Non entendín cando.",
+  "no_what": "Que debo facer entón?",
+  "need_time": "A que hora? Dio cunha hora – por exemplo todos os días ás 7.",
+  "cant": "Non podo facer iso – tampouco máis tarde: {command}.",
+  "doing": "Como estaba previsto: {command}.",
+  "missed": "Estaba apagado, así que perdín: {commands}.",
+  "nothing": "Non hai nada previsto.",
+  "item": "{when}: {command}",
+  "list_one": "Hai unha cousa prevista. {items}.",
+  "list_many": "Hai {count} cousas previstas. {items}.",
+  "list_more": "E {count} máis – míraas no panel de control.",
+  "which": "Cal? Teño: {items}.",
+  "cancelled": "Vale, cancelado: {command}.",
+  "confirm_all": "Cancelo os {count} plans?",
+  "cancelled_all": "Todos os plans están cancelados.",
+  "kept": "Vale, quedan.",
+  "skipped": "Vale – non {when}: {command}.",
+  "moved": "Movido – {when}: {command}.",
+  "screen_title": "Previsto",
+  "screen_empty": "Nada previsto",
+  "screen_done": "Como estaba previsto"
+ },
+ "words": {
+  "it": [
+   "iso",
+   "o",
+   "a",
+   "ese",
+   "esa"
+  ]
+ }
+}

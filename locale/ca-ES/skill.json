@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Previst",
+  "description": "Digues-ho ara i que es faci més tard: tot el que pots demanar, d'aquí a una hora, a les 7 o cada dia feiner – «engega la calefacció del cotxe d'aquí a una hora». Pregunta què hi ha previst, cancel·la-ho, salta-ho o mou-ho.",
+  "examples": [
+    "engega la calefacció del cotxe d'aquí a una hora",
+    "digues-me el temps cada dia feiner a les 7",
+    "posa la ràdio dissabte a les 9",
+    "què has planificat",
+    "cancel·la la calefacció del cotxe",
+    "salta-ho demà"
+  ],
+  "tags": [
+    "emkay",
+    "plans",
+    "més tard",
+    "rutines"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

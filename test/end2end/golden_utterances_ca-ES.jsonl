@@ -1,0 +1,7 @@
+{"utterance": "engega la calefacció del cotxe d'aquí a una hora", "lang": "ca-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "digues-me el temps cada dia feiner a les 7", "lang": "ca-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "posa la ràdio dissabte a les 9", "lang": "ca-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "què has planificat", "lang": "ca-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "cancel·la la calefacció del cotxe", "lang": "ca-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent", "machine_generated": true}
+{"utterance": "salta-ho demà", "lang": "ca-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent", "machine_generated": true}
+{"utterance": "cancel·la tots els plans", "lang": "ca-ES", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent", "machine_generated": true}

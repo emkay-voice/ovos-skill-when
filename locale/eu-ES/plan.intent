@@ -1,0 +1,8 @@
+{command} {duration} barru
+{duration} barru {command}
+{command} (gaur|bihar|bihar goizean|gaur gauean) {time}
+(gaur|bihar|bihar goizean|gaur gauean) {time} {command}
+{command} (egunero|astegunetan|asteburuetan) {time}
+(egunero|astegunetan|asteburuetan) {time} {command}
+{command} (astelehenean|asteartean|asteazkenean|ostegunean|ostiralean|larunbatean|igandean) {time}
+{command} ordu (bat|bi|erdi) barru

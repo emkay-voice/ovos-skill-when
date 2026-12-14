@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Previsto",
+  "description": "Dío agora e que se faga máis tarde: todo o que podes pedir, dentro dunha hora, ás 7 ou cada día laborable – «acende a calefacción do coche dentro dunha hora». Pregunta que hai previsto, cancélao, sáltao ou móveo.",
+  "examples": [
+    "acende a calefacción do coche dentro dunha hora",
+    "dime o tempo cada día laborable ás 7",
+    "pon a radio o sábado ás 9",
+    "que tes planificado",
+    "cancela a calefacción do coche",
+    "sáltao mañá"
+  ],
+  "tags": [
+    "emkay",
+    "plans",
+    "máis tarde",
+    "rutinas"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

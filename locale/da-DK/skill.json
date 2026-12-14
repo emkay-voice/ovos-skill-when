@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Planlagt",
+  "description": "Sig det nu, få det gjort senere: alt, du kan spørge om, om en time, klokken 7 eller hver hverdag – »tænd for varmen i bilen om en time«. Spørg hvad der er planlagt, aflys, spring over eller flyt det.",
+  "examples": [
+    "tænd for varmen i bilen om en time",
+    "fortæl mig vejret hver hverdag klokken 7",
+    "sæt stuen til 21 grader klokken 8",
+    "spil radio på lørdag klokken 9",
+    "hvad har du planlagt?",
+    "aflys varmen i bilen",
+    "spring den over i morgen",
+    "flyt den til halv ni"
+  ],
+  "tags": [
+    "emkay",
+    "planer",
+    "senere",
+    "rutiner",
+    "smart home"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

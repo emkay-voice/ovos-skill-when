@@ -1,0 +1,9 @@
+{"utterance": "tænd for varmen i bilen om en time", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "fortæl mig vejret hver hverdag klokken 7", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "sæt stuen til 21 grader klokken 8", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "spil radio på lørdag klokken 9", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent"}
+{"utterance": "hvad har du planlagt", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent"}
+{"utterance": "aflys varmen i bilen", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent"}
+{"utterance": "spring den over i morgen", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent"}
+{"utterance": "flyt den til halv ni", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "move.intent"}
+{"utterance": "aflys alle planer", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent"}

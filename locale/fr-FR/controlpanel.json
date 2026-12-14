@@ -1,0 +1,19 @@
+{
+ "when.title": "Prévu",
+ "when.intro": "Ce que tu as demandé de faire plus tard – une fois, chaque jour de semaine à 7 heures ou les jours que tu choisis. Dis « qu'est-ce que tu as prévu ? » pour l'entendre.",
+ "when.planned": "À venir",
+ "when.planned_empty": "Rien pour l'instant. Dis par exemple « allume la lumière de la cuisine tous les jours de semaine à 6 h 30 ».",
+ "when.skip": "Sauter le prochain",
+ "when.skipped": "Sauté.",
+ "when.cancel": "Annuler",
+ "when.cancelled": "Annulé.",
+ "when.add": "Prévoir quelque chose",
+ "when.utterance": "Quoi et quand",
+ "when.utterance_hint": "Comme tu le dirais – « donne-moi la météo tous les jours de semaine à 7 heures ».",
+ "when.add_button": "Prévoir",
+ "when.settings": "Réglages",
+ "when.show": "Afficher les projets à l'écran",
+ "when.show_hint": "Et un court message quand l'un d'eux est fait.",
+ "when.say_before": "Dire « Comme prévu » avant de le faire",
+ "when.say_before_hint": "Sinon c'est simplement fait, comme si tu venais de le demander."
+}

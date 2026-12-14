@@ -1,0 +1,19 @@
+{
+ "when.title": "In programma",
+ "when.intro": "Ciò che hai chiesto di fare più tardi – una volta, ogni giorno feriale alle 7 o nei giorni che scegli. Di' «cosa hai in programma?» per sentirlo.",
+ "when.planned": "Prossimamente",
+ "when.planned_empty": "Ancora niente. Di' per esempio «accendi la luce in cucina ogni giorno feriale alle sei e mezza».",
+ "when.skip": "Salta il prossimo",
+ "when.skipped": "Saltato.",
+ "when.cancel": "Annulla",
+ "when.cancelled": "Annullato.",
+ "when.add": "Programma qualcosa",
+ "when.utterance": "Cosa e quando",
+ "when.utterance_hint": "Come lo diresti – «dimmi il meteo ogni giorno feriale alle 7».",
+ "when.add_button": "Programmalo",
+ "when.settings": "Impostazioni",
+ "when.show": "Mostra i piani sullo schermo",
+ "when.show_hint": "E un breve messaggio quando uno è stato fatto.",
+ "when.say_before": "Di' «Come previsto» prima di farlo",
+ "when.say_before_hint": "Altrimenti viene semplicemente fatto, come se l'avessi appena chiesto."
+}

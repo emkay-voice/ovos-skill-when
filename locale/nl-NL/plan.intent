@@ -1,0 +1,12 @@
+{command} over {duration}
+over {duration} {command}
+{command} om {time} uur
+om {time} uur {command}
+{command} om {time}
+{command} (vandaag|vanavond|morgen|morgenochtend) om {time}
+(vandaag|vanavond|morgen|morgenochtend) om {time} {command}
+{command} op {day} om {time}
+op {day} om {time} {command}
+{command} (elke|iedere|elk) {repeat}
+(elke|iedere|elk) {repeat} {command}
+{command} om (half|kwart over|kwart voor) {time}

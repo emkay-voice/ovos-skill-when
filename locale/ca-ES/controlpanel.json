@@ -1,0 +1,19 @@
+{
+ "when.title": "Previst",
+ "when.intro": "El que has demanat que es faci més tard – un cop, cada dia feiner a les 7 o els dies que triïs. Digues «què has planificat?» per sentir-ho.",
+ "when.planned": "Properament",
+ "when.planned_empty": "Res encara. Digues per exemple «encén el llum de la cuina cada dia feiner a dos quarts de set».",
+ "when.skip": "Salta el següent",
+ "when.skipped": "Saltat.",
+ "when.cancel": "Cancel·la",
+ "when.cancelled": "Cancel·lat.",
+ "when.add": "Planifica alguna cosa",
+ "when.utterance": "Què i quan",
+ "when.utterance_hint": "Com ho diries – «digues-me el temps cada dia feiner a les 7».",
+ "when.add_button": "Planifica-ho",
+ "when.settings": "Configuració",
+ "when.show": "Mostra els plans a la pantalla",
+ "when.show_hint": "I un missatge curt quan se n'hagi fet un.",
+ "when.say_before": "Digues «Com estava previst» abans de fer-ho",
+ "when.say_before_hint": "Si no, simplement es fa, com si ho acabessis de demanar."
+}

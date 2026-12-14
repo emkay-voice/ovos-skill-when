@@ -1,0 +1,45 @@
+{
+ "say": {
+  "and": "en",
+  "every_day": "elke dag om {time}",
+  "every_weekday": "elke werkdag om {time}",
+  "every_weekend": "elk weekend om {time}",
+  "every_days": "elke {days} om {time}",
+  "repeating": "regelmatig om {time}",
+  "today_at": "vandaag om {time}",
+  "day_at": "{day} om {time}",
+  "planned": [
+   "Oké – {when}: {command}.",
+   "Geregeld – {when}: {command}."
+  ],
+  "no_when": "Ik heb niet verstaan wanneer.",
+  "no_what": "Wat moet ik dan doen?",
+  "need_time": "Hoe laat? Zeg het met een tijd – bijvoorbeeld elke dag om 7 uur.",
+  "cant": "Dat kan ik niet – later ook niet: {command}.",
+  "doing": "Zoals gepland: {command}.",
+  "missed": "Ik stond uit, dus ik heb gemist: {commands}.",
+  "nothing": "Er is niets gepland.",
+  "item": "{when}: {command}",
+  "list_one": "Er is één ding gepland. {items}.",
+  "list_many": "Er zijn {count} dingen gepland. {items}.",
+  "list_more": "En nog {count} – bekijk ze in het bedieningspaneel.",
+  "which": "Welke? Ik heb: {items}.",
+  "cancelled": "Oké, geannuleerd: {command}.",
+  "confirm_all": "Zal ik alle {count} plannen annuleren?",
+  "cancelled_all": "Alle plannen zijn geannuleerd.",
+  "kept": "Oké, ze blijven.",
+  "skipped": "Oké – niet {when}: {command}.",
+  "moved": "Verplaatst – {when}: {command}.",
+  "screen_title": "Gepland",
+  "screen_empty": "Niets gepland",
+  "screen_done": "Zoals gepland"
+ },
+ "words": {
+  "it": [
+   "het",
+   "dat",
+   "die",
+   "deze"
+  ]
+ }
+}

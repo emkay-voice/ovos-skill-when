@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geplant",
+  "description": "Sag es jetzt, lass es später erledigen: alles, was du fragen kannst, in einer Stunde, um 7 oder jeden Werktag – „schalte die Heizung im Auto in einer Stunde ein“. Frag, was geplant ist, sag es ab, überspringe oder verschiebe es.",
+  "examples": [
+    "schalte die heizung im auto in einer stunde ein",
+    "sag mir das wetter jeden werktag um 7",
+    "spiel radio am samstag um 9",
+    "was hast du geplant",
+    "sag die heizung im auto ab",
+    "überspringe es morgen"
+  ],
+  "tags": [
+    "emkay",
+    "pläne",
+    "später",
+    "routinen"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

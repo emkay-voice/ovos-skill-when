@@ -1,0 +1,19 @@
+{
+ "when.title": "Planejado",
+ "when.intro": "O que você pediu para fazer mais tarde – uma vez, todos os dias úteis às 7 ou nos dias que você escolher. Diga “o que você planejou?” para ouvir.",
+ "when.planned": "A seguir",
+ "when.planned_empty": "Nada ainda. Diga por exemplo “acenda a luz da cozinha todos os dias úteis às seis e meia”.",
+ "when.skip": "Pular o próximo",
+ "when.skipped": "Pulado.",
+ "when.cancel": "Cancelar",
+ "when.cancelled": "Cancelado.",
+ "when.add": "Planejar algo",
+ "when.utterance": "O quê e quando",
+ "when.utterance_hint": "Do jeito que você diria – “me diga o tempo todos os dias úteis às 7”.",
+ "when.add_button": "Planejar",
+ "when.settings": "Configurações",
+ "when.show": "Mostrar os planos na tela",
+ "when.show_hint": "E uma mensagem curta quando um for feito.",
+ "when.say_before": "Dizer “Como combinado” antes de fazer",
+ "when.say_before_hint": "Senão é simplesmente feito, como se você tivesse acabado de pedir."
+}

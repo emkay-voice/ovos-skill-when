@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Planejado",
+  "description": "Diga agora, faça mais tarde: tudo o que você pode pedir, daqui a uma hora, às 7 ou todos os dias úteis – “ligue o aquecimento do carro daqui a uma hora”. Pergunte o que está planejado, cancele, pule ou mude.",
+  "examples": [
+    "ligue o aquecimento do carro daqui a uma hora",
+    "me diga o tempo todos os dias úteis às 7",
+    "toque o rádio no sábado às 9",
+    "o que você planejou",
+    "cancele o aquecimento do carro",
+    "pule isso amanhã"
+  ],
+  "tags": [
+    "emkay",
+    "planos",
+    "mais tarde",
+    "rotinas"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

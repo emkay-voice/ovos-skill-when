@@ -1,0 +1,4 @@
+salta {plan}
+omite {plan} (mañana|hoy|la próxima vez)
+sáltalo (mañana|hoy|la próxima vez)
+no {plan} (mañana|hoy|la próxima vez)

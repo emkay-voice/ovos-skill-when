@@ -1,0 +1,7 @@
+{"utterance": "allume le chauffage de la voiture dans une heure", "lang": "fr-FR", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "donne-moi la météo tous les jours de semaine à 7 heures", "lang": "fr-FR", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "mets la radio samedi à 9 heures", "lang": "fr-FR", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "qu'est-ce que tu as prévu", "lang": "fr-FR", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "annule le chauffage de la voiture", "lang": "fr-FR", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent", "machine_generated": true}
+{"utterance": "saute-le demain", "lang": "fr-FR", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent", "machine_generated": true}
+{"utterance": "annule tous les projets", "lang": "fr-FR", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent", "machine_generated": true}

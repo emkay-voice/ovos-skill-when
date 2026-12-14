@@ -1,0 +1,46 @@
+{
+ "say": {
+  "and": "e",
+  "every_day": "todos os dias às {time}",
+  "every_weekday": "todos os dias úteis às {time}",
+  "every_weekend": "todos os fins de semana às {time}",
+  "every_days": "todas as {days} às {time}",
+  "repeating": "regularmente às {time}",
+  "today_at": "hoje às {time}",
+  "day_at": "{day} às {time}",
+  "planned": [
+   "Certo – {when}: {command}.",
+   "Feito – {when}: {command}."
+  ],
+  "no_when": "Não entendi quando.",
+  "no_what": "O que eu devo fazer então?",
+  "need_time": "Que horas? Diga com um horário – por exemplo todos os dias às 7.",
+  "cant": "Não consigo fazer isso – nem mais tarde: {command}.",
+  "doing": "Como combinado: {command}.",
+  "missed": "Eu estava desligado, então perdi: {commands}.",
+  "nothing": "Não há nada planejado.",
+  "item": "{when}: {command}",
+  "list_one": "Há uma coisa planejada. {items}.",
+  "list_many": "Há {count} coisas planejadas. {items}.",
+  "list_more": "E mais {count} – veja no painel de controle.",
+  "which": "Qual? Eu tenho: {items}.",
+  "cancelled": "Certo, cancelado: {command}.",
+  "confirm_all": "Cancelo os {count} planos?",
+  "cancelled_all": "Todos os planos foram cancelados.",
+  "kept": "Certo, eles ficam.",
+  "skipped": "Certo – não {when}: {command}.",
+  "moved": "Mudado – {when}: {command}.",
+  "screen_title": "Planejado",
+  "screen_empty": "Nada planejado",
+  "screen_done": "Como combinado"
+ },
+ "words": {
+  "it": [
+   "isso",
+   "o",
+   "a",
+   "esse",
+   "essa"
+  ]
+ }
+}

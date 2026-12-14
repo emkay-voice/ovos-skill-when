@@ -1,0 +1,46 @@
+{
+ "say": {
+  "and": "and",
+  "every_day": "every day at {time}",
+  "every_weekday": "every weekday at {time}",
+  "every_weekend": "every weekend at {time}",
+  "every_days": "every {days} at {time}",
+  "repeating": "regularly at {time}",
+  "today_at": "today at {time}",
+  "day_at": "{day} at {time}",
+  "planned": [
+   "Okay – {when}: {command}.",
+   "Got it – {when}: {command}."
+  ],
+  "no_when": "I didn't catch when.",
+  "no_what": "What should I do then?",
+  "need_time": "At what time? Say it with a time – like every day at 7.",
+  "cant": "I can't do that – not later either: {command}.",
+  "doing": "As planned: {command}.",
+  "missed": "I was off, so I missed: {commands}.",
+  "nothing": "Nothing is planned.",
+  "item": "{when}: {command}",
+  "list_one": "One thing is planned. {items}.",
+  "list_many": "{count} things are planned. {items}.",
+  "list_more": "And {count} more – see them in the control panel.",
+  "which": "Which one? I have: {items}.",
+  "cancelled": "Okay, cancelled: {command}.",
+  "confirm_all": "Cancel all {count} plans?",
+  "cancelled_all": "All plans are cancelled.",
+  "kept": "Okay, I'll keep them.",
+  "skipped": "Okay – not {when}: {command}.",
+  "moved": "Moved – {when}: {command}.",
+  "screen_title": "Planned",
+  "screen_empty": "Nothing planned",
+  "screen_done": "As planned"
+ },
+ "words": {
+  "it": [
+   "it",
+   "that",
+   "this",
+   "them",
+   "that one"
+  ]
+ }
+}

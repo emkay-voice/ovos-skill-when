@@ -1,0 +1,46 @@
+{
+ "say": {
+  "and": "i",
+  "every_day": "cada dia a les {time}",
+  "every_weekday": "cada dia feiner a les {time}",
+  "every_weekend": "cada cap de setmana a les {time}",
+  "every_days": "cada {days} a les {time}",
+  "repeating": "regularment a les {time}",
+  "today_at": "avui a les {time}",
+  "day_at": "{day} a les {time}",
+  "planned": [
+   "D'acord – {when}: {command}.",
+   "Fet – {when}: {command}."
+  ],
+  "no_when": "No he entès quan.",
+  "no_what": "Què he de fer, doncs?",
+  "need_time": "A quina hora? Digues-ho amb una hora – per exemple cada dia a les 7.",
+  "cant": "No ho puc fer – tampoc més tard: {command}.",
+  "doing": "Com estava previst: {command}.",
+  "missed": "Estava apagat, així que m'he perdut: {commands}.",
+  "nothing": "No hi ha res previst.",
+  "item": "{when}: {command}",
+  "list_one": "Hi ha una cosa prevista. {items}.",
+  "list_many": "Hi ha {count} coses previstes. {items}.",
+  "list_more": "I {count} més – mira-les al tauler de control.",
+  "which": "Quin? Tinc: {items}.",
+  "cancelled": "D'acord, cancel·lat: {command}.",
+  "confirm_all": "Cancel·lo els {count} plans?",
+  "cancelled_all": "Tots els plans estan cancel·lats.",
+  "kept": "D'acord, es queden.",
+  "skipped": "D'acord – no {when}: {command}.",
+  "moved": "Mogut – {when}: {command}.",
+  "screen_title": "Previst",
+  "screen_empty": "Res previst",
+  "screen_done": "Com estava previst"
+ },
+ "words": {
+  "it": [
+   "això",
+   "ho",
+   "el",
+   "la",
+   "aquest"
+  ]
+ }
+}

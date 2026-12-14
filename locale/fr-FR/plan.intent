@@ -1,0 +1,11 @@
+{command} dans {duration}
+dans {duration} {command}
+{command} à {time}
+à {time} {command}
+{command} (aujourd'hui|ce soir|demain|demain matin) à {time}
+(aujourd'hui|ce soir|demain|demain matin) à {time} {command}
+{command} {day} à {time}
+{day} à {time} {command}
+{command} (chaque|tous les|toutes les) {repeat}
+(chaque|tous les|toutes les) {repeat} {command}
+{command} à {time} et (demie|quart)

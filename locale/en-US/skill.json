@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-when.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-when",
+  "package_name": "ovos-skill-when",
+  "pip_spec": "ovos-skill-when",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Planned",
+  "description": "Say it now, have it done later: anything you can ask, in an hour, at 7 or every weekday – \"turn on the heat in the car in an hour\". Ask what's planned, cancel, skip or move it.",
+  "examples": [
+    "turn on the heat in the car in an hour",
+    "tell me the weather every weekday at 7",
+    "set the living room to 21 degrees at 8",
+    "play the radio on Saturday at 9",
+    "what have you planned?",
+    "cancel the heat in the car",
+    "skip it tomorrow",
+    "move it to half past eight"
+  ],
+  "tags": [
+    "emkay",
+    "plans",
+    "later",
+    "routines",
+    "scheduling",
+    "smart home"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png"
+}

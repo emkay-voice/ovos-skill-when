@@ -1,0 +1,47 @@
+{
+ "say": {
+  "and": "og",
+  "every_day": "hver dag klokken {time}",
+  "every_weekday": "hver hverdag klokken {time}",
+  "every_weekend": "hver weekend klokken {time}",
+  "every_days": "hver {days} klokken {time}",
+  "repeating": "fast klokken {time}",
+  "today_at": "i dag klokken {time}",
+  "day_at": "{day} klokken {time}",
+  "planned": [
+   "Okay – {when}: {command}.",
+   "Klaret – {when}: {command}."
+  ],
+  "no_when": "Jeg fangede ikke hvornår.",
+  "no_what": "Hvad skal jeg så gøre?",
+  "need_time": "Hvad tid? Sig det med et klokkeslæt – fx hver dag klokken 7.",
+  "cant": "Det kan jeg ikke – heller ikke senere: {command}.",
+  "doing": "Som aftalt: {command}.",
+  "missed": "Jeg var slukket, så jeg nåede ikke: {commands}.",
+  "nothing": "Der er ikke noget planlagt.",
+  "item": "{when}: {command}",
+  "list_one": "Der er én ting planlagt. {items}.",
+  "list_many": "Der er {count} ting planlagt. {items}.",
+  "list_more": "Og {count} til – se dem i kontrolpanelet.",
+  "which": "Hvilken? Jeg har: {items}.",
+  "cancelled": "Okay, aflyst: {command}.",
+  "confirm_all": "Skal jeg aflyse alle {count} planer?",
+  "cancelled_all": "Alle planer er aflyst.",
+  "kept": "Okay, de bliver.",
+  "skipped": "Okay – ikke {when}: {command}.",
+  "moved": "Flyttet – {when}: {command}.",
+  "screen_title": "Planlagt",
+  "screen_empty": "Intet planlagt",
+  "screen_done": "Som aftalt"
+ },
+ "words": {
+  "it": [
+   "den",
+   "det",
+   "dem",
+   "denne",
+   "dette",
+   "den der"
+  ]
+ }
+}

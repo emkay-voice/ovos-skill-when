@@ -1,0 +1,11 @@
+{command} in {duration}
+in {duration} {command}
+{command} um {time}
+um {time} {command}
+{command} (heute|heute abend|morgen|morgen früh) um {time}
+(heute|heute abend|morgen|morgen früh) um {time} {command}
+{command} am {day} um {time}
+am {day} um {time} {command}
+{command} (jeden|jede|jedes) {repeat}
+(jeden|jede|jedes) {repeat} {command}
+{command} (um halb|um viertel nach|um viertel vor) {time}

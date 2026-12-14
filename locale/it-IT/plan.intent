@@ -1,0 +1,11 @@
+{command} (tra|fra) {duration}
+(tra|fra) {duration} {command}
+{command} (alle|all') {time}
+(alle|all') {time} {command}
+{command} (oggi|stasera|domani|domani mattina) alle {time}
+(oggi|stasera|domani|domani mattina) alle {time} {command}
+{command} {day} alle {time}
+{day} alle {time} {command}
+{command} (ogni|tutti i|tutte le) {repeat}
+(ogni|tutti i|tutte le) {repeat} {command}
+{command} alle {time} e (mezza|un quarto)

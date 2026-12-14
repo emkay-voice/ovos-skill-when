@@ -1,0 +1,45 @@
+{
+ "say": {
+  "and": "och",
+  "every_day": "varje dag klockan {time}",
+  "every_weekday": "varje vardag klockan {time}",
+  "every_weekend": "varje helg klockan {time}",
+  "every_days": "varje {days} klockan {time}",
+  "repeating": "regelbundet klockan {time}",
+  "today_at": "i dag klockan {time}",
+  "day_at": "{day} klockan {time}",
+  "planned": [
+   "Okej – {when}: {command}.",
+   "Klart – {when}: {command}."
+  ],
+  "no_when": "Jag uppfattade inte när.",
+  "no_what": "Vad ska jag göra då?",
+  "need_time": "Vilken tid? Säg det med ett klockslag – till exempel varje dag klockan 7.",
+  "cant": "Det kan jag inte – inte senare heller: {command}.",
+  "doing": "Som planerat: {command}.",
+  "missed": "Jag var avstängd, så jag missade: {commands}.",
+  "nothing": "Inget är planerat.",
+  "item": "{when}: {command}",
+  "list_one": "En sak är planerad. {items}.",
+  "list_many": "{count} saker är planerade. {items}.",
+  "list_more": "Och {count} till – se dem i kontrollpanelen.",
+  "which": "Vilken? Jag har: {items}.",
+  "cancelled": "Okej, inställt: {command}.",
+  "confirm_all": "Ska jag ställa in alla {count} planer?",
+  "cancelled_all": "Alla planer är inställda.",
+  "kept": "Okej, de får vara kvar.",
+  "skipped": "Okej – inte {when}: {command}.",
+  "moved": "Flyttat – {when}: {command}.",
+  "screen_title": "Planerat",
+  "screen_empty": "Inget planerat",
+  "screen_done": "Som planerat"
+ },
+ "words": {
+  "it": [
+   "den",
+   "det",
+   "dem",
+   "den där"
+  ]
+ }
+}

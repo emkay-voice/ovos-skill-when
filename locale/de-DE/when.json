@@ -1,0 +1,46 @@
+{
+ "say": {
+  "and": "und",
+  "every_day": "jeden Tag um {time}",
+  "every_weekday": "jeden Werktag um {time}",
+  "every_weekend": "jedes Wochenende um {time}",
+  "every_days": "jeden {days} um {time}",
+  "repeating": "regelmäßig um {time}",
+  "today_at": "heute um {time}",
+  "day_at": "{day} um {time}",
+  "planned": [
+   "Okay – {when}: {command}.",
+   "Erledigt – {when}: {command}."
+  ],
+  "no_when": "Ich habe nicht verstanden, wann.",
+  "no_what": "Was soll ich dann tun?",
+  "need_time": "Um wie viel Uhr? Sag es mit einer Uhrzeit – zum Beispiel jeden Tag um 7.",
+  "cant": "Das kann ich nicht – auch später nicht: {command}.",
+  "doing": "Wie geplant: {command}.",
+  "missed": "Ich war aus, deshalb habe ich verpasst: {commands}.",
+  "nothing": "Nichts ist geplant.",
+  "item": "{when}: {command}",
+  "list_one": "Eine Sache ist geplant. {items}.",
+  "list_many": "{count} Sachen sind geplant. {items}.",
+  "list_more": "Und {count} weitere – sieh sie dir im Kontrollzentrum an.",
+  "which": "Welchen? Ich habe: {items}.",
+  "cancelled": "Okay, abgesagt: {command}.",
+  "confirm_all": "Soll ich alle {count} Pläne absagen?",
+  "cancelled_all": "Alle Pläne sind abgesagt.",
+  "kept": "Okay, sie bleiben.",
+  "skipped": "Okay – nicht {when}: {command}.",
+  "moved": "Verschoben – {when}: {command}.",
+  "screen_title": "Geplant",
+  "screen_empty": "Nichts geplant",
+  "screen_done": "Wie geplant"
+ },
+ "words": {
+  "it": [
+   "es",
+   "das",
+   "den",
+   "die",
+   "ihn"
+  ]
+ }
+}

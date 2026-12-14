@@ -1,0 +1,7 @@
+{"utterance": "sätt på värmen i bilen om en timme", "lang": "sv-SE", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "berätta om vädret varje vardag klockan 7", "lang": "sv-SE", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "spela radio på lördag klockan 9", "lang": "sv-SE", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "plan.intent", "machine_generated": true}
+{"utterance": "vad har du planerat", "lang": "sv-SE", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "ställ in värmen i bilen", "lang": "sv-SE", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel.intent", "machine_generated": true}
+{"utterance": "hoppa över den i morgon", "lang": "sv-SE", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent", "machine_generated": true}
+{"utterance": "ställ in alla planer", "lang": "sv-SE", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent", "machine_generated": true}
