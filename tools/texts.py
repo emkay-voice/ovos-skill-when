@@ -251,6 +251,13 @@ def main():
         skill.update(texts_more.SKILL)
     except ImportError:
         pass
+    import texts_rules
+    for lang, (rule_say, rule_words, rule_intent) in texts_rules.RULES.items():
+        texts[lang] = {"say": {**texts[lang]["say"], **rule_say}, "words": {**texts[lang]["words"], **rule_words}}
+        intents[lang] = {**intents[lang], "rule": rule_intent}
+    import durations
+    for lang in intents:
+        intents[lang] = {**intents[lang], "plan": durations.expand(lang, intents[lang]["plan"])}
     for lang in texts:
         write(lang, texts[lang], intents[lang], yes_no[lang], panel.get(lang), skill.get(lang))
         print(lang)

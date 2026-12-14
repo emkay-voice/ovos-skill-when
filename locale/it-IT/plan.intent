@@ -1,5 +1,7 @@
-{command} (tra|fra) {duration}
-(tra|fra) {duration} {command}
+{command} (tra|fra) {n} (minuto|minuti|ora|ore)
+{command} (tra|fra) (un'ora|un minuto|mezz'ora|un quarto d'ora|un'ora e mezza)
+(tra|fra) {n} (minuto|minuti|ora|ore) {command}
+(tra|fra) (un'ora|un minuto|mezz'ora|un quarto d'ora|un'ora e mezza) {command}
 {command} (alle|all') {time}
 (alle|all') {time} {command}
 {command} (oggi|stasera|domani|domani mattina) alle {time}

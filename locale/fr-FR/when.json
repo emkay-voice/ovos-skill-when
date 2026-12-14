@@ -32,7 +32,12 @@
   "moved": "Déplacé – {when} : {command}.",
   "screen_title": "Prévu",
   "screen_empty": "Rien de prévu",
-  "screen_done": "Comme prévu"
+  "screen_done": "Comme prévu",
+  "rule_every": "chaque fois que {trigger}",
+  "rule_once": "la prochaine fois que {trigger}",
+  "no_source": "Je ne peux pas surveiller ça : {trigger}.",
+  "no_condition": "Je ne comprends pas cette partie : {condition}.",
+  "too_much": "C'est un peu trop pour moi – on le fait en blocs dans Emkay Blocks ?"
  },
  "words": {
   "it": [
@@ -41,6 +46,30 @@
    "ça",
    "celui-là",
    "celle-là"
+  ],
+  "when": [
+   "quand",
+   "dès que",
+   "lorsque",
+   "si"
+  ],
+  "then": [
+   "alors"
+  ],
+  "next_time": [
+   "la prochaine fois que",
+   "la prochaine fois qu'"
+  ],
+  "every_time": [
+   "chaque fois que",
+   "chaque fois qu'",
+   "à chaque fois que"
+  ],
+  "and": [
+   "et"
+  ],
+  "or": [
+   "ou"
   ]
  }
 }

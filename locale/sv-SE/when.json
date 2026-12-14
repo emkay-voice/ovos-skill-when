@@ -32,7 +32,12 @@
   "moved": "Flyttat – {when}: {command}.",
   "screen_title": "Planerat",
   "screen_empty": "Inget planerat",
-  "screen_done": "Som planerat"
+  "screen_done": "Som planerat",
+  "rule_every": "varje gång {trigger}",
+  "rule_once": "nästa gång {trigger}",
+  "no_source": "Det kan jag inte hålla koll på: {trigger}.",
+  "no_condition": "Den delen förstår jag inte: {condition}.",
+  "too_much": "Det blir lite mycket för mig – ska vi göra det som block i Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -40,6 +45,26 @@
    "det",
    "dem",
    "den där"
+  ],
+  "when": [
+   "när",
+   "så fort",
+   "om"
+  ],
+  "then": [
+   "så"
+  ],
+  "next_time": [
+   "nästa gång"
+  ],
+  "every_time": [
+   "varje gång"
+  ],
+  "and": [
+   "och"
+  ],
+  "or": [
+   "eller"
   ]
  }
 }

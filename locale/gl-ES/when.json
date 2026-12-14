@@ -32,7 +32,12 @@
   "moved": "Movido – {when}: {command}.",
   "screen_title": "Previsto",
   "screen_empty": "Nada previsto",
-  "screen_done": "Como estaba previsto"
+  "screen_done": "Como estaba previsto",
+  "rule_every": "cada vez que {trigger}",
+  "rule_once": "a próxima vez que {trigger}",
+  "no_source": "Non podo vixiar iso: {trigger}.",
+  "no_condition": "Non entendo esta parte: {condition}.",
+  "too_much": "Iso é un pouco demasiado para min – facémolo con bloques en Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -41,6 +46,26 @@
    "a",
    "ese",
    "esa"
+  ],
+  "when": [
+   "cando",
+   "en canto",
+   "se"
+  ],
+  "then": [
+   "entón"
+  ],
+  "next_time": [
+   "a próxima vez que"
+  ],
+  "every_time": [
+   "cada vez que"
+  ],
+  "and": [
+   "e"
+  ],
+  "or": [
+   "ou"
   ]
  }
 }

@@ -1,0 +1,5 @@
+quando {trigger} allora {command}
+{command} quando {trigger}
+appena {trigger} {command}
+(la prossima volta che|ogni volta che) {trigger}
+{command} (la prossima volta che|ogni volta che) {trigger}

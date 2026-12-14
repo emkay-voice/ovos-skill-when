@@ -1,0 +1,5 @@
+quan {trigger} llavors {command}
+{command} quan {trigger}
+tan aviat com {trigger} {command}
+(la propera vegada que|cada vegada que) {trigger}
+{command} (la propera vegada que|cada vegada que) {trigger}

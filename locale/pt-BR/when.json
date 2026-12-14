@@ -32,7 +32,12 @@
   "moved": "Mudado – {when}: {command}.",
   "screen_title": "Planejado",
   "screen_empty": "Nada planejado",
-  "screen_done": "Como combinado"
+  "screen_done": "Como combinado",
+  "rule_every": "sempre que {trigger}",
+  "rule_once": "da próxima vez que {trigger}",
+  "no_source": "Não consigo ficar de olho nisso: {trigger}.",
+  "no_condition": "Não entendo esta parte: {condition}.",
+  "too_much": "Isso é um pouco demais para mim – vamos fazer com blocos no Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -41,6 +46,27 @@
    "a",
    "esse",
    "essa"
+  ],
+  "when": [
+   "quando",
+   "assim que",
+   "se"
+  ],
+  "then": [
+   "então"
+  ],
+  "next_time": [
+   "da próxima vez que"
+  ],
+  "every_time": [
+   "sempre que",
+   "toda vez que"
+  ],
+  "and": [
+   "e"
+  ],
+  "or": [
+   "ou"
   ]
  }
 }

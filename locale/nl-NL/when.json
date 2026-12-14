@@ -32,7 +32,12 @@
   "moved": "Verplaatst – {when}: {command}.",
   "screen_title": "Gepland",
   "screen_empty": "Niets gepland",
-  "screen_done": "Zoals gepland"
+  "screen_done": "Zoals gepland",
+  "rule_every": "elke keer als {trigger}",
+  "rule_once": "de volgende keer als {trigger}",
+  "no_source": "Daar kan ik niet op letten: {trigger}.",
+  "no_condition": "Dit deel begrijp ik niet: {condition}.",
+  "too_much": "Dat wordt me wat te veel – zullen we het als blokken maken in Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -40,6 +45,28 @@
    "dat",
    "die",
    "deze"
+  ],
+  "when": [
+   "wanneer",
+   "als",
+   "zodra"
+  ],
+  "then": [
+   "dan"
+  ],
+  "next_time": [
+   "de volgende keer als",
+   "volgende keer"
+  ],
+  "every_time": [
+   "elke keer als",
+   "elke keer"
+  ],
+  "and": [
+   "en"
+  ],
+  "or": [
+   "of"
   ]
  }
 }

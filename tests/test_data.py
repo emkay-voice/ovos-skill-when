@@ -5,9 +5,9 @@ import re
 from conftest import LANGS, ROOT, load
 
 FIELD = re.compile(r"\{(\w+)\}")
-INTENTS = ["plan", "list", "cancel", "cancel_all", "skip", "move"]
+INTENTS = ["plan", "list", "cancel", "cancel_all", "skip", "move", "rule"]
 #: the slots the code reads from each intent
-SLOTS = {"plan": set(), "cancel": {"plan"}, "skip": {"plan"}, "move": {"when"}}
+SLOTS = {"plan": set(), "cancel": {"plan"}, "skip": {"plan"}, "move": {"when"}, "rule": {"trigger"}}
 
 
 def fields(value):
@@ -30,7 +30,8 @@ def test_every_language_has_every_text():
     for lang in LANGS:
         texts = load(ROOT / f"locale/{lang}/when.json")
         assert set(texts["say"]) == set(en["say"]), lang
-        assert texts["words"]["it"], lang
+        for key in ("it", "when", "then", "next_time", "every_time", "and", "or"):
+            assert texts["words"][key], (lang, key)
         for key, value in en["say"].items():
             want = fields(value)[0]
             assert all(f == want for f in fields(texts["say"][key])), (lang, key)

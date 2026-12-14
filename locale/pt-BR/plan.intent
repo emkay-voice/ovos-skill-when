@@ -1,5 +1,7 @@
-{command} (daqui a|em) {duration}
-(daqui a|em) {duration} {command}
+{command} (daqui a|em) {n} (minuto|minutos|hora|horas)
+{command} (daqui a|em) (uma hora|um minuto|meia hora|quinze minutos|uma hora e meia)
+(daqui a|em) {n} (minuto|minutos|hora|horas) {command}
+(daqui a|em) (uma hora|um minuto|meia hora|quinze minutos|uma hora e meia) {command}
 {command} (às|à) {time}
 (às|à) {time} {command}
 {command} (hoje|hoje à noite|amanhã|amanhã de manhã) (às|à) {time}

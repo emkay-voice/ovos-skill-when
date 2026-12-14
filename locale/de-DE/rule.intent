@@ -1,0 +1,5 @@
+wenn {trigger} dann {command}
+{command} wenn {trigger}
+sobald {trigger} {command}
+(nächstes mal|jedes mal) wenn {trigger}
+{command} (nächstes mal|jedes mal) wenn {trigger}

@@ -32,13 +32,38 @@
   "moved": "Aldatuta – {when}: {command}.",
   "screen_title": "Aurreikusita",
   "screen_empty": "Ezer ez aurreikusita",
-  "screen_done": "Aurreikusi bezala"
+  "screen_done": "Aurreikusi bezala",
+  "rule_every": "aldi bakoitzean: {trigger}",
+  "rule_once": "hurrengo aldian: {trigger}",
+  "no_source": "Ezin dut hori zaindu: {trigger}.",
+  "no_condition": "Zati hau ez dut ulertzen: {condition}.",
+  "too_much": "Hori gehiegi da niretzat – blokeekin egingo dugu Emkay Blocks-en?"
  },
  "words": {
   "it": [
    "hori",
    "hau",
    "hura"
+  ],
+  "when": [
+   "noiz",
+   "bezain laster"
+  ],
+  "then": [
+   "orduan"
+  ],
+  "next_time": [
+   "hurrengo aldian"
+  ],
+  "every_time": [
+   "aldi bakoitzean",
+   "beti"
+  ],
+  "and": [
+   "eta"
+  ],
+  "or": [
+   "edo"
   ]
  }
 }

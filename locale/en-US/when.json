@@ -32,7 +32,12 @@
   "moved": "Moved – {when}: {command}.",
   "screen_title": "Planned",
   "screen_empty": "Nothing planned",
-  "screen_done": "As planned"
+  "screen_done": "As planned",
+  "rule_every": "every time {trigger}",
+  "rule_once": "next time {trigger}",
+  "no_source": "I can't keep an eye on that: {trigger}.",
+  "no_condition": "I don't understand this part: {condition}.",
+  "too_much": "That's a bit much for me – shall we make it as blocks in Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -41,6 +46,28 @@
    "this",
    "them",
    "that one"
+  ],
+  "when": [
+   "whenever",
+   "when",
+   "as soon as",
+   "if"
+  ],
+  "then": [
+   "then"
+  ],
+  "next_time": [
+   "next time"
+  ],
+  "every_time": [
+   "every time",
+   "each time"
+  ],
+  "and": [
+   "and"
+  ],
+  "or": [
+   "or"
   ]
  }
 }

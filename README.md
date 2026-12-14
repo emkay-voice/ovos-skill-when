@@ -1,7 +1,8 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png' card_color='#355C7D' width='50' height='50' style='vertical-align:bottom'/> When
 
-> **Alpha** – the first version: plans in time work; rules for *when something
-> happens* come next ([#2](https://github.com/emkay-voice/ovos-skill-when/issues/2)).
+> **Alpha** – plans in time work. Rules for *when something happens* are in,
+> and wait for their sources: the home and the network scanner
+> ([#2](https://github.com/emkay-voice/ovos-skill-when/issues/2)).
 
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-when.svg)](https://pypi.org/project/ovos-skill-when/)
 
@@ -23,6 +24,10 @@ Say it now, have it done later. Anything the assistant can do when you ask, it c
 "skip it tomorrow"
 "move it to half past six"           just the next time – "I'm leaving earlier today"
 "cancel all plans"                   asks first
+
+"when the front door opens then turn on the light in the hallway"
+"next time Sofie comes home remind her to take the dog out"
+"when the front door opens and it's after 6 pm then turn on the light"
 ```
 
 What you ask for is checked when you say it: "I can't do that – not later either" comes now, not at 7. Alarms, timers and reminders keep their own time, so "set an alarm at 7" simply goes to them.
@@ -36,7 +41,18 @@ What you ask for is checked when you say it: "I can't do that – not later eith
 
 Plans are kept on the device and survive a restart. A run missed while the device was off is still done if it is less than a quarter of an hour late; otherwise you are told what was missed. Times are kept with OpenVoiceOS' event scheduler – in Emkay, too, which drives it in the browser.
 
-On Emkay Home the plans will run on the house, so they happen even when an Emkay's tab is closed ([emkay-home#88](https://github.com/emkay-voice/emkay-home/issues/88)). Next: rules for *when something happens* – "when Sofie comes home, remind her to take the dog out" ([#2](https://github.com/emkay-voice/ovos-skill-when/issues/2)).
+On Emkay Home the plans will run on the house, so they happen even when an Emkay's tab is closed ([emkay-home#88](https://github.com/emkay-voice/emkay-home/issues/88)).
+
+## When something happens
+
+For the small everyday things where an automation in Emkay Blocks or Home Assistant is simply too much: remind Sofie of something when she comes home, play a birthday song when Grandma arrives, turn on the hallway light when the door opens in the evening.
+
+- **One thing that happens**, **conditions joined with "and"**, **one action** – every time, or once ("next time").
+- **Time conditions** – "after 6 pm", "in the evening", "on weekdays" – are read here with chronologia.
+- **"Not" is no operator**: "the light is off", "nobody is home" are states their source understands.
+- **No "or", no brackets, no chains.** If Emkay can't read a rule back in one sentence, it says so and suggests Emkay Blocks.
+
+The skill knows no devices or people. A **source** – the home ([ovos-skill-home#5](https://github.com/emkay-voice/ovos-skill-home/issues/5)), the network scanner ([ovos-PHAL-plugin-network-scanner#2](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner/issues/2)) – understands its part of the sentence and watches it. Nothing is polled by the rules: the sources tell when something changes.
 
 ## Hearing and seeing what's planned
 
@@ -72,6 +88,19 @@ On the bus:
 - `message`: `{type, data}` – what to send at the time instead of the matched intent,
 - `describe`: what you will do, in the user's language ("turn on the heat in the car"),
 - `refuse`: why it can't be planned, said to the user instead.
+
+**Being a source.** To let rules watch something:
+
+| Message | Data | Answer |
+|---|---|---|
+| `ovos.when.trigger.parse` | `{token, lang, candidates: [text, …]}` | `ovos.when.trigger.parse.response {token, source, index, trigger, describe}` for the candidate you read ("Sofie comes home") |
+| `ovos.when.condition.parse` | `{token, lang, text}` | `ovos.when.condition.parse.response {token, text, source, condition, describe}` |
+| `ovos.when.watch` / `ovos.when.unwatch` | `{rule_id, source, trigger?}` | start or stop watching |
+| `ovos.when.triggered` | `{rule_id}` | send it when it happens – on the change, not the state |
+| `ovos.when.condition.check` | `{token, source, condition}` | `ovos.when.condition.check.response {token, ok}` |
+| `ovos.when.source.ready` | `{source}` | send it when you start, and you are told again what to watch |
+
+`trigger` and `condition` are yours: the skill keeps them and gives them back. Answer within a second and a half; a condition nobody answers for does not hold.
 
 ## Languages
 

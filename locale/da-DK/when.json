@@ -32,7 +32,12 @@
   "moved": "Flyttet – {when}: {command}.",
   "screen_title": "Planlagt",
   "screen_empty": "Intet planlagt",
-  "screen_done": "Som aftalt"
+  "screen_done": "Som aftalt",
+  "rule_every": "hver gang {trigger}",
+  "rule_once": "næste gang {trigger}",
+  "no_source": "Det kan jeg ikke holde øje med: {trigger}.",
+  "no_condition": "Den del forstår jeg ikke: {condition}.",
+  "too_much": "Det bliver lidt meget for mig – skal vi lave det som blokke i Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -42,6 +47,26 @@
    "denne",
    "dette",
    "den der"
+  ],
+  "when": [
+   "når",
+   "så snart",
+   "hvis"
+  ],
+  "then": [
+   "så"
+  ],
+  "next_time": [
+   "næste gang"
+  ],
+  "every_time": [
+   "hver gang"
+  ],
+  "and": [
+   "og"
+  ],
+  "or": [
+   "eller"
   ]
  }
 }

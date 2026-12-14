@@ -54,6 +54,7 @@ from ovos_workshop.skills import OVOSSkill
 
 from . import screen
 from .plans import GRACE, Plans, iso, next_run, parse, due_since
+from .rules_skill import RulesMixin
 from .understand import understand, short
 
 BUS = "ovos.when."
@@ -81,7 +82,7 @@ def words(text):
     return {w for w in WORD.findall((text or "").lower()) if len(w) > 1}
 
 
-class WhenSkill(OVOSSkill):
+class WhenSkill(RulesMixin, OVOSSkill):
 
     @classproperty
     def runtime_requirements(self):
@@ -106,6 +107,7 @@ class WhenSkill(OVOSSkill):
             self.add_event(BUS + msg_type, handler)
         self.add_event("intent.service.intent.reply", self.handle_probe_reply)
         self._catch_up()
+        self._init_rules()
 
     def _now(self):
         return datetime.now().replace(second=0, microsecond=0) if not hasattr(self, "_clock") else self._clock()
@@ -169,6 +171,13 @@ class WhenSkill(OVOSSkill):
             day = day if (at.date() - now.date()).days == 1 else nice_weekday(at, code).lower()
         return self._line("day_at", lang, day=day, time=clock)
 
+    def _forget(self, plan):
+        """Stop a plan or rule from running, and drop it."""
+        self.cancel_scheduled_event(f"run-{plan['id']}")
+        if plan["kind"] == "rule":
+            self._unwatch(plan)
+        self.plans.remove(plan["id"])
+
     def _what(self, plan):
         return plan.get("describe") or plan.get("command") or plan.get("said", "")
 
@@ -198,16 +207,21 @@ class WhenSkill(OVOSSkill):
             return self._fail(reply, "no_what", lang)
         if found["kind"] == "no_time":
             return self._fail(reply, "need_time", lang)
-        token = uuid.uuid4().hex[:10]
         plan = {"said": utterance, "command": found["command"], "lang": lang, "kind": found["kind"]}
         if found["kind"] == "once":
             plan["at"] = iso(found["at"])
         else:
             plan["rrule"] = found["rrule"]
+        self._probe(plan, message, reply)
+
+    def _probe(self, plan, message, reply):
+        """Ask the core who takes the command; the answer comes to
+        handle_probe_reply."""
+        token = uuid.uuid4().hex[:10]
         self._pending[token] = {"plan": plan, "message": message, "reply": reply, "stage": "probe"}
         context = self._context(message, ovos_when=token)
         self.bus.emit(Message("intent.service.intent.get",
-                              {"utterance": found["command"], "lang": lang, "exclude_pipeline": NOT_PROBED},
+                              {"utterance": plan["command"], "lang": plan["lang"], "exclude_pipeline": NOT_PROBED},
                               context))
         self._later(PROBE_WAIT, self._probe_timeout, {"token": token}, f"probe-{token}")
 
@@ -240,7 +254,7 @@ class WhenSkill(OVOSSkill):
             self._pending.pop(token, None)
             return self._fail(job["reply"], "cant", plan["lang"], command=plan["command"])
         skill_id = match.get("skill_id")
-        if skill_id in self._setting("time_owners"):
+        if skill_id in self._setting("time_owners") and plan["kind"] != "rule":
             # alarms, timers and reminders keep their own time
             self._pending.pop(token, None)
             return self._handover(plan["said"], job["message"], plan["lang"])
@@ -299,7 +313,7 @@ class WhenSkill(OVOSSkill):
         plan = self.plans.add(job["plan"])
         self._last_id = plan["id"]
         self._schedule(plan)
-        when = self._when_text(plan)
+        when = self._rule_text(plan, plan["lang"]) if plan["kind"] == "rule" else self._when_text(plan)
         if job["reply"] is not None:
             self.bus.emit(job["reply"].response({"ok": True, "plan": self._row(plan),
                                                  "text": self._line("planned", plan["lang"], when=when,
@@ -330,6 +344,9 @@ class WhenSkill(OVOSSkill):
         self.schedule_event(handler, datetime.now() + timedelta(seconds=seconds), data=data, name=name)
 
     def _schedule(self, plan, now=None):
+        if plan["kind"] == "rule":
+            self._watch(plan)
+            return None
         self.cancel_scheduled_event(f"run-{plan['id']}")
         when = next_run(plan, now or self._now())
         if when is None:
@@ -407,11 +424,15 @@ class WhenSkill(OVOSSkill):
     def handle_list_intent(self, message):
         lang = message.data.get("lang") or self.lang
         upcoming = self.plans.upcoming(self._now())
-        if not upcoming:
+        rules = self.plans.rules()
+        if not upcoming and not rules:
             self._say("nothing", lang)
             return
         items = [self._line("item", lang, when=self._when_text(p, lang=lang), command=self._what(p))
                  for _, p in upcoming[:5]]
+        items += [self._line("item", lang, when=self._rule_text(r, lang), command=self._what(r))
+                  for r in rules[:max(0, 5 - len(items))]]
+        upcoming = upcoming + [(None, r) for r in rules]
         key = "list_one" if len(upcoming) == 1 else "list_many"
         self._say(key, lang, count=len(upcoming), items=self._join(items, lang))
         if len(upcoming) > 5:
@@ -422,12 +443,20 @@ class WhenSkill(OVOSSkill):
 
     def handle_list(self, message):
         """ovos.when.list -> {plans: [...]} for other skills and the house."""
-        self.bus.emit(message.response({"plans": [self._row(p, w) for w, p in self.plans.upcoming(self._now())]}))
+        self.bus.emit(message.response({"plans": self._rows()}))
 
     def handle_panel_plans(self, message):
-        self.bus.emit(message.response({"items": [self._row(p, w) for w, p in self.plans.upcoming(self._now())]}))
+        self.bus.emit(message.response({"items": self._rows()}))
+
+    def _rows(self):
+        return [self._row(p, w) for w, p in self.plans.upcoming(self._now())] + \
+            [self._row(r) for r in self.plans.rules()]
 
     def _row(self, plan, when=None):
+        if plan["kind"] == "rule":
+            return {"id": plan["id"], "title": self._what(plan), "said": plan.get("said", ""),
+                    "text": self._rule_text(plan, plan.get("lang")), "next": None, "kind": "rule",
+                    "skill_id": plan.get("skill_id"), "rrule": None}
         when = when or next_run(plan, self._now())
         return {"id": plan["id"], "title": self._what(plan), "said": plan.get("said", ""),
                 "text": self._when_text(plan, lang=plan.get("lang"), speech=False) if when else "",
@@ -436,16 +465,16 @@ class WhenSkill(OVOSSkill):
 
     def _changed(self, show=False):
         upcoming = self.plans.upcoming(self._now())
-        self.bus.emit(Message(BUS + "changed", {"plans": [self._row(p, w) for w, p in upcoming]}))
+        self.bus.emit(Message(BUS + "changed", {"plans": self._rows()}))
         if show and self._setting("show"):
-            screen.show_plans(self, upcoming, self.lang)
+            screen.show_plans(self, upcoming + [(None, r) for r in self.plans.rules()], self.lang)
 
     # -- changing what's planned ------------------------------------------------
 
     def _find(self, said, lang):
         """The plan the user means: 'it' is the last one talked about; else the
         one whose words fit best. (plan, ambiguous)"""
-        upcoming = self.plans.upcoming(self._now())
+        upcoming = self.plans.upcoming(self._now()) + [(None, r) for r in self.plans.rules()]
         if not upcoming:
             return None, False
         said = (said or "").strip().lower()
@@ -456,8 +485,9 @@ class WhenSkill(OVOSSkill):
                 plan = upcoming[0][1]
             return plan, plan is None
         wanted = words(said)
-        scored = sorted(((len(wanted & words(self._what(p) + " " + p.get("command", ""))), w, p)
-                         for w, p in upcoming), key=lambda t: (-t[0], t[1]))
+        scored = sorted(((len(wanted & words(self._what(p) + " " + p.get("command", "") + " " +
+                                             (p.get("trigger") or {}).get("describe", ""))), i, p)
+                         for i, (w, p) in enumerate(upcoming)), key=lambda t: (-t[0], t[1]))
         if not scored or scored[0][0] == 0:
             return None, False
         if len(scored) > 1 and scored[1][0] == scored[0][0]:
@@ -477,8 +507,7 @@ class WhenSkill(OVOSSkill):
                 return self._which(lang)
             # not ours ("cancel the timer") – let the others have it
             return self._handover(message.data.get("utterance", ""), message, lang, intent="cancel.intent")
-        self.cancel_scheduled_event(f"run-{plan['id']}")
-        self.plans.remove(plan["id"])
+        self._forget(plan)
         self._say("cancelled", lang, command=self._what(plan))
         self._changed(show=True)
 
@@ -500,8 +529,8 @@ class WhenSkill(OVOSSkill):
         lang = self._confirm["lang"]
         if self.voc_match(utterance, "yes", lang=lang):
             self._confirm = None
-            for plan in self.plans.clear():
-                self.cancel_scheduled_event(f"run-{plan['id']}")
+            for plan in list(self.plans.items.values()):
+                self._forget(plan)
             self._say("cancelled_all", lang)
             self._changed(show=True)
             return True
@@ -551,9 +580,9 @@ class WhenSkill(OVOSSkill):
         self._changed(show=True)
 
     def handle_bus_cancel(self, message):
-        plan = self.plans.remove(message.data.get("id"))
+        plan = self.plans.get(message.data.get("id"))
         if plan:
-            self.cancel_scheduled_event(f"run-{plan['id']}")
+            self._forget(plan)
             self._changed()
         self.bus.emit(message.response({"ok": bool(plan)}))
 

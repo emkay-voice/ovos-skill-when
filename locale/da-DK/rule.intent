@@ -1,0 +1,6 @@
+når {trigger}
+{command} når {trigger}
+så snart {trigger}
+{command} så snart {trigger}
+(næste gang|hver gang) {trigger}
+{command} (næste gang|hver gang) {trigger}

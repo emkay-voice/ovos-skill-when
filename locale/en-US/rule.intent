@@ -1,0 +1,8 @@
+when {trigger} then {command}
+whenever {trigger} {command}
+{command} whenever {trigger}
+{command} when {trigger}
+{command} as soon as {trigger}
+(next time|every time) {trigger}
+{command} (next time|every time) {trigger}
+as soon as {trigger} then {command}

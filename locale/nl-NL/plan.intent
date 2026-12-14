@@ -1,5 +1,7 @@
-{command} over {duration}
-over {duration} {command}
+{command} over {n} (minuut|minuten|uur)
+{command} over (een uur|een minuut|een half uur|een kwartier|anderhalf uur)
+over {n} (minuut|minuten|uur) {command}
+over (een uur|een minuut|een half uur|een kwartier|anderhalf uur) {command}
 {command} om {time} uur
 om {time} uur {command}
 {command} om {time}

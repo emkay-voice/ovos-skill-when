@@ -1,5 +1,7 @@
-{command} in {duration}
-in {duration} {command}
+{command} in {n} (minute|minuten|stunde|stunden)
+{command} in (einer stunde|einer minute|einer halben stunde|einer viertelstunde|anderthalb stunden)
+in {n} (minute|minuten|stunde|stunden) {command}
+in (einer stunde|einer minute|einer halben stunde|einer viertelstunde|anderthalb stunden) {command}
 {command} um {time}
 um {time} {command}
 {command} (heute|heute abend|morgen|morgen früh) um {time}
@@ -9,3 +11,6 @@ am {day} um {time} {command}
 {command} (jeden|jede|jedes) {repeat}
 (jeden|jede|jedes) {repeat} {command}
 {command} (um halb|um viertel nach|um viertel vor) {time}
+{command} in {n} (minute|minuten|stunde|stunden) (ein|aus|an|ab|auf|zu)
+{command} in (einer stunde|einer minute|einer halben stunde|einer viertelstunde|anderthalb stunden) (ein|aus|an|ab|auf|zu)
+{command} um {time} (ein|aus|an|ab|auf|zu)

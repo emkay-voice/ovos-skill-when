@@ -1,0 +1,5 @@
+när {trigger}
+{command} när {trigger}
+så fort {trigger}
+(nästa gång|varje gång) {trigger}
+{command} (nästa gång|varje gång) {trigger}

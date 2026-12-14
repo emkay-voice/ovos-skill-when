@@ -1,5 +1,7 @@
-{command} dans {duration}
-dans {duration} {command}
+{command} dans {n} (minute|minutes|heure|heures)
+{command} dans (une heure|une minute|une demi-heure|un quart d'heure|une heure et demie)
+dans {n} (minute|minutes|heure|heures) {command}
+dans (une heure|une minute|une demi-heure|un quart d'heure|une heure et demie) {command}
 {command} à {time}
 à {time} {command}
 {command} (aujourd'hui|ce soir|demain|demain matin) à {time}

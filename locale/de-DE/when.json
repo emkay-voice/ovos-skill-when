@@ -32,7 +32,12 @@
   "moved": "Verschoben – {when}: {command}.",
   "screen_title": "Geplant",
   "screen_empty": "Nichts geplant",
-  "screen_done": "Wie geplant"
+  "screen_done": "Wie geplant",
+  "rule_every": "jedes Mal, wenn {trigger}",
+  "rule_once": "nächstes Mal, wenn {trigger}",
+  "no_source": "Darauf kann ich nicht achten: {trigger}.",
+  "no_condition": "Diesen Teil verstehe ich nicht: {condition}.",
+  "too_much": "Das wird mir etwas zu viel – sollen wir es als Blöcke in Emkay Blocks bauen?"
  },
  "words": {
   "it": [
@@ -41,6 +46,28 @@
    "den",
    "die",
    "ihn"
+  ],
+  "when": [
+   "wenn",
+   "sobald",
+   "falls"
+  ],
+  "then": [
+   "dann"
+  ],
+  "next_time": [
+   "nächstes mal wenn",
+   "nächstes mal"
+  ],
+  "every_time": [
+   "jedes mal wenn",
+   "jedes mal"
+  ],
+  "and": [
+   "und"
+  ],
+  "or": [
+   "oder"
   ]
  }
 }

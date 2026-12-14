@@ -32,7 +32,12 @@
   "moved": "Spostato – {when}: {command}.",
   "screen_title": "In programma",
   "screen_empty": "Niente in programma",
-  "screen_done": "Come previsto"
+  "screen_done": "Come previsto",
+  "rule_every": "ogni volta che {trigger}",
+  "rule_once": "la prossima volta che {trigger}",
+  "no_source": "Non posso tenerlo d'occhio: {trigger}.",
+  "no_condition": "Questa parte non la capisco: {condition}.",
+  "too_much": "È un po' troppo per me – lo facciamo con i blocchi in Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -41,6 +46,26 @@
    "quello",
    "quella",
    "questo"
+  ],
+  "when": [
+   "quando",
+   "appena",
+   "se"
+  ],
+  "then": [
+   "allora"
+  ],
+  "next_time": [
+   "la prossima volta che"
+  ],
+  "every_time": [
+   "ogni volta che"
+  ],
+  "and": [
+   "e"
+  ],
+  "or": [
+   "o"
   ]
  }
 }

@@ -1,5 +1,7 @@
-{command} in {duration}
-in {duration} {command}
+{command} in {n} (minute|minutes|hour|hours)
+{command} in (an hour|a minute|half an hour|a quarter of an hour|an hour and a half)
+in {n} (minute|minutes|hour|hours) {command}
+in (an hour|a minute|half an hour|a quarter of an hour|an hour and a half) {command}
 {command} at {time}
 at {time} {command}
 {command} (today|tonight|tomorrow|tomorrow morning) at {time}

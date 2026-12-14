@@ -1,5 +1,7 @@
-{command} om {duration}
-om {duration} {command}
+{command} om {n} (minut|minuter|timme|timmar)
+{command} om (en timme|en minut|en halvtimme|en kvart|en och en halv timme)
+om {n} (minut|minuter|timme|timmar) {command}
+om (en timme|en minut|en halvtimme|en kvart|en och en halv timme) {command}
 {command} (klockan|kl) {time}
 (klockan|kl) {time} {command}
 {command} (i dag|i kväll|i morgon|i morgon bitti) (klockan|kl) {time}

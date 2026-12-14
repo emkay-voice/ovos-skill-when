@@ -32,7 +32,12 @@
   "moved": "Mogut – {when}: {command}.",
   "screen_title": "Previst",
   "screen_empty": "Res previst",
-  "screen_done": "Com estava previst"
+  "screen_done": "Com estava previst",
+  "rule_every": "cada vegada que {trigger}",
+  "rule_once": "la propera vegada que {trigger}",
+  "no_source": "No puc vigilar això: {trigger}.",
+  "no_condition": "No entenc aquesta part: {condition}.",
+  "too_much": "Això és una mica massa per a mi – ho fem amb blocs a Emkay Blocks?"
  },
  "words": {
   "it": [
@@ -41,6 +46,26 @@
    "el",
    "la",
    "aquest"
+  ],
+  "when": [
+   "quan",
+   "tan aviat com",
+   "si"
+  ],
+  "then": [
+   "llavors"
+  ],
+  "next_time": [
+   "la propera vegada que"
+  ],
+  "every_time": [
+   "cada vegada que"
+  ],
+  "and": [
+   "i"
+  ],
+  "or": [
+   "o"
   ]
  }
 }

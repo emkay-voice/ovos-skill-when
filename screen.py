@@ -82,6 +82,7 @@ def _show(skill, svg, title):
 
 def show_plans(skill, upcoming, lang):
     rows = [(when.strftime("%H:%M"), skill._when_text(plan, lang=lang, speech=False), skill._what(plan))
+            if when is not None else ("⚡", skill._rule_text(plan, lang), skill._what(plan))
             for when, plan in upcoming]
     title = skill._line("screen_title", lang)
     _show(skill, plans_svg(rows, title, skill._line("screen_empty", lang)), title)

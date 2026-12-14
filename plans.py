@@ -21,7 +21,7 @@ it is:
     said       the whole sentence, as it was said
     command    the part that is done ("turn on the heat in the car")
     lang       the language it was said in
-    kind       "once" or "repeat"
+    kind       "once", "repeat" or "rule" (when something happens)
     at         once: when (ISO, local time)
     rrule      repeat: an RFC 5545 rule with the clock in it (chronologia)
     skip       repeat: runs that are left out (ISO), "skip it tomorrow"
@@ -34,6 +34,10 @@ it is:
     describe   what the skill said it will do, when it prepared it
     last       repeat: the last run (ISO)
     created    when it was made (ISO)
+    trigger    rule: {"source", "trigger", "describe"} – what happens
+    conditions rule: [{"kind": "time", …} | {"kind": "source", "source",
+               "condition", "describe"}] – all must hold ("and")
+    once       rule: True for "next time" – gone after it has run
 
 Times are naive local datetimes, as the user says them.
 """
@@ -72,7 +76,10 @@ def occurrences_after(rrule: str, after: datetime, count: int = 8):
 
 
 def next_run(plan: dict, after: datetime):
-    """When the plan runs next, strictly after `after` – or None."""
+    """When the plan runs next, strictly after `after` – or None (a rule
+    runs when something happens, not at a time)."""
+    if plan["kind"] == "rule":
+        return None
     if plan["kind"] == "once":
         at = parse(plan["at"])
         return at if at > after else None
@@ -96,6 +103,8 @@ def next_run(plan: dict, after: datetime):
 def due_since(plan: dict, since: datetime, now: datetime):
     """The run that should have happened after `since` and by `now` – the
     newest one – or None."""
+    if plan["kind"] == "rule":
+        return None
     if plan["kind"] == "once":
         at = parse(plan["at"])
         return at if since < at <= now else None
@@ -176,6 +185,10 @@ class Plans:
                 out.append((when, plan))
         out.sort(key=lambda pair: pair[0])
         return out
+
+    def rules(self):
+        """The rules (when something happens), oldest first."""
+        return sorted((p for p in self.items.values() if p["kind"] == "rule"), key=lambda p: p.get("created", ""))
 
     # -- changing one run -----------------------------------------------------
 
