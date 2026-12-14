@@ -255,7 +255,11 @@ class RulesMixin:
         loc = getattr(self, "location", None) or {}
         coord = loc.get("coordinate") or {}
         lat, lon = coord.get("latitude"), coord.get("longitude")
-        return (float(lat), float(lon)) if lat is not None and lon is not None else None
+        if lat is None or lon is None:
+            return None
+        if sun.is_default_place(float(lat), float(lon), datetime.now().astimezone().utcoffset()):
+            return None
+        return float(lat), float(lon)
 
     def _duration(self, text, lang):
         """Seconds for "half an hour" – only when that's all the text is."""

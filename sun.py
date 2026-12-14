@@ -37,6 +37,19 @@ HORIZON = {"sunrise": -0.833, "sunset": -0.833, "dawn": -6.0, "dusk": -6.0}
 RISING = {"sunrise": True, "dawn": True, "sunset": False, "dusk": False}
 
 
+#: OVOS' shipped location (Lawrence, Kansas) – what a device has that was never told where it is
+DEFAULT_PLACE = (38.971669, -95.23525)
+
+
+def is_default_place(lat: float, lon: float, utcoffset) -> bool:
+    """OVOS' default location on a device whose clock isn't in Kansas: not set.
+    (Someone in Lawrence keeps their sunsets – their clock is on Central time.)"""
+    if (round(lat, 4), round(lon, 4)) != (round(DEFAULT_PLACE[0], 4), round(DEFAULT_PLACE[1], 4)):
+        return False
+    hours = utcoffset.total_seconds() / 3600 if utcoffset is not None else 0
+    return hours not in (-6.0, -5.0)
+
+
 def _sin(d):
     return math.sin(math.radians(d))
 

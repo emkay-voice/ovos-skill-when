@@ -132,3 +132,10 @@ def test_an_hour_before_sunrise_is_not_a_plan_in_an_hour(skill):
     skill.handle_plan(Message("plan.intent", {"utterance": "tænd lyset en halv time før solopgang", "lang": "da-DK"}))
     ask = sent(skill, "ovos.when.trigger.parse")[-1]
     assert "en halv time før solopgang" in ask.data["candidates"]
+
+
+def test_ovos_default_location_is_not_a_place():
+    from datetime import timedelta
+    assert sun.is_default_place(38.971669, -95.23525, timedelta(hours=1))         # a Danish clock: never set
+    assert not sun.is_default_place(38.971669, -95.23525, timedelta(hours=-6))    # really in Kansas
+    assert not sun.is_default_place(*CPH, timedelta(hours=1))
