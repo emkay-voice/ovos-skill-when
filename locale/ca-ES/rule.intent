@@ -5,3 +5,27 @@ tan aviat com {trigger} {command}
 {command} (la propera vegada que|cada vegada que) {trigger}
 (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) (abans de) {trigger} llavors {command}
 {command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) (abans de) {trigger}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans de la posta de sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans de la posta de sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans de la posta de sol
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans que es pongui el sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans que es pongui el sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans que es pongui el sol
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després de la posta de sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després de la posta de sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després de la posta de sol
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després que es pongui el sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després que es pongui el sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després que es pongui el sol
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans de la sortida del sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans de la sortida del sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans de la sortida del sol
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans que surti el sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans que surti el sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) abans que surti el sol
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després de la sortida del sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després de la sortida del sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després de la sortida del sol
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després que surti el sol llavors {command}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després que surti el sol {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) després que surti el sol

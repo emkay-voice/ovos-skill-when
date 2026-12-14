@@ -44,7 +44,8 @@
   "remind_of": "Kom ihåg: {what}.",
   "remind_of_named": "{name} – kom ihåg: {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name} – {what}."
+  "tell_that_named": "{name} – {what}.",
+  "no_place": "Jag vet inte var jag är, så jag kan inte veta när solen går ner. Ställ in platsen i inställningarna först."
  },
  "words": {
   "it": [
@@ -113,6 +114,68 @@
    "{n} minuter",
    "{n} timmar",
    "{n} dagar"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "solen går ner",
+     "solnedgången",
+     "solnedgång",
+     "det är solnedgång"
+    ],
+    "sunrise": [
+     "solen går upp",
+     "soluppgången",
+     "soluppgång",
+     "det är soluppgång"
+    ],
+    "dusk": [
+     "det blir mörkt",
+     "det börjar bli mörkt",
+     "mörkret faller"
+    ],
+    "dawn": [
+     "det blir ljust",
+     "det börjar bli ljust",
+     "det ljusnar"
+    ],
+    "before_sunset": [
+     "{d} före solnedgången",
+     "{d} före solnedgång",
+     "{d} innan solen går ner"
+    ],
+    "after_sunset": [
+     "{d} efter solnedgången",
+     "{d} efter solnedgång",
+     "{d} efter att solen gått ner"
+    ],
+    "before_sunrise": [
+     "{d} före soluppgången",
+     "{d} före soluppgång",
+     "{d} innan solen går upp"
+    ],
+    "after_sunrise": [
+     "{d} efter soluppgången",
+     "{d} efter soluppgång",
+     "{d} efter att solen gått upp"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "det är mörkt",
+     "det är mörkt ute",
+     "det är natt"
+    ],
+    "light": [
+     "det är ljust",
+     "det är ljust ute",
+     "det är dag"
+    ]
+   },
+   "examples": [
+    "när solen går ner",
+    "en halvtimme före soluppgången"
+   ]
+  }
  }
 }

@@ -5,3 +5,27 @@ dès que {trigger} {command}
 {command} (la prochaine fois que|chaque fois que) {trigger}
 (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) (avant) {trigger} alors {command}
 {command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) (avant) {trigger}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant le coucher du soleil alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant le coucher du soleil {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant le coucher du soleil
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant que le soleil se couche alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant que le soleil se couche {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant que le soleil se couche
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après le coucher du soleil alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après le coucher du soleil {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après le coucher du soleil
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après que le soleil s'est couché alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après que le soleil s'est couché {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après que le soleil s'est couché
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant le lever du soleil alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant le lever du soleil {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant le lever du soleil
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant que le soleil se lève alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant que le soleil se lève {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) avant que le soleil se lève
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après le lever du soleil alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après le lever du soleil {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après le lever du soleil
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après que le soleil s'est levé alors {command}
+(la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après que le soleil s'est levé {command}
+{command} (la veille|le soir|le jour|le matin|une heure|une demi-heure|un quart d'heure|{n} minutes|{n} heures|{n} jours) après que le soleil s'est levé

@@ -7,4 +7,5 @@
 {"utterance": "skip it tomorrow", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent"}
 {"utterance": "move it to half past eight", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "move.intent"}
 {"utterance": "when the front door opens then turn on the light in the hallway", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "rule.intent"}
+{"utterance": "half an hour after sunset turn on the light in the living room", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "rule.intent"}
 {"utterance": "cancel all plans", "lang": "en-US", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent"}

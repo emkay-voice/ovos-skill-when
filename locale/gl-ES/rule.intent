@@ -5,3 +5,27 @@ en canto {trigger} {command}
 {command} (a próxima vez que|cada vez que) {trigger}
 (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger} entón {command}
 {command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes do solpor entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes do solpor {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes do solpor
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que se poña o sol entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que se poña o sol {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que se poña o sol
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois do solpor entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois do solpor {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois do solpor
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois de que se poña o sol entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois de que se poña o sol {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois de que se poña o sol
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes do amencer entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes do amencer {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes do amencer
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que saia o sol entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que saia o sol {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que saia o sol
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois do amencer entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois do amencer {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois do amencer
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois de que saia o sol entón {command}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois de que saia o sol {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) despois de que saia o sol

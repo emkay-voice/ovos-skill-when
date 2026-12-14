@@ -44,7 +44,8 @@
   "remind_of": "Recorda: {what}.",
   "remind_of_named": "{name}, recorda: {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "No sé on soc, així que no sé quan es pon el sol. Posa primer la ubicació a la configuració."
  },
  "words": {
   "it": [
@@ -114,6 +115,60 @@
    "{n} minuts",
    "{n} hores",
    "{n} dies"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "es pon el sol",
+     "el sol es pon",
+     "és la posta de sol"
+    ],
+    "sunrise": [
+     "surt el sol",
+     "el sol surt",
+     "és la sortida del sol"
+    ],
+    "dusk": [
+     "es fa fosc",
+     "comença a fer-se fosc"
+    ],
+    "dawn": [
+     "es fa clar",
+     "comença a clarejar"
+    ],
+    "before_sunset": [
+     "{d} abans de la posta de sol",
+     "{d} abans que es pongui el sol"
+    ],
+    "after_sunset": [
+     "{d} després de la posta de sol",
+     "{d} després que es pongui el sol"
+    ],
+    "before_sunrise": [
+     "{d} abans de la sortida del sol",
+     "{d} abans que surti el sol"
+    ],
+    "after_sunrise": [
+     "{d} després de la sortida del sol",
+     "{d} després que surti el sol"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "és fosc",
+     "fa fosc",
+     "és de nit"
+    ],
+    "light": [
+     "és clar",
+     "fa clar",
+     "és de dia"
+    ]
+   },
+   "examples": [
+    "quan es pongui el sol",
+    "mitja hora abans de la sortida del sol"
+   ]
+  }
  }
 }

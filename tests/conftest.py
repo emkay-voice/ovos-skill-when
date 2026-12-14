@@ -5,6 +5,7 @@ import json
 import os
 import sys
 import tempfile
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -13,6 +14,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 _TMP = tempfile.mkdtemp(prefix="when-tests-")
 os.environ["XDG_CONFIG_HOME"] = os.path.join(_TMP, "config")
 os.environ["XDG_DATA_HOME"] = os.path.join(_TMP, "data")
+# local times (the sun's) as in Denmark, wherever the tests run
+os.environ["TZ"] = "Europe/Copenhagen"
+time.tzset()
 
 import pytest  # noqa: E402
 

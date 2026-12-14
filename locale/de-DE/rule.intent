@@ -5,3 +5,27 @@ sobald {trigger} {command}
 {command} (nächstes mal|jedes mal) wenn {trigger}
 (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) (vor|bevor) {trigger} dann {command}
 {command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) (vor|bevor) {trigger}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) vor sonnenuntergang dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) vor sonnenuntergang {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) vor sonnenuntergang
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) bevor die sonne untergeht dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) bevor die sonne untergeht {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) bevor die sonne untergeht
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nach sonnenuntergang dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nach sonnenuntergang {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nach sonnenuntergang
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nachdem die sonne untergegangen ist dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nachdem die sonne untergegangen ist {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nachdem die sonne untergegangen ist
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) vor sonnenaufgang dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) vor sonnenaufgang {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) vor sonnenaufgang
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) bevor die sonne aufgeht dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) bevor die sonne aufgeht {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) bevor die sonne aufgeht
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nach sonnenaufgang dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nach sonnenaufgang {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nach sonnenaufgang
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nachdem die sonne aufgegangen ist dann {command}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nachdem die sonne aufgegangen ist {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) nachdem die sonne aufgegangen ist

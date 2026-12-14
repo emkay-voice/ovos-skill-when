@@ -16,10 +16,12 @@
 through its source, and doing it when it happens and the conditions hold.
 See rules.py for the bus contract the sources answer."""
 import uuid
+from datetime import datetime, timedelta
 
 from ovos_bus_client.message import Message
 from ovos_workshop.decorators import intent_handler
 
+from . import sun
 from .rules import (before_options, candidates, own_action, own_line, split_sentence,
                     time_condition, time_holds)
 
@@ -56,6 +58,8 @@ class RulesMixin:
         if split is None:
             # "the evening before the bins are collected, tell me"
             options, once, when_part = before_options(utterance, words), False, utterance
+            # "half an hour after sunset turn on the light"
+            options += [(t, [], a) for t, a in sun.split(utterance, words["sun"], words["then"])]
             if not options:
                 return self._handover(utterance, message, lang, intent="rule.intent")
         else:
@@ -73,6 +77,7 @@ class RulesMixin:
         self.bus.emit(Message(BUS + "trigger.parse",
                               {"token": token, "lang": lang, "candidates": [o[0] for o in options]},
                               self._context(message, ovos_when=token)))
+        self._sun_answers(self._rule_jobs[token])
         self._later(SOURCE_WAIT, self._triggers_heard, {"token": token}, f"trigger-{token}")
 
     def handle_trigger_parsed(self, message):
@@ -90,6 +95,8 @@ class RulesMixin:
                   and job["options"][int(a.get("index", 0))][2]]
         if not usable:
             self._rule_jobs.pop(token, None)
+            if job.get("sun_without_place"):
+                return self._say("no_place", lang)
             first = job["options"][0][0] if job["options"] else job["said"]
             return self._say("no_source", lang, trigger=first)
         # the longest trigger a source read wins ("Sofie comes home", not "Sofie comes")
@@ -103,6 +110,11 @@ class RulesMixin:
         now = self._now()
         for text in conditions:
             cond = time_condition(text, lang, now)
+            if cond is None:
+                cond = self._sun_condition(text, lang)
+                if cond == "no_place":
+                    self._rule_jobs.pop(token, None)
+                    return self._say("no_place", lang)
             if cond is not None:
                 cond["describe"] = text
                 job["conditions"].append(cond)
@@ -154,10 +166,14 @@ class RulesMixin:
     # -- watching and doing ---------------------------------------------------------
 
     def _watch(self, rule):
+        if rule["trigger"]["source"] == sun.SOURCE:
+            return self._sun_watch(rule)
         self.bus.emit(Message(BUS + "watch", {"rule_id": rule["id"], "source": rule["trigger"]["source"],
                                               "trigger": rule["trigger"]["trigger"]}))
 
     def _unwatch(self, rule):
+        if rule["trigger"]["source"] == sun.SOURCE:
+            return self.cancel_scheduled_event(f"sun-{rule['id']}")
         self.bus.emit(Message(BUS + "unwatch", {"rule_id": rule["id"], "source": rule["trigger"]["source"]}))
 
     def handle_source_ready(self, message):
@@ -173,6 +189,10 @@ class RulesMixin:
             return
         now = self._now()
         if not all(time_holds(c, now) for c in rule["conditions"] if c["kind"] == "time"):
+            return
+        place = self._place()
+        if any(c["kind"] == "sun" and (place is None or sun.is_dark(now, *place) != c["dark"])
+               for c in rule["conditions"]):
             return
         happened = dict(message.data)
         asks = [c for c in rule["conditions"] if c["kind"] == "source"]
@@ -227,3 +247,69 @@ class RulesMixin:
         parts = [rule["trigger"]["describe"]] + [c.get("describe", "") for c in rule.get("conditions", [])]
         text = f" {self._line('and', lang)} ".join(p for p in parts if p)
         return self._line("rule_once" if rule.get("once") else "rule_every", lang, trigger=text)
+
+    # -- the sun: a source in the skill itself (sun.py) --------------------------------
+
+    def _place(self):
+        """(latitude, longitude) of this device, or None when it isn't set."""
+        loc = getattr(self, "location", None) or {}
+        coord = loc.get("coordinate") or {}
+        lat, lon = coord.get("latitude"), coord.get("longitude")
+        if lat is None or lon is None:
+            return None
+        if sun.is_default_place(float(lat), float(lon), datetime.now().astimezone().utcoffset()):
+            return None
+        return float(lat), float(lon)
+
+    def _duration(self, text, lang):
+        """Seconds for "half an hour" – only when that's all the text is."""
+        from ovos_date_parser import extract_duration
+        try:
+            d, rest = extract_duration(text, lang=lang)
+        except Exception:
+            return None
+        return d.total_seconds() if d and not (rest or "").strip() else None
+
+    def _sun_said(self, utterance, lang):
+        words = self._words(lang)
+        return any(sun.read_trigger(t, words.get("sun", {}), lambda d: self._duration(d, lang))
+                   for t, _ in sun.split(utterance, words.get("sun", {}), words["then"]))
+
+    def _sun_answers(self, job):
+        """The sun answers trigger.parse like any source – just without the bus."""
+        words = self._words(job["lang"]).get("sun", {})
+        for i, (text, _, _) in enumerate(job["options"]):
+            got = sun.read_trigger(text, words, lambda d: self._duration(d, job["lang"]))
+            if got is None:
+                continue
+            if self._place() is None:
+                job["sun_without_place"] = True
+                continue
+            job["answers"].append({"source": sun.SOURCE, "index": i, "trigger": got, "describe": text})
+
+    def _sun_condition(self, text, lang):
+        got = sun.read_condition(text, self._words(lang).get("sun", {}))
+        if got is None:
+            return None
+        if self._place() is None:
+            return "no_place"
+        return {"kind": "sun", **got}
+
+    def _sun_watch(self, rule, after=None):
+        name = f"sun-{rule['id']}"
+        self.cancel_scheduled_event(name)
+        place = self._place()
+        if place is None:
+            return
+        trig = rule["trigger"]["trigger"]
+        when = sun.next_time(trig["event"], int(trig.get("offset", 0)), after or self._now(), *place)
+        if when is not None:
+            self.schedule_event(self._sun_due, when, data={"rule_id": rule["id"], "at": when.isoformat()}, name=name)
+
+    def _sun_due(self, message):
+        rule_id = message.data.get("rule_id")
+        self.handle_triggered(Message(BUS + "triggered", {"rule_id": rule_id}))
+        rule = self.plans.get(rule_id)
+        if rule is not None:
+            at = datetime.fromisoformat(message.data["at"]) if message.data.get("at") else self._now()
+            self._sun_watch(rule, after=max(at, self._now()) + timedelta(minutes=1))

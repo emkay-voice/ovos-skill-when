@@ -7,4 +7,5 @@
 {"utterance": "spring den over i morgen", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "skip.intent"}
 {"utterance": "flyt den til halv ni", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "move.intent"}
 {"utterance": "når hoveddøren åbner så tænd lyset i gangen", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "rule.intent"}
+{"utterance": "en halv time efter solnedgang så tænd lyset i stuen", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "rule.intent"}
 {"utterance": "aflys alle planer", "lang": "da-DK", "skill_id": "ovos-skill-when.emkay-voice", "intent_label": "cancel_all.intent"}

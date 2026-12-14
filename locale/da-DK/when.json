@@ -44,7 +44,8 @@
   "remind_of": "Husk: {what}.",
   "remind_of_named": "{name} – husk: {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name} – {what}."
+  "tell_that_named": "{name} – {what}.",
+  "no_place": "Jeg ved ikke, hvor jeg er, så jeg kan ikke vide, hvornår solen går ned. Sæt stedet i indstillingerne først."
  },
  "words": {
   "it": [
@@ -120,6 +121,68 @@
    "{n} minutter",
    "{n} timer",
    "{n} dage"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "solen går ned",
+     "solnedgang",
+     "det er solnedgang",
+     "solen er gået ned"
+    ],
+    "sunrise": [
+     "solen står op",
+     "solen kommer op",
+     "solopgang",
+     "det er solopgang"
+    ],
+    "dusk": [
+     "det bliver mørkt",
+     "det begynder at blive mørkt",
+     "mørket falder på"
+    ],
+    "dawn": [
+     "det bliver lyst",
+     "det begynder at blive lyst",
+     "det lysner"
+    ],
+    "before_sunset": [
+     "{d} før solnedgang",
+     "{d} før solen går ned"
+    ],
+    "after_sunset": [
+     "{d} efter solnedgang",
+     "{d} efter solen er gået ned",
+     "{d} efter solen går ned"
+    ],
+    "before_sunrise": [
+     "{d} før solopgang",
+     "{d} før solen står op"
+    ],
+    "after_sunrise": [
+     "{d} efter solopgang",
+     "{d} efter solen er stået op",
+     "{d} efter solen står op"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "det er mørkt",
+     "det er mørkt udenfor",
+     "det er blevet mørkt",
+     "det er nat"
+    ],
+    "light": [
+     "det er lyst",
+     "det er lyst udenfor",
+     "det er dag",
+     "det er dagslys"
+    ]
+   },
+   "examples": [
+    "når solen går ned",
+    "en halv time før solopgang"
+   ]
+  }
  }
 }

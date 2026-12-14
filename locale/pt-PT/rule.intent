@@ -5,3 +5,27 @@ assim que {trigger} {command}
 {command} (da próxima vez que|sempre que) {trigger}
 (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) (antes de) {trigger} então {command}
 {command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) (antes de) {trigger}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes do pôr do sol então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes do pôr do sol {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes do pôr do sol
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes de o sol se pôr então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes de o sol se pôr {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes de o sol se pôr
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois do pôr do sol então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois do pôr do sol {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois do pôr do sol
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois de o sol se pôr então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois de o sol se pôr {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois de o sol se pôr
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes do nascer do sol então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes do nascer do sol {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes do nascer do sol
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes de o sol nascer então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes de o sol nascer {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) antes de o sol nascer
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois do nascer do sol então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois do nascer do sol {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois do nascer do sol
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois de o sol nascer então {command}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois de o sol nascer {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|um quarto de hora|{n} minutos|{n} horas|{n} dias) depois de o sol nascer

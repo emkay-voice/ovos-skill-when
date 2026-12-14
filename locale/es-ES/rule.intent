@@ -5,3 +5,27 @@ en cuanto {trigger} {command}
 {command} (la próxima vez que|cada vez que) {trigger}
 (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger} entonces {command}
 {command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de la puesta de sol entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de la puesta de sol {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de la puesta de sol
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que se ponga el sol entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que se ponga el sol {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que se ponga el sol
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de la puesta de sol entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de la puesta de sol {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de la puesta de sol
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de que se ponga el sol entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de que se ponga el sol {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de que se ponga el sol
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes del amanecer entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes del amanecer {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes del amanecer
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que salga el sol entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que salga el sol {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) antes de que salga el sol
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después del amanecer entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después del amanecer {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después del amanecer
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de que salga el sol entonces {command}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de que salga el sol {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) después de que salga el sol
