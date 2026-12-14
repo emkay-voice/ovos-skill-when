@@ -63,9 +63,12 @@ The skill knows no devices or people. A **source** understands its part of the s
 | [ovos-skill-home](https://github.com/emkay-voice/ovos-skill-home) 0.1.4 | a door opens or closes, motion, a button, a light turns on or off, a temperature goes below or above a number | on / off, open / closed, below / above |
 | [ovos-skill-network-scanner](https://github.com/emkay-voice/ovos-skill-network-scanner) 0.1.3 | Sofie comes home or leaves, someone comes home | Sofie is (not) home, someone / nobody is home |
 | [ovos-skill-calendar](https://github.com/emkay-voice/ovos-skill-calendar) 0.1.3 | the evening before, an hour before, when it starts – the bins, Emil's football | – |
+| the sun (this skill) | the sun goes down or rises, it gets dark or light – also *"half an hour before sunset"* | it is dark / light |
 | this skill | – | after 6 pm, in the evening, on weekdays |
 
-**Without a home** – no lamps, no hub – everything said for later still works for whatever Emkay can do already (*"read the news every weekday at 7"*, *"play the birthday song at 8"*), and so do reminders, the calendar and time conditions. A rule about Sofie coming home needs a device on the home network running the network scanner – a phone in a browser can't see the network.
+**The sun** is calculated from where the device is (its location in the settings) – no home, no internet, and it moves with the seasons: *"when the sun goes down, turn on the light in the living room"*, *"half an hour before sunrise turn on the coffee machine"*, *"when the front door opens and it is dark, …"*. Where the location isn't set, Emkay says so instead of guessing. Above the Arctic Circle a rule simply waits for the first sunset after the midnight sun.
+
+**Without a home** – no lamps, no hub – everything said for later still works for whatever Emkay can do already (*"read the news every weekday at 7"*, *"play the birthday song at 8"*), and so do reminders, the calendar, the sun and time conditions. A rule about Sofie coming home needs a device on the home network running the network scanner – a phone in a browser can't see the network.
 
 ## Hearing and seeing what's planned
 

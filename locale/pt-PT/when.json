@@ -44,7 +44,8 @@
   "remind_of": "Lembra-te: {what}.",
   "remind_of_named": "{name}, lembra-te: {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "Não sei onde estou, por isso não sei quando o sol se põe. Define primeiro a localização nas definições."
  },
  "words": {
   "it": [
@@ -115,6 +116,63 @@
    "{n} minutos",
    "{n} horas",
    "{n} dias"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "o sol se põe",
+     "o sol põe-se",
+     "é o pôr do sol",
+     "o pôr do sol"
+    ],
+    "sunrise": [
+     "o sol nasce",
+     "é o nascer do sol",
+     "o nascer do sol"
+    ],
+    "dusk": [
+     "fica escuro",
+     "começa a escurecer",
+     "anoitece"
+    ],
+    "dawn": [
+     "fica claro",
+     "começa a clarear",
+     "amanhece"
+    ],
+    "before_sunset": [
+     "{d} antes do pôr do sol",
+     "{d} antes de o sol se pôr"
+    ],
+    "after_sunset": [
+     "{d} depois do pôr do sol",
+     "{d} depois de o sol se pôr"
+    ],
+    "before_sunrise": [
+     "{d} antes do nascer do sol",
+     "{d} antes de o sol nascer"
+    ],
+    "after_sunrise": [
+     "{d} depois do nascer do sol",
+     "{d} depois de o sol nascer"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "está escuro",
+     "está escuro lá fora",
+     "é noite"
+    ],
+    "light": [
+     "está claro",
+     "está claro lá fora",
+     "é dia"
+    ]
+   },
+   "examples": [
+    "quando o sol se puser",
+    "meia hora antes do nascer do sol"
+   ]
+  }
  }
 }

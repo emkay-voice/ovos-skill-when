@@ -8,3 +8,39 @@ whenever {trigger} {command}
 as soon as {trigger} then {command}
 (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) (before) {trigger} then {command}
 {command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) (before) {trigger}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before sunset then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before sunset {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before sunset
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun goes down then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun goes down {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun goes down
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun sets then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun sets {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun sets
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after sunset then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after sunset {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after sunset
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun goes down then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun goes down {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun goes down
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun sets then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun sets {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun sets
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before sunrise then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before sunrise {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before sunrise
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun comes up then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun comes up {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun comes up
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun rises then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun rises {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) before the sun rises
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after sunrise then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after sunrise {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after sunrise
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun comes up then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun comes up {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun comes up
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun rises then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun rises {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) after the sun rises

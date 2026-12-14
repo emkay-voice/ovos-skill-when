@@ -5,3 +5,27 @@ zodra {trigger} {command}
 {command} (de volgende keer|elke keer) als {trigger}
 (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) (voor|voordat) {trigger} dan {command}
 {command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) (voor|voordat) {trigger}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voor zonsondergang dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voor zonsondergang {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voor zonsondergang
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voordat de zon ondergaat dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voordat de zon ondergaat {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voordat de zon ondergaat
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) na zonsondergang dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) na zonsondergang {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) na zonsondergang
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) nadat de zon is ondergegaan dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) nadat de zon is ondergegaan {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) nadat de zon is ondergegaan
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voor zonsopgang dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voor zonsopgang {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voor zonsopgang
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voordat de zon opkomt dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voordat de zon opkomt {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) voordat de zon opkomt
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) na zonsopgang dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) na zonsopgang {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) na zonsopgang
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) nadat de zon is opgekomen dan {command}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) nadat de zon is opgekomen {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) nadat de zon is opgekomen

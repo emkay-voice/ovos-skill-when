@@ -44,7 +44,8 @@
   "remind_of": "Denk an {what}.",
   "remind_of_named": "{name}, denk an {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "Ich weiß nicht, wo ich bin, also weiß ich nicht, wann die Sonne untergeht. Stell zuerst den Ort in den Einstellungen ein."
  },
  "words": {
   "it": [
@@ -114,6 +115,60 @@
    "{n} minuten",
    "{n} stunden",
    "{n} tage"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "die sonne untergeht",
+     "sonnenuntergang ist",
+     "die sonne untergegangen ist"
+    ],
+    "sunrise": [
+     "die sonne aufgeht",
+     "sonnenaufgang ist",
+     "die sonne aufgegangen ist"
+    ],
+    "dusk": [
+     "es dunkel wird",
+     "es anfängt dunkel zu werden"
+    ],
+    "dawn": [
+     "es hell wird",
+     "es anfängt hell zu werden"
+    ],
+    "before_sunset": [
+     "{d} vor sonnenuntergang",
+     "{d} bevor die sonne untergeht"
+    ],
+    "after_sunset": [
+     "{d} nach sonnenuntergang",
+     "{d} nachdem die sonne untergegangen ist"
+    ],
+    "before_sunrise": [
+     "{d} vor sonnenaufgang",
+     "{d} bevor die sonne aufgeht"
+    ],
+    "after_sunrise": [
+     "{d} nach sonnenaufgang",
+     "{d} nachdem die sonne aufgegangen ist"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "es dunkel ist",
+     "es draußen dunkel ist",
+     "es nacht ist"
+    ],
+    "light": [
+     "es hell ist",
+     "es draußen hell ist",
+     "es tag ist"
+    ]
+   },
+   "examples": [
+    "wenn die Sonne untergeht",
+    "eine halbe Stunde vor Sonnenaufgang"
+   ]
+  }
  }
 }

@@ -187,7 +187,12 @@ class WhenSkill(RulesMixin, OVOSSkill):
 
     @intent_handler("plan.intent")
     def handle_plan(self, message):
-        self._make(message.data.get("utterance", ""), message, reply=None)
+        utterance = message.data.get("utterance", "")
+        lang = message.data.get("lang") or self.lang
+        if self._sun_said(utterance, lang):
+            # "turn on the light an hour before sunrise" is a rule, not a plan in an hour
+            return self.handle_rule(message)
+        self._make(utterance, message, reply=None)
 
     def handle_add(self, message):
         """ovos.when.add {utterance} – from the control panel or another skill.

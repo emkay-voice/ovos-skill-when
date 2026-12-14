@@ -44,7 +44,8 @@
   "remind_of": "Denk aan {what}.",
   "remind_of_named": "{name}, denk aan {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "Ik weet niet waar ik ben, dus ik weet niet wanneer de zon ondergaat. Stel eerst de locatie in bij de instellingen."
  },
  "words": {
   "it": [
@@ -116,6 +117,60 @@
    "{n} minuten",
    "{n} uur",
    "{n} dagen"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "de zon ondergaat",
+     "het zonsondergang is",
+     "zonsondergang"
+    ],
+    "sunrise": [
+     "de zon opkomt",
+     "het zonsopgang is",
+     "zonsopgang"
+    ],
+    "dusk": [
+     "het donker wordt",
+     "het donker begint te worden"
+    ],
+    "dawn": [
+     "het licht wordt",
+     "het licht begint te worden"
+    ],
+    "before_sunset": [
+     "{d} voor zonsondergang",
+     "{d} voordat de zon ondergaat"
+    ],
+    "after_sunset": [
+     "{d} na zonsondergang",
+     "{d} nadat de zon is ondergegaan"
+    ],
+    "before_sunrise": [
+     "{d} voor zonsopgang",
+     "{d} voordat de zon opkomt"
+    ],
+    "after_sunrise": [
+     "{d} na zonsopgang",
+     "{d} nadat de zon is opgekomen"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "het donker is",
+     "het buiten donker is",
+     "het nacht is"
+    ],
+    "light": [
+     "het licht is",
+     "het buiten licht is",
+     "het dag is"
+    ]
+   },
+   "examples": [
+    "als de zon ondergaat",
+    "een half uur voor zonsopgang"
+   ]
+  }
  }
 }

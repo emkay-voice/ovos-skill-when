@@ -44,7 +44,8 @@
   "remind_of": "N'oublie pas : {what}.",
   "remind_of_named": "{name}, n'oublie pas : {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "Je ne sais pas où je suis, donc je ne sais pas quand le soleil se couche. Indique d'abord le lieu dans les réglages."
  },
  "words": {
   "it": [
@@ -119,6 +120,61 @@
    "{n} minutes",
    "{n} heures",
    "{n} jours"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "le soleil se couche",
+     "c'est le coucher du soleil",
+     "le coucher du soleil"
+    ],
+    "sunrise": [
+     "le soleil se lève",
+     "c'est le lever du soleil",
+     "le lever du soleil"
+    ],
+    "dusk": [
+     "il commence à faire nuit",
+     "la nuit tombe",
+     "il fait nuit"
+    ],
+    "dawn": [
+     "il commence à faire jour",
+     "le jour se lève"
+    ],
+    "before_sunset": [
+     "{d} avant le coucher du soleil",
+     "{d} avant que le soleil se couche"
+    ],
+    "after_sunset": [
+     "{d} après le coucher du soleil",
+     "{d} après que le soleil s'est couché"
+    ],
+    "before_sunrise": [
+     "{d} avant le lever du soleil",
+     "{d} avant que le soleil se lève"
+    ],
+    "after_sunrise": [
+     "{d} après le lever du soleil",
+     "{d} après que le soleil s'est levé"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "il fait nuit",
+     "il fait noir",
+     "il fait sombre dehors"
+    ],
+    "light": [
+     "il fait jour",
+     "il fait clair",
+     "il fait clair dehors"
+    ]
+   },
+   "examples": [
+    "quand le soleil se couche",
+    "une demi-heure avant le lever du soleil"
+   ]
+  }
  }
 }

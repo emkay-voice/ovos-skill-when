@@ -260,6 +260,11 @@ def main():
         texts[lang] = {"say": {**texts[lang]["say"], **own_say}, "words": {**texts[lang]["words"], **own_words}}
         intents[lang] = {**intents[lang],
                          "rule": intents[lang]["rule"] + texts_own.before_lines(own_words, texts[lang]["words"]["then"])}
+    import texts_sun
+    for lang, (sun_say, sun_words) in texts_sun.SUN.items():
+        texts[lang] = {"say": {**texts[lang]["say"], **sun_say}, "words": {**texts[lang]["words"], **sun_words}}
+        intents[lang] = {**intents[lang], "rule": intents[lang]["rule"] + texts_sun.rule_lines(
+            sun_words["sun"], texts[lang]["words"]["offsets"], texts[lang]["words"]["then"])}
     import durations
     for lang in intents:
         intents[lang] = {**intents[lang], "plan": durations.expand(lang, intents[lang]["plan"])}

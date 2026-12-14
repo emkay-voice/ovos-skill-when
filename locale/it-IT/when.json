@@ -44,7 +44,8 @@
   "remind_of": "Ricorda: {what}.",
   "remind_of_named": "{name}, ricorda: {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "Non so dove sono, quindi non so quando tramonta il sole. Imposta prima la posizione nelle impostazioni."
  },
  "words": {
   "it": [
@@ -113,6 +114,64 @@
    "{n} minuti",
    "{n} ore",
    "{n} giorni"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "il sole tramonta",
+     "tramonta il sole",
+     "è il tramonto",
+     "il tramonto"
+    ],
+    "sunrise": [
+     "il sole sorge",
+     "sorge il sole",
+     "è l'alba",
+     "l'alba"
+    ],
+    "dusk": [
+     "fa buio",
+     "si fa buio",
+     "comincia a fare buio"
+    ],
+    "dawn": [
+     "fa giorno",
+     "si fa giorno",
+     "comincia a fare giorno"
+    ],
+    "before_sunset": [
+     "{d} prima del tramonto",
+     "{d} prima che tramonti il sole"
+    ],
+    "after_sunset": [
+     "{d} dopo il tramonto",
+     "{d} dopo che è tramontato il sole"
+    ],
+    "before_sunrise": [
+     "{d} prima dell'alba",
+     "{d} prima che sorga il sole"
+    ],
+    "after_sunrise": [
+     "{d} dopo l'alba",
+     "{d} dopo che è sorto il sole"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "è buio",
+     "è buio fuori",
+     "è notte"
+    ],
+    "light": [
+     "c'è luce",
+     "c'è luce fuori",
+     "è giorno"
+    ]
+   },
+   "examples": [
+    "quando tramonta il sole",
+    "mezz'ora prima dell'alba"
+   ]
+  }
  }
 }

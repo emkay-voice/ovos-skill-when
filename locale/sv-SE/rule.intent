@@ -5,3 +5,39 @@ så fort {trigger}
 {command} (nästa gång|varje gång) {trigger}
 (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) (före|innan) {trigger} så {command}
 {command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) (före|innan) {trigger}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före solnedgången så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före solnedgången {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före solnedgången
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före solnedgång så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före solnedgång {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före solnedgång
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) innan solen går ner så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) innan solen går ner {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) innan solen går ner
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter solnedgången så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter solnedgången {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter solnedgången
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter solnedgång så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter solnedgång {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter solnedgång
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter att solen gått ner så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter att solen gått ner {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter att solen gått ner
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före soluppgången så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före soluppgången {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före soluppgången
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före soluppgång så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före soluppgång {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) före soluppgång
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) innan solen går upp så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) innan solen går upp {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) innan solen går upp
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter soluppgången så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter soluppgången {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter soluppgången
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter soluppgång så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter soluppgång {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter soluppgång
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter att solen gått upp så {command}
+(kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter att solen gått upp {command}
+{command} (kvällen|dagen|morgonen|en timme|en halvtimme|en kvart|{n} minuter|{n} timmar|{n} dagar) efter att solen gått upp

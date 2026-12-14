@@ -44,7 +44,8 @@
   "remind_of": "Gogoratu: {what}.",
   "remind_of_named": "{name}, gogoratu: {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "Ez dakit non nagoen, beraz ez dakit noiz sartzen den eguzkia. Ezarri lehenik kokapena ezarpenetan."
  },
  "words": {
   "it": [
@@ -108,6 +109,60 @@
    "{n} minutu",
    "{n} ordu",
    "{n} egun"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "eguzkia sartzen da",
+     "ilunabarra da",
+     "ilunabarrean"
+    ],
+    "sunrise": [
+     "eguzkia ateratzen da",
+     "egunsentia da",
+     "egunsentian"
+    ],
+    "dusk": [
+     "iluntzen du",
+     "iluntzen hasten da"
+    ],
+    "dawn": [
+     "argitzen du",
+     "argitzen hasten da"
+    ],
+    "before_sunset": [
+     "ilunabarra baino {d} lehenago",
+     "eguzkia sartu baino {d} lehenago"
+    ],
+    "after_sunset": [
+     "ilunabarraren ondoren {d}",
+     "eguzkia sartu eta {d} geroago"
+    ],
+    "before_sunrise": [
+     "egunsentia baino {d} lehenago",
+     "eguzkia atera baino {d} lehenago"
+    ],
+    "after_sunrise": [
+     "egunsentiaren ondoren {d}",
+     "eguzkia atera eta {d} geroago"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "ilun dago",
+     "kanpoan ilun dago",
+     "gaua da"
+    ],
+    "light": [
+     "argi dago",
+     "kanpoan argi dago",
+     "eguna da"
+    ]
+   },
+   "examples": [
+    "eguzkia sartzen denean",
+    "egunsentia baino ordu erdi lehenago"
+   ]
+  }
  }
 }

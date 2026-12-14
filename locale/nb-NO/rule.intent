@@ -5,3 +5,27 @@ så snart {trigger}
 {command} (neste gang|hver gang) {trigger}
 (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) (før|innen) {trigger} så {command}
 {command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) (før|innen) {trigger}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solnedgang så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solnedgang {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solnedgang
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solen går ned så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solen går ned {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solen går ned
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter solnedgang så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter solnedgang {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter solnedgang
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter at solen har gått ned så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter at solen har gått ned {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter at solen har gått ned
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før soloppgang så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før soloppgang {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før soloppgang
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solen står opp så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solen står opp {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) før solen står opp
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter soloppgang så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter soloppgang {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter soloppgang
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter at solen har stått opp så {command}
+(kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter at solen har stått opp {command}
+{command} (kvelden|dagen|morgenen|en time|en halvtime|et kvarter|{n} minutter|{n} timer|{n} dager) etter at solen har stått opp

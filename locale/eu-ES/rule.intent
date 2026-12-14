@@ -3,3 +3,27 @@
 {trigger} bezain laster {command}
 (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) (aurretik|lehen) {trigger} orduan {command}
 {command} (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) (aurretik|lehen) {trigger}
+ilunabarra baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago orduan {command}
+ilunabarra baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago {command}
+{command} ilunabarra baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago
+eguzkia sartu baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago orduan {command}
+eguzkia sartu baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago {command}
+{command} eguzkia sartu baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago
+ilunabarraren ondoren (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) orduan {command}
+ilunabarraren ondoren (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) {command}
+{command} ilunabarraren ondoren (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun)
+eguzkia sartu eta (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) geroago orduan {command}
+eguzkia sartu eta (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) geroago {command}
+{command} eguzkia sartu eta (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) geroago
+egunsentia baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago orduan {command}
+egunsentia baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago {command}
+{command} egunsentia baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago
+eguzkia atera baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago orduan {command}
+eguzkia atera baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago {command}
+{command} eguzkia atera baino (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) lehenago
+egunsentiaren ondoren (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) orduan {command}
+egunsentiaren ondoren (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) {command}
+{command} egunsentiaren ondoren (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun)
+eguzkia atera eta (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) geroago orduan {command}
+eguzkia atera eta (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) geroago {command}
+{command} eguzkia atera eta (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) geroago

@@ -44,7 +44,8 @@
   "remind_of": "Remember: {what}.",
   "remind_of_named": "{name}, remember: {what}.",
   "tell_that": "{what}.",
-  "tell_that_named": "{name}, {what}."
+  "tell_that_named": "{name}, {what}.",
+  "no_place": "I don't know where I am, so I can't tell when the sun goes down. Set the location in the settings first."
  },
  "words": {
   "it": [
@@ -120,6 +121,76 @@
    "{n} minutes",
    "{n} hours",
    "{n} days"
-  ]
+  ],
+  "sun": {
+   "triggers": {
+    "sunset": [
+     "the sun goes down",
+     "the sun sets",
+     "sunset",
+     "it is sunset",
+     "it's sunset"
+    ],
+    "sunrise": [
+     "the sun comes up",
+     "the sun rises",
+     "sunrise",
+     "it is sunrise",
+     "it's sunrise"
+    ],
+    "dusk": [
+     "it gets dark",
+     "it is getting dark",
+     "it's getting dark",
+     "darkness falls"
+    ],
+    "dawn": [
+     "it gets light",
+     "it is getting light",
+     "it's getting light",
+     "day breaks"
+    ],
+    "before_sunset": [
+     "{d} before sunset",
+     "{d} before the sun goes down",
+     "{d} before the sun sets"
+    ],
+    "after_sunset": [
+     "{d} after sunset",
+     "{d} after the sun goes down",
+     "{d} after the sun sets"
+    ],
+    "before_sunrise": [
+     "{d} before sunrise",
+     "{d} before the sun comes up",
+     "{d} before the sun rises"
+    ],
+    "after_sunrise": [
+     "{d} after sunrise",
+     "{d} after the sun comes up",
+     "{d} after the sun rises"
+    ]
+   },
+   "conditions": {
+    "dark": [
+     "it is dark",
+     "it's dark",
+     "it is dark outside",
+     "it's dark outside",
+     "it is night"
+    ],
+    "light": [
+     "it is light",
+     "it's light",
+     "it is light outside",
+     "it's light outside",
+     "it is daytime"
+    ]
+   },
+   "examples": [
+    "when the sun goes down",
+    "half an hour before sunrise"
+   ]
+  }
  }
 }

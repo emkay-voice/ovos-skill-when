@@ -5,3 +5,27 @@ appena {trigger} {command}
 {command} (la prossima volta che|ogni volta che) {trigger}
 (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) (prima) {trigger} allora {command}
 {command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) (prima) {trigger}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima del tramonto allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima del tramonto {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima del tramonto
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima che tramonti il sole allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima che tramonti il sole {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima che tramonti il sole
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo il tramonto allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo il tramonto {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo il tramonto
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo che è tramontato il sole allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo che è tramontato il sole {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo che è tramontato il sole
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima dell'alba allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima dell'alba {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima dell'alba
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima che sorga il sole allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima che sorga il sole {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) prima che sorga il sole
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo l'alba allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo l'alba {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo l'alba
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo che è sorto il sole allora {command}
+(la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo che è sorto il sole {command}
+{command} (la sera|il giorno|la mattina|un'ora|mezz'ora|un quarto d'ora|{n} minuti|{n} ore|{n} giorni) dopo che è sorto il sole
