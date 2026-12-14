@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-when"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Say it now, have it done when you want: anything you can ask, at 7, every weekday or when something happens - and hear and see what's planned. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}
