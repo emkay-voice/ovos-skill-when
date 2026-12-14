@@ -12,6 +12,10 @@ SKILL_ID = "ovos-skill-when.emkay-voice"
 # the examples, in order, per shape of the list in tools/texts.py / texts_more.py
 LONG = ["plan", "plan", "plan", "plan", "list", "cancel", "skip", "move"]
 SHORT = ["plan", "plan", "plan", "list", "cancel", "skip"]
+SOURCES_EXAMPLES = {
+    "en-US": ["what can you keep an eye on"],
+    "da-DK": ["hvad kan du holde øje med"],
+}
 RULE_EXAMPLES = {
     "en-US": ["when the front door opens then turn on the light in the hallway",
               "half an hour after sunset turn on the light in the living room"],
@@ -27,6 +31,9 @@ def main():
         labels = LONG if len(examples) == len(LONG) else SHORT
         rows = [{"utterance": e.rstrip("?"), "lang": lang, "skill_id": SKILL_ID, "intent_label": f"{i}.intent"}
                 for e, i in zip(examples, labels)]
+        for example in SOURCES_EXAMPLES.get(lang, []):
+            rows.append({"utterance": example, "lang": lang, "skill_id": SKILL_ID,
+                         "intent_label": "sources.intent"})
         for example in RULE_EXAMPLES.get(lang, []):
             rows.append({"utterance": example, "lang": lang, "skill_id": SKILL_ID,
                          "intent_label": "rule.intent"})

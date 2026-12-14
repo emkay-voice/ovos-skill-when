@@ -45,7 +45,10 @@
   "remind_of_named": "{name} – kom ihåg: {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name} – {what}.",
-  "no_place": "Jag vet inte var jag är, så jag kan inte veta när solen går ner. Ställ in platsen i inställningarna först."
+  "no_place": "Jag vet inte var jag är, så jag kan inte veta när solen går ner. Ställ in platsen i inställningarna först.",
+  "examples": "Jag kan hålla koll på saker som: {list}.",
+  "only_time": "Just nu kan jag göra saker vid en tid – som \"sätt på radion om en timme\" – men här finns inget jag kan hålla koll på.",
+  "also_examples": "Jag kan hålla koll på saker som: {list}."
  },
  "words": {
   "it": [

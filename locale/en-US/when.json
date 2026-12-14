@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, remember: {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "I don't know where I am, so I can't tell when the sun goes down. Set the location in the settings first."
+  "no_place": "I don't know where I am, so I can't tell when the sun goes down. Set the location in the settings first.",
+  "examples": "I can keep an eye on things like: {list}.",
+  "only_time": "Right now I can do things at a time – like \"turn on the radio in an hour\" – but there is nothing here I can keep an eye on.",
+  "also_examples": "I can keep an eye on things like: {list}."
  },
  "words": {
   "it": [

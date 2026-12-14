@@ -68,6 +68,8 @@ The skill knows no devices or people. A **source** understands its part of the s
 
 **The sun** is calculated from where the device is (its location in the settings) – no home, no internet, and it moves with the seasons: *"when the sun goes down, turn on the light in the living room"*, *"half an hour before sunrise turn on the coffee machine"*, *"when the front door opens and it is dark, …"*. Where the location isn't set, Emkay says so instead of guessing. Above the Arctic Circle a rule simply waits for the first sunset after the midnight sun.
 
+**What can you keep an eye on?** Ask, and every source answers with an example in your language – *"I can keep an eye on things like: when the front door opens, when Sofie comes home and when the sun goes down."* A source nobody here has heard of (someone else's skill) is in the answer the moment it answers too. When a rule isn't understood, Emkay says what it can keep an eye on instead.
+
 **Without a home** – no lamps, no hub – everything said for later still works for whatever Emkay can do already (*"read the news every weekday at 7"*, *"play the birthday song at 8"*), and so do reminders, the calendar, the sun and time conditions. A rule about Sofie coming home needs a device on the home network running the network scanner – a phone in a browser can't see the network.
 
 ## Hearing and seeing what's planned
@@ -118,6 +120,7 @@ Answer `{token, wait: true}` first if you ask the user something ("the ceiling l
 | `ovos.when.triggered` | `{rule_id, name?, say?}` | send it when it happens – on the change, not the state. `name`: the person it is about ("remind **her**"); `say`: what *"tell me"* says |
 | `ovos.when.condition.check` | `{token, source, condition}` | `ovos.when.condition.check.response {token, ok}` |
 | `ovos.when.source.ready` | `{source}` | send it when you start, and you are told again what to watch |
+| `ovos.when.sources.describe` | `{token, lang}` | `ovos.when.sources.describe.response {token, source, name?, examples: [text, …]}` – a few things you can watch, said the way a user would ("when the front door opens") |
 
 `trigger` and `condition` are yours: the skill keeps them and gives them back. Answer within a second and a half; a condition nobody answers for does not hold.
 

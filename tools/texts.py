@@ -265,6 +265,10 @@ def main():
         texts[lang] = {"say": {**texts[lang]["say"], **sun_say}, "words": {**texts[lang]["words"], **sun_words}}
         intents[lang] = {**intents[lang], "rule": intents[lang]["rule"] + texts_sun.rule_lines(
             sun_words["sun"], texts[lang]["words"]["offsets"], texts[lang]["words"]["then"])}
+    import texts_describe
+    for lang, (describe_say, sources_intent) in texts_describe.DESCRIBE.items():
+        texts[lang] = {**texts[lang], "say": {**texts[lang]["say"], **describe_say}}
+        intents[lang] = {**intents[lang], "sources": sources_intent}
     import durations
     for lang in intents:
         intents[lang] = {**intents[lang], "plan": durations.expand(lang, intents[lang]["plan"])}

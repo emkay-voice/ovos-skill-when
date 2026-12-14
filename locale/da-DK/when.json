@@ -45,7 +45,10 @@
   "remind_of_named": "{name} – husk: {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name} – {what}.",
-  "no_place": "Jeg ved ikke, hvor jeg er, så jeg kan ikke vide, hvornår solen går ned. Sæt stedet i indstillingerne først."
+  "no_place": "Jeg ved ikke, hvor jeg er, så jeg kan ikke vide, hvornår solen går ned. Sæt stedet i indstillingerne først.",
+  "examples": "Jeg kan holde øje med ting som: {list}.",
+  "only_time": "Lige nu kan jeg gøre ting på et tidspunkt – som \"tænd for radioen om en time\" – men her er ikke noget, jeg kan holde øje med.",
+  "also_examples": "Jeg kan holde øje med ting som: {list}."
  },
  "words": {
   "it": [

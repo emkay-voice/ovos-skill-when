@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, recuerda: {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "No sé dónde estoy, así que no sé cuándo se pone el sol. Pon primero la ubicación en los ajustes."
+  "no_place": "No sé dónde estoy, así que no sé cuándo se pone el sol. Pon primero la ubicación en los ajustes.",
+  "examples": "Puedo estar pendiente de cosas como: {list}.",
+  "only_time": "Ahora mismo puedo hacer cosas a una hora – como \"enciende la radio dentro de una hora\" – pero aquí no hay nada de lo que pueda estar pendiente.",
+  "also_examples": "Puedo estar pendiente de cosas como: {list}."
  },
  "words": {
   "it": [

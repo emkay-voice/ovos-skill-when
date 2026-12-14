@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, recorda: {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "No sé on soc, així que no sé quan es pon el sol. Posa primer la ubicació a la configuració."
+  "no_place": "No sé on soc, així que no sé quan es pon el sol. Posa primer la ubicació a la configuració.",
+  "examples": "Puc estar pendent de coses com: {list}.",
+  "only_time": "Ara mateix puc fer coses a una hora – com \"encén la ràdio d'aquí a una hora\" – però aquí no hi ha res de què pugui estar pendent.",
+  "also_examples": "Puc estar pendent de coses com: {list}."
  },
  "words": {
   "it": [

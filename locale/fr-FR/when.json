@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, n'oublie pas : {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "Je ne sais pas où je suis, donc je ne sais pas quand le soleil se couche. Indique d'abord le lieu dans les réglages."
+  "no_place": "Je ne sais pas où je suis, donc je ne sais pas quand le soleil se couche. Indique d'abord le lieu dans les réglages.",
+  "examples": "Je peux surveiller des choses comme : {list}.",
+  "only_time": "Pour l'instant, je peux faire des choses à une heure donnée – comme « allume la radio dans une heure » – mais il n'y a rien ici que je puisse surveiller.",
+  "also_examples": "Je peux surveiller des choses comme : {list}."
  },
  "words": {
   "it": [
