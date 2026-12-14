@@ -1,7 +1,9 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-when/main/icon.png' card_color='#355C7D' width='50' height='50' style='vertical-align:bottom'/> When
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
+> **Alpha** – the first version: plans in time work; rules for *when something
+> happens* come next ([#2](https://github.com/emkay-voice/ovos-skill-when/issues/2)).
+
+[![PyPI version](https://img.shields.io/pypi/v/ovos-skill-when.svg)](https://pypi.org/project/ovos-skill-when/)
 
 Say it now, have it done later. Anything the assistant can do when you ask, it can do at a time you choose – once, or again and again. For you there is no difference between a lamp, a speaker and the weather. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
