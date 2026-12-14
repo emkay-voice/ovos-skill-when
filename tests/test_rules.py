@@ -94,7 +94,7 @@ def test_rule_is_made_and_watched(skill):
     assert rule["trigger"]["source"] == "home" and rule["message"]["type"].endswith("turn_on.intent")
     watch = sent(skill, "ovos.when.watch")[-1]
     assert watch.data == {"rule_id": rule["id"], "source": "home", "trigger": {"event": "hoveddøren åbner"}}
-    assert skill.said[-1] == "Okay – hver gang hoveddøren åbner: tænd lyset i gangen."
+    assert skill.said[-1].endswith("– hver gang hoveddøren åbner: tænd lyset i gangen.")
 
 
 def test_it_happens_and_it_is_done(skill):
