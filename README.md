@@ -56,7 +56,16 @@ For the small everyday things where an automation in Emkay Blocks or Home Assist
 - **Reminding and saying are the skill's own.** *"…remind her to take the dog out"* is said at the time – *"Sofie, remember to take the dog out"* – with no other skill involved ("her" is the person the source named). *"…tell me"* says what the source hands over – *"Tomorrow: paper and cardboard."*
 - **The time before something**: *"the evening before the bins are collected"*, *"an hour before Emil's football"* – read by the calendar ([ovos-skill-calendar#2](https://github.com/emkay-voice/ovos-skill-calendar/issues/2)), so the reminder moves when the bin collection does.
 
-The skill knows no devices or people. A **source** – the home ([ovos-skill-home#5](https://github.com/emkay-voice/ovos-skill-home/issues/5)), the network scanner ([ovos-PHAL-plugin-network-scanner#2](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner/issues/2)) – understands its part of the sentence and watches it. Nothing is polled by the rules: the sources tell when something changes.
+The skill knows no devices or people. A **source** understands its part of the sentence and watches it. Nothing is polled by the rules: the sources tell when something changes.
+
+| Source | Something happens | Conditions |
+| --- | --- | --- |
+| [ovos-skill-home](https://github.com/emkay-voice/ovos-skill-home) 0.1.4 | a door opens or closes, motion, a button, a light turns on or off, a temperature goes below or above a number | on / off, open / closed, below / above |
+| [ovos-skill-network-scanner](https://github.com/emkay-voice/ovos-skill-network-scanner) 0.1.3 | Sofie comes home or leaves, someone comes home | Sofie is (not) home, someone / nobody is home |
+| [ovos-skill-calendar](https://github.com/emkay-voice/ovos-skill-calendar) 0.1.3 | the evening before, an hour before, when it starts – the bins, Emil's football | – |
+| this skill | – | after 6 pm, in the evening, on weekdays |
+
+**Without a home** – no lamps, no hub – everything said for later still works for whatever Emkay can do already (*"read the news every weekday at 7"*, *"play the birthday song at 8"*), and so do reminders, the calendar and time conditions. A rule about Sofie coming home needs a device on the home network running the network scanner – a phone in a browser can't see the network.
 
 ## Hearing and seeing what's planned
 

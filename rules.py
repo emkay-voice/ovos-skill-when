@@ -244,9 +244,13 @@ def before_options(text, words):
     -> [(trigger, [conditions], action)], the trigger kept whole for its source."""
     t = " ".join((text or "").lower().replace(",", " , ").split())
     tokens = t.split()
-    before = {w.lower() for w in words.get("before", [])}
-    at = next((i for i, w in enumerate(tokens) if w in before), None)
-    if at is None or at == 0:
+    at = None
+    for phrase in sorted((w.lower() for w in words.get("before", [])), key=len, reverse=True):
+        m = re.search(rf"\s{re.escape(phrase)}\s", f" {t} ")
+        if m:
+            at = len(t[:m.start()].split())       # the token where "before" starts
+            break
+    if not at:
         return []
     for then in [","] + words["then"]:
         m = re.search(rf"\s{re.escape(then)}\s", f" {t} ")
