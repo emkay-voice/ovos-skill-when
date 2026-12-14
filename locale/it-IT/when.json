@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, ricorda: {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "Non so dove sono, quindi non so quando tramonta il sole. Imposta prima la posizione nelle impostazioni."
+  "no_place": "Non so dove sono, quindi non so quando tramonta il sole. Imposta prima la posizione nelle impostazioni.",
+  "examples": "Posso tenere d'occhio cose come: {list}.",
+  "only_time": "Per ora posso fare cose a un orario – come \"accendi la radio tra un'ora\" – ma qui non c'è niente che possa tenere d'occhio.",
+  "also_examples": "Posso tenere d'occhio cose come: {list}."
  },
  "words": {
   "it": [

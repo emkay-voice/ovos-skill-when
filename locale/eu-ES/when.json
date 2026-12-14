@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, gogoratu: {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "Ez dakit non nagoen, beraz ez dakit noiz sartzen den eguzkia. Ezarri lehenik kokapena ezarpenetan."
+  "no_place": "Ez dakit non nagoen, beraz ez dakit noiz sartzen den eguzkia. Ezarri lehenik kokapena ezarpenetan.",
+  "examples": "Gauza hauei begira egon naiteke: {list}.",
+  "only_time": "Oraingoz ordu jakin batean egin ditzaket gauzak – \"piztu irratia ordu batera\" bezala – baina hemen ez dago begira egoteko ezer.",
+  "also_examples": "Gauza hauei begira egon naiteke: {list}."
  },
  "words": {
   "it": [

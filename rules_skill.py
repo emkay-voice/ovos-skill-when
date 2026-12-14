@@ -37,11 +37,13 @@ class RulesMixin:
     def _init_rules(self):
         self._rule_jobs = {}     # token -> a rule being made
         self._checks = {}        # token -> a rule waiting for its conditions
+        self._describing = {}    # token -> "what can you wait for?" collecting examples
         for msg_type, handler in (("trigger.parse.response", self.handle_trigger_parsed),
                                   ("condition.parse.response", self.handle_condition_parsed),
                                   ("triggered", self.handle_triggered),
                                   ("condition.check.response", self.handle_condition_checked),
-                                  ("source.ready", self.handle_source_ready)):
+                                  ("source.ready", self.handle_source_ready),
+                                  ("sources.describe.response", self.handle_sources_described)):
             self.add_event(BUS + msg_type, handler)
 
     def _words(self, lang):
@@ -98,7 +100,9 @@ class RulesMixin:
             if job.get("sun_without_place"):
                 return self._say("no_place", lang)
             first = job["options"][0][0] if job["options"] else job["said"]
-            return self._say("no_source", lang, trigger=first)
+            self._say("no_source", lang, trigger=first)
+            # … and what it can keep an eye on instead
+            return self._describe(lang, "also_examples", job["message"])
         # the longest trigger a source read wins ("Sofie comes home", not "Sofie comes")
         best = max(usable, key=lambda a: len(job["options"][int(a.get("index", 0))][0]))
         trigger_text, conditions, action = job["options"][int(best.get("index", 0))]
@@ -313,3 +317,36 @@ class RulesMixin:
         if rule is not None:
             at = datetime.fromisoformat(message.data["at"]) if message.data.get("at") else self._now()
             self._sun_watch(rule, after=max(at, self._now()) + timedelta(minutes=1))
+
+    # -- "what can you wait for?": the sources introduce themselves ---------------------
+
+    @intent_handler("sources.intent")
+    def handle_sources(self, message):
+        self._describe(message.data.get("lang") or self.lang, "examples", message)
+
+    def _describe(self, lang, key, message=None):
+        """Ask every source for a few examples in `lang`; say one of each."""
+        token = uuid.uuid4().hex[:10]
+        own = self._words(lang).get("sun", {}).get("examples", []) if self._place() is not None else []
+        self._describing[token] = {"lang": lang, "key": key, "sources": [], "own": own}
+        msg = Message(BUS + "sources.describe", {"token": token, "lang": lang})
+        self.bus.emit(msg if message is None else Message(msg.msg_type, msg.data, self._context(message)))
+        self._later(SOURCE_WAIT, self._described, {"token": token}, f"describe-{token}")
+
+    def handle_sources_described(self, message):
+        job = self._describing.get(message.data.get("token"))
+        if job is not None and message.data.get("examples"):
+            job["sources"].append({"source": message.data.get("source"), "name": message.data.get("name"),
+                                   "examples": list(message.data["examples"])})
+
+    def _described(self, message):
+        job = self._describing.pop(message.data.get("token"), None)
+        if job is None:
+            return
+        examples = [s["examples"][0] for s in sorted(job["sources"], key=lambda s: str(s["source"]))]
+        examples += job["own"][:1]
+        if not examples:
+            if job["key"] == "examples":
+                self._say("only_time", job["lang"])
+            return
+        self._say(job["key"], job["lang"], list=self._join(examples, job["lang"]))

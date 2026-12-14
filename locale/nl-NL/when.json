@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, denk aan {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "Ik weet niet waar ik ben, dus ik weet niet wanneer de zon ondergaat. Stel eerst de locatie in bij de instellingen."
+  "no_place": "Ik weet niet waar ik ben, dus ik weet niet wanneer de zon ondergaat. Stel eerst de locatie in bij de instellingen.",
+  "examples": "Ik kan letten op dingen als: {list}.",
+  "only_time": "Op dit moment kan ik dingen op een tijdstip doen – zoals \"zet over een uur de radio aan\" – maar hier is niets waar ik op kan letten.",
+  "also_examples": "Ik kan letten op dingen als: {list}."
  },
  "words": {
   "it": [

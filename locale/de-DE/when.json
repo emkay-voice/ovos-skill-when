@@ -45,7 +45,10 @@
   "remind_of_named": "{name}, denk an {what}.",
   "tell_that": "{what}.",
   "tell_that_named": "{name}, {what}.",
-  "no_place": "Ich weiß nicht, wo ich bin, also weiß ich nicht, wann die Sonne untergeht. Stell zuerst den Ort in den Einstellungen ein."
+  "no_place": "Ich weiß nicht, wo ich bin, also weiß ich nicht, wann die Sonne untergeht. Stell zuerst den Ort in den Einstellungen ein.",
+  "examples": "Ich kann auf Dinge achten wie: {list}.",
+  "only_time": "Im Moment kann ich Dinge zu einer Zeit tun – wie \"mach in einer Stunde das Radio an\" – aber hier gibt es nichts, worauf ich achten kann.",
+  "also_examples": "Ich kann auf Dinge achten wie: {list}."
  },
  "words": {
   "it": [
