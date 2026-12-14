@@ -162,3 +162,14 @@ def test_catch_up_after_being_off(skill):
     skill.now = datetime(2026, 12, 17, 12, 0)         # back on much later: told as missed
     skill._catch_up()
     assert skill.said[-1].startswith("I was off, so I missed")
+
+
+def test_a_skill_may_ask_first(skill):
+    say(skill, "tænd lyset om en time")
+    answer_probe(skill, HOME)
+    token = sent(skill, "ovos.when.prepare")[-1].data["token"]
+    skill.bus.emit(Message("ovos.when.prepare.response", {"token": token, "wait": True}))
+    when, _, _ = skill.timers[f"prepare-{token}"]
+    assert (when - datetime.now()).total_seconds() > 20
+    skill.bus.emit(Message("ovos.when.prepare.response", {"token": token, "refuse": "Jeg kan ikke finde lyset."}))
+    assert skill.said[-1] == "Jeg kan ikke finde lyset." and not skill.plans.items

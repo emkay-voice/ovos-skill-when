@@ -72,6 +72,8 @@ INTENT_PIPELINES = ("padatious", "padacioso", "adapt", "m2v", "ocp", "model2vec"
 NOT_PROBED = ["converse", "stop", "fallback"]
 #: how long a skill has to prepare its command, and the core to answer
 PREPARE_WAIT = 1.5
+#: … and how long when it says it is asking the user first ({"wait": true})
+PREPARE_ASKING = 30
 PROBE_WAIT = 8
 #: "yes" to "cancel all plans?" is heard this long after the question
 CONFIRM_WINDOW = 30
@@ -281,6 +283,10 @@ class WhenSkill(RulesMixin, OVOSSkill):
         if not job or job["stage"] != "prepare":
             return
         self.cancel_scheduled_event(f"prepare-{token}")
+        if message.data.get("wait") and not any(message.data.get(k) for k in ("message", "describe", "refuse")):
+            # the skill asks the user something first ("the ceiling lamp or the floor lamp?")
+            self._later(PREPARE_ASKING, self._prepare_timeout, {"token": token}, f"prepare-{token}")
+            return
         plan = job["plan"]
         if message.data.get("refuse"):
             self._pending.pop(token, None)

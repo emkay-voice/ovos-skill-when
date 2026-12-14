@@ -89,6 +89,8 @@ On the bus:
 - `describe`: what you will do, in the user's language ("turn on the heat in the car"),
 - `refuse`: why it can't be planned, said to the user instead.
 
+Answer `{token, wait: true}` first if you ask the user something ("the ceiling lamp or the floor lamp?"): then you have 30 seconds.
+
 **Being a source.** To let rules watch something:
 
 | Message | Data | Answer |
