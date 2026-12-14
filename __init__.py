@@ -301,6 +301,8 @@ class WhenSkill(RulesMixin, OVOSSkill):
             plan.pop("replay", None)
         if message.data.get("describe"):
             plan["describe"] = message.data["describe"]
+        if message.data.get("quiet_if_empty"):
+            plan["quiet_if_empty"] = True
         self._finish(token)
 
     def _probe_timeout(self, message):
@@ -372,6 +374,7 @@ class WhenSkill(RulesMixin, OVOSSkill):
         if self._setting("say_before"):
             self._say("doing", lang, command=self._what(plan))
         context = {"source": self.skill_id, "lang": lang, "ovos_when_plan": plan["id"],
+                   "ovos_when": {"plan": plan["id"], "quiet_if_empty": bool(plan.get("quiet_if_empty"))},
                    "session": {"lang": lang}}
         if plan.get("message") and not plan.get("replay"):
             data = dict(plan["message"].get("data") or {})

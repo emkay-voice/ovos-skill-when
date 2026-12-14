@@ -20,7 +20,8 @@ import uuid
 from ovos_bus_client.message import Message
 from ovos_workshop.decorators import intent_handler
 
-from .rules import candidates, split_sentence, time_condition, time_holds
+from .rules import (before_options, candidates, own_action, own_line, split_sentence,
+                    time_condition, time_holds)
 
 BUS = "ovos.when."
 #: how long sources have to say they read a trigger or a condition, or answer a check
@@ -53,11 +54,15 @@ class RulesMixin:
         words = self._words(lang)
         split = split_sentence(utterance, words)
         if split is None:
-            return self._handover(utterance, message, lang, intent="rule.intent")
-        when_part, action_part, once = split
-        if any(f" {w} " in f" {when_part} " for w in words["or"]):
+            # "the evening before the bins are collected, tell me"
+            options, once, when_part = before_options(utterance, words), False, utterance
+            if not options:
+                return self._handover(utterance, message, lang, intent="rule.intent")
+        else:
+            when_part, action_part, once = split
+            options = candidates(when_part, action_part, words["and"])
+        if any(f" {w} " in f" {when_part.lower()} " for w in words["or"]):
             return self._say("too_much", lang)
-        options = candidates(when_part, action_part, words["and"])
         if not options:
             return self._say("no_what", lang)
         if any(len(conds) > MAX_CONDITIONS for _, conds, _ in options):
@@ -138,6 +143,12 @@ class RulesMixin:
         job = self._rule_jobs.pop(token)
         plan = {"said": job["said"], "command": job["action"], "lang": job["lang"], "kind": "rule",
                 "trigger": job["trigger"], "conditions": job["conditions"], "once": job["once"]}
+        own = own_action(job["action"], self._words(job["lang"]))
+        if own is not None:
+            # reminding and saying: done by this skill itself, no other skill to ask
+            plan["own"] = own
+            self._pending[token] = {"plan": plan, "message": job["message"], "reply": None, "stage": "own"}
+            return self._finish(token)
         self._probe(plan, job["message"], reply=None)
 
     # -- watching and doing ---------------------------------------------------------
@@ -163,11 +174,12 @@ class RulesMixin:
         now = self._now()
         if not all(time_holds(c, now) for c in rule["conditions"] if c["kind"] == "time"):
             return
+        happened = dict(message.data)
         asks = [c for c in rule["conditions"] if c["kind"] == "source"]
         if not asks:
-            return self._rule_fires(rule)
+            return self._rule_fires(rule, happened)
         token = uuid.uuid4().hex[:10]
-        self._checks[token] = {"rule_id": rule["id"], "left": len(asks), "ok": True}
+        self._checks[token] = {"rule_id": rule["id"], "left": len(asks), "ok": True, "happened": happened}
         for c in asks:
             self.bus.emit(Message(BUS + "condition.check",
                                   {"token": token, "source": c["source"], "condition": c["condition"]}))
@@ -185,14 +197,23 @@ class RulesMixin:
             self.cancel_scheduled_event(f"check-{token}")
             rule = self.plans.get(check["rule_id"])
             if check["ok"] and rule:
-                self._rule_fires(rule)
+                self._rule_fires(rule, check.get("happened") or {})
 
     def _checks_timeout(self, message):
         # a condition nobody answered for does not hold
         self._checks.pop(message.data.get("token"), None)
 
-    def _rule_fires(self, rule):
-        self._do(rule)
+    def _rule_fires(self, rule, happened=None):
+        happened = happened or {}
+        if rule.get("own"):
+            lang = rule.get("lang") or self.lang
+            key, values = own_line(rule["own"], happened, self._words(lang))
+            text = self._line(key, lang, **values).strip()
+            if text:
+                self.speak(text)
+            self.bus.emit(Message(BUS + "done", {"plan": self._row(rule)}))
+        else:
+            self._do(rule)
         if rule.get("once"):
             self._unwatch(rule)
             self.plans.remove(rule["id"])

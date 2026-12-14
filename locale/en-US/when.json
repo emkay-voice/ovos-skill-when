@@ -37,7 +37,14 @@
   "rule_once": "next time {trigger}",
   "no_source": "I can't keep an eye on that: {trigger}.",
   "no_condition": "I don't understand this part: {condition}.",
-  "too_much": "That's a bit much for me – shall we make it as blocks in Emkay Blocks?"
+  "too_much": "That's a bit much for me – shall we make it as blocks in Emkay Blocks?",
+  "said": "{text}",
+  "remind_to": "Remember to {what}.",
+  "remind_to_named": "{name}, remember to {what}.",
+  "remind_of": "Remember: {what}.",
+  "remind_of_named": "{name}, remember: {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name}, {what}."
  },
  "words": {
   "it": [
@@ -68,6 +75,51 @@
   ],
   "or": [
    "or"
+  ],
+  "say_it": [
+   "say it",
+   "tell me",
+   "let me know",
+   "tell me about it",
+   "say so",
+   "remind me",
+   "remind me of it"
+  ],
+  "me": [
+   "me"
+  ],
+  "remind_to": [
+   "remind me to {what}",
+   "remind {who} to {what}"
+  ],
+  "remind_of": [
+   "remind me of {what}",
+   "remind me about {what}",
+   "remind {who} of {what}",
+   "remind {who} about {what}"
+  ],
+  "tell_that": [
+   "tell {who} that {what}",
+   "tell {who} {what}"
+  ],
+  "pronouns": [
+   "her",
+   "him",
+   "them"
+  ],
+  "before": [
+   "before"
+  ],
+  "offsets": [
+   "the evening",
+   "the day",
+   "the morning",
+   "an hour",
+   "half an hour",
+   "a quarter of an hour",
+   "{n} minutes",
+   "{n} hours",
+   "{n} days"
   ]
  }
 }

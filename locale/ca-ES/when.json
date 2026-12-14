@@ -37,7 +37,14 @@
   "rule_once": "la propera vegada que {trigger}",
   "no_source": "No puc vigilar això: {trigger}.",
   "no_condition": "No entenc aquesta part: {condition}.",
-  "too_much": "Això és una mica massa per a mi – ho fem amb blocs a Emkay Blocks?"
+  "too_much": "Això és una mica massa per a mi – ho fem amb blocs a Emkay Blocks?",
+  "said": "{text}",
+  "remind_to": "Recorda {what}.",
+  "remind_to_named": "{name}, recorda {what}.",
+  "remind_of": "Recorda: {what}.",
+  "remind_of_named": "{name}, recorda: {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name}, {what}."
  },
  "words": {
   "it": [
@@ -66,6 +73,47 @@
   ],
   "or": [
    "o"
+  ],
+  "say_it": [
+   "digues-m'ho",
+   "avisa'm",
+   "digues-ho",
+   "recorda-m'ho"
+  ],
+  "me": [
+   "em",
+   "me"
+  ],
+  "remind_to": [
+   "recorda'm {what}",
+   "recorda a {who} {what}"
+  ],
+  "remind_of": [
+   "recorda'm lo de {what}",
+   "recorda a {who} lo de {what}"
+  ],
+  "tell_that": [
+   "digues a {who} que {what}"
+  ],
+  "pronouns": [
+   "ella",
+   "ell",
+   "ells"
+  ],
+  "before": [
+   "abans de"
+  ],
+  "offsets": [
+   "el vespre",
+   "la nit",
+   "el dia",
+   "el matí",
+   "una hora",
+   "mitja hora",
+   "un quart d'hora",
+   "{n} minuts",
+   "{n} hores",
+   "{n} dies"
   ]
  }
 }

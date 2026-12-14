@@ -4,3 +4,5 @@ så snart {trigger}
 {command} så snart {trigger}
 (næste gang|hver gang) {trigger}
 {command} (næste gang|hver gang) {trigger}
+(aftenen|dagen|morgenen|en time|en halv time|et kvarter|{n} minutter|{n} timer|{n} dage) (før|inden) {trigger} så {command}
+{command} (aftenen|dagen|morgenen|en time|en halv time|et kvarter|{n} minutter|{n} timer|{n} dage) (før|inden) {trigger}

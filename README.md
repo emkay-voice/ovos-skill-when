@@ -28,6 +28,8 @@ Say it now, have it done later. Anything the assistant can do when you ask, it c
 "when the front door opens then turn on the light in the hallway"
 "next time Sofie comes home remind her to take the dog out"
 "when the front door opens and it's after 6 pm then turn on the light"
+"the evening before the bins are collected, tell me"
+"an hour before Emil's football remind him to pack his bag"
 ```
 
 What you ask for is checked when you say it: "I can't do that – not later either" comes now, not at 7. Alarms, timers and reminders keep their own time, so "set an alarm at 7" simply goes to them.
@@ -51,6 +53,8 @@ For the small everyday things where an automation in Emkay Blocks or Home Assist
 - **Time conditions** – "after 6 pm", "in the evening", "on weekdays" – are read here with chronologia.
 - **"Not" is no operator**: "the light is off", "nobody is home" are states their source understands.
 - **No "or", no brackets, no chains.** If Emkay can't read a rule back in one sentence, it says so and suggests Emkay Blocks.
+- **Reminding and saying are the skill's own.** *"…remind her to take the dog out"* is said at the time – *"Sofie, remember to take the dog out"* – with no other skill involved ("her" is the person the source named). *"…tell me"* says what the source hands over – *"Tomorrow: paper and cardboard."*
+- **The time before something**: *"the evening before the bins are collected"*, *"an hour before Emil's football"* – read by the calendar ([ovos-skill-calendar#2](https://github.com/emkay-voice/ovos-skill-calendar/issues/2)), so the reminder moves when the bin collection does.
 
 The skill knows no devices or people. A **source** – the home ([ovos-skill-home#5](https://github.com/emkay-voice/ovos-skill-home/issues/5)), the network scanner ([ovos-PHAL-plugin-network-scanner#2](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner/issues/2)) – understands its part of the sentence and watches it. Nothing is polled by the rules: the sources tell when something changes.
 
@@ -87,7 +91,8 @@ On the bus:
 
 - `message`: `{type, data}` – what to send at the time instead of the matched intent,
 - `describe`: what you will do, in the user's language ("turn on the heat in the car"),
-- `refuse`: why it can't be planned, said to the user instead.
+- `refuse`: why it can't be planned, said to the user instead,
+- `quiet_if_empty`: true – for a plan that runs again and again ("every day at 5 pm tell me what's on tomorrow"); at the time the message's context carries `ovos_when: {quiet_if_empty: true}`, and the skill says nothing when it has nothing.
 
 Answer `{token, wait: true}` first if you ask the user something ("the ceiling lamp or the floor lamp?"): then you have 30 seconds.
 
@@ -98,7 +103,7 @@ Answer `{token, wait: true}` first if you ask the user something ("the ceiling l
 | `ovos.when.trigger.parse` | `{token, lang, candidates: [text, …]}` | `ovos.when.trigger.parse.response {token, source, index, trigger, describe}` for the candidate you read ("Sofie comes home") |
 | `ovos.when.condition.parse` | `{token, lang, text}` | `ovos.when.condition.parse.response {token, text, source, condition, describe}` |
 | `ovos.when.watch` / `ovos.when.unwatch` | `{rule_id, source, trigger?}` | start or stop watching |
-| `ovos.when.triggered` | `{rule_id}` | send it when it happens – on the change, not the state |
+| `ovos.when.triggered` | `{rule_id, name?, say?}` | send it when it happens – on the change, not the state. `name`: the person it is about ("remind **her**"); `say`: what *"tell me"* says |
 | `ovos.when.condition.check` | `{token, source, condition}` | `ovos.when.condition.check.response {token, ok}` |
 | `ovos.when.source.ready` | `{source}` | send it when you start, and you are told again what to watch |
 

@@ -37,7 +37,14 @@
   "rule_once": "da próxima vez que {trigger}",
   "no_source": "Não consigo vigiar isso: {trigger}.",
   "no_condition": "Não percebo esta parte: {condition}.",
-  "too_much": "Isso é um pouco demais para mim – fazemos isso com blocos no Emkay Blocks?"
+  "too_much": "Isso é um pouco demais para mim – fazemos isso com blocos no Emkay Blocks?",
+  "said": "{text}",
+  "remind_to": "Lembra-te de {what}.",
+  "remind_to_named": "{name}, lembra-te de {what}.",
+  "remind_of": "Lembra-te: {what}.",
+  "remind_of_named": "{name}, lembra-te: {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name}, {what}."
  },
  "words": {
   "it": [
@@ -67,6 +74,47 @@
   ],
   "or": [
    "ou"
+  ],
+  "say_it": [
+   "diz-me",
+   "avisa-me",
+   "diz isso",
+   "lembra-me disso"
+  ],
+  "me": [
+   "me"
+  ],
+  "remind_to": [
+   "lembra-me de {what}",
+   "lembra {who} de {what}"
+  ],
+  "remind_of": [
+   "lembra-me do {what}",
+   "lembra {who} do {what}"
+  ],
+  "tell_that": [
+   "diz à {who} que {what}",
+   "diz ao {who} que {what}"
+  ],
+  "pronouns": [
+   "ela",
+   "ele",
+   "eles"
+  ],
+  "before": [
+   "antes de"
+  ],
+  "offsets": [
+   "a véspera",
+   "a noite",
+   "o dia",
+   "a manhã",
+   "uma hora",
+   "meia hora",
+   "um quarto de hora",
+   "{n} minutos",
+   "{n} horas",
+   "{n} dias"
   ]
  }
 }

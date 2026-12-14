@@ -170,3 +170,91 @@ def time_holds(cond, now):
     if start <= end:
         return start <= clock < end
     return clock >= start or clock < end      # over midnight ("at night")
+
+
+# -- what the skill does itself: reminding and saying --------------------------------
+
+def _norm(text):
+    return " ".join((text or "").lower().replace(",", " ").split()).strip(" .!?")
+
+
+def _template(line):
+    parts = []
+    for w in line.lower().split():
+        if w == "{who}":
+            parts.append(r"(?P<who>\S+(?:\s\S+)?)")      # a name of one or two words
+        elif w == "{what}":
+            parts.append(r"(?P<what>.+)")
+        else:
+            parts.append(re.escape(w))
+    return re.compile("^" + r"\s+".join(parts) + "$")
+
+
+def own_action(text, words):
+    """The plain actions the skill does itself, so a rule needs no other skill:
+
+        "say it", "tell me"                          -> {"say": True}
+        "remind her to take the dog out"             -> {"remind": "take the dog out", "who": "her", "style": "remind_to"}
+        "remind me of the bins"                      -> {"remind": "the bins", "who": None, "style": "remind_of"}
+        "tell Sofie that dinner is ready"            -> {"remind": "dinner is ready", "who": "sofie", "style": "tell_that"}
+
+    None when it is something for another skill."""
+    t = _norm(text)
+    if t in {_norm(w) for w in words.get("say_it", [])}:
+        return {"say": True}
+    me = {_norm(w) for w in words.get("me", [])}
+    for style in ("remind_to", "remind_of", "tell_that"):
+        for line in sorted(words.get(style, []), key=len, reverse=True):
+            m = _template(line).match(t)
+            if m:
+                who = (m.groupdict().get("who") or "").strip() or None
+                if who in me:
+                    who = None
+                return {"remind": m.group("what").strip(), "who": who, "style": style}
+    return None
+
+
+def own_line(action, data, words):
+    """(say key, values) for an own action when the rule fires. `data` is what
+    the source sent with ovos.when.triggered: a person's "name", a ready "say"."""
+    if action.get("say"):
+        return ("said", {"text": data.get("say") or ""})
+    who = action.get("who")
+    if who and who in {_norm(w) for w in words.get("pronouns", [])}:
+        who = None
+        name = data.get("name")
+    else:
+        name = who
+    if name:
+        name = name[:1].upper() + name[1:]
+    style = action["style"]
+    key = {"remind_to": "remind_to", "remind_of": "remind_of", "tell_that": "tell_that"}[style]
+    return (key + ("_named" if name else ""), {"name": name or "", "what": action["remind"]})
+
+
+# -- "the evening before …" ---------------------------------------------------------------
+
+def before_options(text, words):
+    """Rules whose trigger is the time before something ("the evening before
+    the bins are collected"), which have no "when" word to start them:
+
+        "the evening before the bins are collected then tell me"
+        "tell me the evening before the bins are collected"
+
+    -> [(trigger, [conditions], action)], the trigger kept whole for its source."""
+    t = " ".join((text or "").lower().replace(",", " , ").split())
+    tokens = t.split()
+    before = {w.lower() for w in words.get("before", [])}
+    at = next((i for i, w in enumerate(tokens) if w in before), None)
+    if at is None or at == 0:
+        return []
+    for then in [","] + words["then"]:
+        m = re.search(rf"\s{re.escape(then)}\s", f" {t} ")
+        if m and m.start() > 0 and m.start() - 1 > len(" ".join(tokens[:at])):
+            when_part = t[:m.start() - 1].strip(" ,")
+            action = t[m.end() - 1:].strip(" ,")
+            pieces = _split_and(when_part, words["and"])
+            return [(pieces[0], pieces[1:], action)] if action else []
+    # action first: the offset is a few words before "before"
+    return [(" ".join(tokens[j:]).strip(" ,"), [], " ".join(tokens[:j]).strip(" ,"))
+            for j in range(max(1, at - 4), at)]

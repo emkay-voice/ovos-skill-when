@@ -3,3 +3,5 @@ cuando {trigger} entonces {command}
 en cuanto {trigger} {command}
 (la próxima vez que|cada vez que) {trigger}
 {command} (la próxima vez que|cada vez que) {trigger}
+(la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger} entonces {command}
+{command} (la tarde|la noche|el día|la mañana|una hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger}

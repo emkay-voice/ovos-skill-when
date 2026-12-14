@@ -3,3 +3,5 @@ cando {trigger} entón {command}
 en canto {trigger} {command}
 (a próxima vez que|cada vez que) {trigger}
 {command} (a próxima vez que|cada vez que) {trigger}
+(a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger} entón {command}
+{command} (a véspera|a noite|o día|a mañá|unha hora|media hora|un cuarto de hora|{n} minutos|{n} horas|{n} días) (antes de) {trigger}

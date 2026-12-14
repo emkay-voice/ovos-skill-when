@@ -3,3 +3,5 @@ als {trigger} dan {command}
 zodra {trigger} {command}
 (de volgende keer|elke keer) als {trigger}
 {command} (de volgende keer|elke keer) als {trigger}
+(de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) (voor|voordat) {trigger} dan {command}
+{command} (de avond|de dag|de ochtend|een uur|een half uur|een kwartier|{n} minuten|{n} uur|{n} dagen) (voor|voordat) {trigger}

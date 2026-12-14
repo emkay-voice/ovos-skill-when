@@ -37,7 +37,14 @@
   "rule_once": "de volgende keer als {trigger}",
   "no_source": "Daar kan ik niet op letten: {trigger}.",
   "no_condition": "Dit deel begrijp ik niet: {condition}.",
-  "too_much": "Dat wordt me wat te veel – zullen we het als blokken maken in Emkay Blocks?"
+  "too_much": "Dat wordt me wat te veel – zullen we het als blokken maken in Emkay Blocks?",
+  "said": "{text}",
+  "remind_to": "Denk eraan om {what}.",
+  "remind_to_named": "{name}, denk eraan om {what}.",
+  "remind_of": "Denk aan {what}.",
+  "remind_of_named": "{name}, denk aan {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name}, {what}."
  },
  "words": {
   "it": [
@@ -67,6 +74,48 @@
   ],
   "or": [
    "of"
+  ],
+  "say_it": [
+   "zeg het",
+   "laat het me weten",
+   "vertel het me",
+   "herinner me eraan"
+  ],
+  "me": [
+   "me",
+   "mij"
+  ],
+  "remind_to": [
+   "herinner me eraan om {what}",
+   "herinner {who} eraan om {what}"
+  ],
+  "remind_of": [
+   "herinner me aan {what}",
+   "herinner {who} aan {what}"
+  ],
+  "tell_that": [
+   "zeg tegen {who} dat {what}",
+   "vertel {who} dat {what}"
+  ],
+  "pronouns": [
+   "haar",
+   "hem",
+   "ze"
+  ],
+  "before": [
+   "voor",
+   "voordat"
+  ],
+  "offsets": [
+   "de avond",
+   "de dag",
+   "de ochtend",
+   "een uur",
+   "een half uur",
+   "een kwartier",
+   "{n} minuten",
+   "{n} uur",
+   "{n} dagen"
   ]
  }
 }

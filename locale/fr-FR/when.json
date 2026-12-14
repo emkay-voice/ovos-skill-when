@@ -37,7 +37,14 @@
   "rule_once": "la prochaine fois que {trigger}",
   "no_source": "Je ne peux pas surveiller ça : {trigger}.",
   "no_condition": "Je ne comprends pas cette partie : {condition}.",
-  "too_much": "C'est un peu trop pour moi – on le fait en blocs dans Emkay Blocks ?"
+  "too_much": "C'est un peu trop pour moi – on le fait en blocs dans Emkay Blocks ?",
+  "said": "{text}",
+  "remind_to": "N'oublie pas de {what}.",
+  "remind_to_named": "{name}, n'oublie pas de {what}.",
+  "remind_of": "N'oublie pas : {what}.",
+  "remind_of_named": "{name}, n'oublie pas : {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name}, {what}."
  },
  "words": {
   "it": [
@@ -70,6 +77,48 @@
   ],
   "or": [
    "ou"
+  ],
+  "say_it": [
+   "dis-le",
+   "dis-le-moi",
+   "préviens-moi",
+   "rappelle-le-moi"
+  ],
+  "me": [
+   "me",
+   "moi"
+  ],
+  "remind_to": [
+   "rappelle-moi de {what}",
+   "rappelle à {who} de {what}"
+  ],
+  "remind_of": [
+   "rappelle-moi {what}",
+   "rappelle à {who} {what}"
+  ],
+  "tell_that": [
+   "dis à {who} que {what}"
+  ],
+  "pronouns": [
+   "la",
+   "le",
+   "lui",
+   "leur"
+  ],
+  "before": [
+   "avant"
+  ],
+  "offsets": [
+   "la veille",
+   "le soir",
+   "le jour",
+   "le matin",
+   "une heure",
+   "une demi-heure",
+   "un quart d'heure",
+   "{n} minutes",
+   "{n} heures",
+   "{n} jours"
   ]
  }
 }

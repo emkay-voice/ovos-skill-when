@@ -37,7 +37,14 @@
   "rule_once": "nächstes Mal, wenn {trigger}",
   "no_source": "Darauf kann ich nicht achten: {trigger}.",
   "no_condition": "Diesen Teil verstehe ich nicht: {condition}.",
-  "too_much": "Das wird mir etwas zu viel – sollen wir es als Blöcke in Emkay Blocks bauen?"
+  "too_much": "Das wird mir etwas zu viel – sollen wir es als Blöcke in Emkay Blocks bauen?",
+  "said": "{text}",
+  "remind_to": "Denk daran, {what}.",
+  "remind_to_named": "{name}, denk daran, {what}.",
+  "remind_of": "Denk an {what}.",
+  "remind_of_named": "{name}, denk an {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name}, {what}."
  },
  "words": {
   "it": [
@@ -68,6 +75,45 @@
   ],
   "or": [
    "oder"
+  ],
+  "say_it": [
+   "sag es",
+   "sag bescheid",
+   "sag es mir",
+   "erinnere mich daran"
+  ],
+  "me": [
+   "mich"
+  ],
+  "remind_to": [
+   "erinnere mich daran {what}",
+   "erinnere {who} daran {what}"
+  ],
+  "remind_of": [
+   "erinnere mich an {what}",
+   "erinnere {who} an {what}"
+  ],
+  "tell_that": [
+   "sag {who} dass {what}"
+  ],
+  "pronouns": [
+   "sie",
+   "ihn"
+  ],
+  "before": [
+   "vor",
+   "bevor"
+  ],
+  "offsets": [
+   "am abend",
+   "am tag",
+   "am morgen",
+   "eine stunde",
+   "eine halbe stunde",
+   "eine viertelstunde",
+   "{n} minuten",
+   "{n} stunden",
+   "{n} tage"
   ]
  }
 }

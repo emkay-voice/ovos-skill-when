@@ -3,3 +3,5 @@ quan {trigger} llavors {command}
 tan aviat com {trigger} {command}
 (la propera vegada que|cada vegada que) {trigger}
 {command} (la propera vegada que|cada vegada que) {trigger}
+(el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) (abans de) {trigger} llavors {command}
+{command} (el vespre|la nit|el dia|el matí|una hora|mitja hora|un quart d'hora|{n} minuts|{n} hores|{n} dies) (abans de) {trigger}

@@ -6,3 +6,5 @@ whenever {trigger} {command}
 (next time|every time) {trigger}
 {command} (next time|every time) {trigger}
 as soon as {trigger} then {command}
+(the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) (before) {trigger} then {command}
+{command} (the evening|the day|the morning|an hour|half an hour|a quarter of an hour|{n} minutes|{n} hours|{n} days) (before) {trigger}

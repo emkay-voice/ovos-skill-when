@@ -3,3 +3,5 @@ wenn {trigger} dann {command}
 sobald {trigger} {command}
 (nächstes mal|jedes mal) wenn {trigger}
 {command} (nächstes mal|jedes mal) wenn {trigger}
+(am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) (vor|bevor) {trigger} dann {command}
+{command} (am abend|am tag|am morgen|eine stunde|eine halbe stunde|eine viertelstunde|{n} minuten|{n} stunden|{n} tage) (vor|bevor) {trigger}

@@ -37,7 +37,14 @@
   "rule_once": "neste gang {trigger}",
   "no_source": "Det kan jeg ikke holde øye med: {trigger}.",
   "no_condition": "Den delen forstår jeg ikke: {condition}.",
-  "too_much": "Det blir litt mye for meg – skal vi lage det som blokker i Emkay Blocks?"
+  "too_much": "Det blir litt mye for meg – skal vi lage det som blokker i Emkay Blocks?",
+  "said": "{text}",
+  "remind_to": "Husk å {what}.",
+  "remind_to_named": "{name} – husk å {what}.",
+  "remind_of": "Husk: {what}.",
+  "remind_of_named": "{name} – husk: {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name} – {what}."
  },
  "words": {
   "it": [
@@ -66,6 +73,47 @@
   ],
   "or": [
    "eller"
+  ],
+  "say_it": [
+   "si det",
+   "si fra",
+   "fortell meg det",
+   "minn meg på det"
+  ],
+  "me": [
+   "meg"
+  ],
+  "remind_to": [
+   "minn meg på å {what}",
+   "minn {who} på å {what}"
+  ],
+  "remind_of": [
+   "minn meg på {what}",
+   "minn {who} på {what}"
+  ],
+  "tell_that": [
+   "si til {who} at {what}",
+   "fortell {who} at {what}"
+  ],
+  "pronouns": [
+   "henne",
+   "ham",
+   "dem"
+  ],
+  "before": [
+   "før",
+   "innen"
+  ],
+  "offsets": [
+   "kvelden",
+   "dagen",
+   "morgenen",
+   "en time",
+   "en halvtime",
+   "et kvarter",
+   "{n} minutter",
+   "{n} timer",
+   "{n} dager"
   ]
  }
 }

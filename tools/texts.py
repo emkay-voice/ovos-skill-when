@@ -255,6 +255,11 @@ def main():
     for lang, (rule_say, rule_words, rule_intent) in texts_rules.RULES.items():
         texts[lang] = {"say": {**texts[lang]["say"], **rule_say}, "words": {**texts[lang]["words"], **rule_words}}
         intents[lang] = {**intents[lang], "rule": rule_intent}
+    import texts_own
+    for lang, (own_say, own_words) in texts_own.OWN.items():
+        texts[lang] = {"say": {**texts[lang]["say"], **own_say}, "words": {**texts[lang]["words"], **own_words}}
+        intents[lang] = {**intents[lang],
+                         "rule": intents[lang]["rule"] + texts_own.before_lines(own_words, texts[lang]["words"]["then"])}
     import durations
     for lang in intents:
         intents[lang] = {**intents[lang], "plan": durations.expand(lang, intents[lang]["plan"])}

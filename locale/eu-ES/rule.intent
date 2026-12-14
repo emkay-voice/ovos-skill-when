@@ -1,3 +1,5 @@
 (hurrengo aldian|aldi bakoitzean) {trigger}
 {command} (hurrengo aldian|aldi bakoitzean) {trigger}
 {trigger} bezain laster {command}
+(aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) (aurretik|lehen) {trigger} orduan {command}
+{command} (aurreko arratsaldean|aurreko egunean|goizean|ordu bat|ordu erdi|{n} minutu|{n} ordu|{n} egun) (aurretik|lehen) {trigger}

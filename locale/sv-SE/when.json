@@ -37,7 +37,14 @@
   "rule_once": "nästa gång {trigger}",
   "no_source": "Det kan jag inte hålla koll på: {trigger}.",
   "no_condition": "Den delen förstår jag inte: {condition}.",
-  "too_much": "Det blir lite mycket för mig – ska vi göra det som block i Emkay Blocks?"
+  "too_much": "Det blir lite mycket för mig – ska vi göra det som block i Emkay Blocks?",
+  "said": "{text}",
+  "remind_to": "Kom ihåg att {what}.",
+  "remind_to_named": "{name} – kom ihåg att {what}.",
+  "remind_of": "Kom ihåg: {what}.",
+  "remind_of_named": "{name} – kom ihåg: {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name} – {what}."
  },
  "words": {
   "it": [
@@ -65,6 +72,47 @@
   ],
   "or": [
    "eller"
+  ],
+  "say_it": [
+   "säg det",
+   "säg till",
+   "berätta det",
+   "påminn mig om det"
+  ],
+  "me": [
+   "mig"
+  ],
+  "remind_to": [
+   "påminn mig om att {what}",
+   "påminn {who} om att {what}"
+  ],
+  "remind_of": [
+   "påminn mig om {what}",
+   "påminn {who} om {what}"
+  ],
+  "tell_that": [
+   "säg till {who} att {what}",
+   "berätta för {who} att {what}"
+  ],
+  "pronouns": [
+   "henne",
+   "honom",
+   "dem"
+  ],
+  "before": [
+   "före",
+   "innan"
+  ],
+  "offsets": [
+   "kvällen",
+   "dagen",
+   "morgonen",
+   "en timme",
+   "en halvtimme",
+   "en kvart",
+   "{n} minuter",
+   "{n} timmar",
+   "{n} dagar"
   ]
  }
 }

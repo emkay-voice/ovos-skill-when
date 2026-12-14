@@ -164,3 +164,71 @@ def test_a_restarted_source_is_told_again(skill):
     before = len(sent(skill, "ovos.when.watch"))
     skill.bus.emit(Message("ovos.when.source.ready", {"source": "home"}))
     assert len(sent(skill, "ovos.when.watch")) == before + 1
+
+
+# -- what the skill does itself, and "the evening before …" ----------------------------
+
+from ovos_skill_when.rules import before_options, own_action, own_line  # noqa: E402
+
+
+def test_own_actions_are_read():
+    assert own_action("mind hende om at gå tur med hunden", DA) == \
+        {"remind": "gå tur med hunden", "who": "hende", "style": "remind_to"}
+    assert own_action("mind mig om at tage skraldespanden ud", DA) == \
+        {"remind": "tage skraldespanden ud", "who": None, "style": "remind_to"}
+    assert own_action("sig det", DA) == {"say": True}
+    assert own_action("tell Sofie that dinner is ready", EN)["style"] == "tell_that"
+    assert own_action("turn on the light in the hallway", EN) is None
+
+
+def test_her_is_the_person_the_source_named():
+    key, values = own_line({"remind": "gå tur med hunden", "who": "hende", "style": "remind_to"},
+                           {"name": "Sofie"}, DA)
+    assert (key, values) == ("remind_to_named", {"name": "Sofie", "what": "gå tur med hunden"})
+    key, values = own_line({"say": True}, {"say": "I morgen: papir og pap."}, DA)
+    assert values["text"] == "I morgen: papir og pap."
+
+
+def test_the_evening_before():
+    assert before_options("aftenen før affaldet hentes så sig det", DA) == \
+        [("aftenen før affaldet hentes", [], "sig det")]
+    options = before_options("sig det aftenen før affaldet hentes", DA)
+    assert ("aftenen før affaldet hentes", [], "sig det") in options
+    assert before_options("vask hænderne", DA) == []
+
+
+def test_mind_her_when_she_comes_home(skill):
+    skill._test_lang = "da-DK"
+    skill.handle_rule(Message("rule.intent", {"utterance": "når Sofie kommer hjem så mind hende om at gå tur med hunden",
+                                              "lang": "da-DK"}))
+    source_answers(skill, {"sofie kommer hjem"})
+    assert not sent(skill, "intent.service.intent.get")          # no other skill is asked
+    rule = skill.plans.rules()[-1]
+    assert rule["own"]["remind"] == "gå tur med hunden"
+    skill.bus.emit(Message("ovos.when.triggered", {"rule_id": rule["id"], "name": "Sofie"}))
+    assert skill.said[-1] == "Sofie – husk at gå tur med hunden."
+
+
+def test_the_bins_the_evening_before(skill):
+    skill._test_lang = "da-DK"
+    skill.handle_rule(Message("rule.intent", {"utterance": "aftenen før affaldet hentes så sig det", "lang": "da-DK"}))
+    source_answers(skill, {"aftenen før affaldet hentes"}, source="calendar")
+    rule = skill.plans.rules()[-1]
+    assert rule["trigger"]["source"] == "calendar" and rule["own"] == {"say": True}
+    skill.bus.emit(Message("ovos.when.triggered", {"rule_id": rule["id"], "say": "I morgen: papir og pap."}))
+    assert skill.said[-1] == "I morgen: papir og pap."
+
+
+def test_a_skill_may_ask_to_be_quiet_when_empty(skill):
+    from conftest import answer_probe as probe
+    skill._test_lang = "da-DK"
+    skill.handle_plan(Message("plan.intent", {"utterance": "fortæl mig hvad vi skal i morgen hver dag kl 17",
+                                              "lang": "da-DK"}))
+    probe(skill, {"intent_name": "ovos-skill-calendar.emkay-voice:agenda.intent", "intent_service": "padatious",
+                  "skill_id": "ovos-skill-calendar.emkay-voice"})
+    token = sent(skill, "ovos.when.prepare")[-1].data["token"]
+    skill.bus.emit(Message("ovos.when.prepare.response", {"token": token, "quiet_if_empty": True}))
+    plan = list(skill.plans.items.values())[-1]
+    fire(skill, f"run-{plan['id']}")
+    ran = sent(skill, "ovos-skill-calendar.emkay-voice:agenda.intent")[-1]
+    assert ran.context["ovos_when"]["quiet_if_empty"] is True

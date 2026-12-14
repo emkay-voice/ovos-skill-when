@@ -37,7 +37,14 @@
   "rule_once": "hurrengo aldian: {trigger}",
   "no_source": "Ezin dut hori zaindu: {trigger}.",
   "no_condition": "Zati hau ez dut ulertzen: {condition}.",
-  "too_much": "Hori gehiegi da niretzat – blokeekin egingo dugu Emkay Blocks-en?"
+  "too_much": "Hori gehiegi da niretzat – blokeekin egingo dugu Emkay Blocks-en?",
+  "said": "{text}",
+  "remind_to": "Gogoratu {what}.",
+  "remind_to_named": "{name}, gogoratu {what}.",
+  "remind_of": "Gogoratu: {what}.",
+  "remind_of_named": "{name}, gogoratu: {what}.",
+  "tell_that": "{what}.",
+  "tell_that_named": "{name}, {what}."
  },
  "words": {
   "it": [
@@ -64,6 +71,43 @@
   ],
   "or": [
    "edo"
+  ],
+  "say_it": [
+   "esadazu",
+   "abisatu",
+   "esan",
+   "gogorarazi"
+  ],
+  "me": [
+   "niri"
+  ],
+  "remind_to": [
+   "gogorarazi {what}",
+   "gogorarazi {who} {what}"
+  ],
+  "remind_of": [
+   "gogoratu {what}"
+  ],
+  "tell_that": [
+   "esan {who} {what}"
+  ],
+  "pronouns": [
+   "hari",
+   "berari"
+  ],
+  "before": [
+   "aurretik",
+   "lehen"
+  ],
+  "offsets": [
+   "aurreko arratsaldean",
+   "aurreko egunean",
+   "goizean",
+   "ordu bat",
+   "ordu erdi",
+   "{n} minutu",
+   "{n} ordu",
+   "{n} egun"
   ]
  }
 }

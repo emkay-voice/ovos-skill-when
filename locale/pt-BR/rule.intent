@@ -3,3 +3,5 @@ quando {trigger} então {command}
 assim que {trigger} {command}
 (da próxima vez que|sempre que|toda vez que) {trigger}
 {command} (da próxima vez que|sempre que|toda vez que) {trigger}
+(a véspera|a noite|o dia|a manhã|uma hora|meia hora|quinze minutos|{n} minutos|{n} horas|{n} dias) (antes de) {trigger} então {command}
+{command} (a véspera|a noite|o dia|a manhã|uma hora|meia hora|quinze minutos|{n} minutos|{n} horas|{n} dias) (antes de) {trigger}
