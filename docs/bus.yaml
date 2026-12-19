@@ -1,0 +1,82 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  intent.service.intent.get:
+    when: asks OVOS which skill would take a plan's command
+    data: '{exclude_pipeline, lang, utterance}'
+  ovos.when.changed:
+    when: the plans changed
+    data: '{plans}'
+  ovos.when.condition.check:
+    when: asks a source whether a rule's condition holds now
+    data: '{token, source, condition}'
+  ovos.when.condition.parse:
+    when: asks the sources to read an "if …" part of a rule
+    data: '{token, lang, text}'
+  ovos.when.done:
+    when: a plan has run
+    data: '{plan, error?}'
+  ovos.when.failed:
+    when: a plan was missed or failed
+    data: '{plan, error?}'
+  ovos.when.prepare:
+    when: asks the skill that will answer a plan to prepare its command now (find the lamp, ask "which one?")
+    data: '{token, skill_id, utterance, lang, kind, message}'
+  ovos.when.sources.describe:
+    when: asks every source what it can watch
+    data: '{token, lang}'
+  ovos.when.trigger.parse:
+    when: asks the sources to read the "when …" part of a rule
+    data: '{token, lang, candidates: [text, …]}'
+  ovos.when.unwatch:
+    when: tells a source to stop watching for a rule's trigger
+    data: '{rule_id, source, trigger?}'
+  ovos.when.watch:
+    when: tells a source to start watching for a rule's trigger
+    data: '{rule_id, source, trigger?}'
+  prepare.response.response:
+    when: answers prepare.response
+    data: '{error, ok, text}'
+  recognizer_loop:utterance:
+    when: runs a plan's command, as if it was said
+    data: '{lang, utterances}'
+listens:
+  intent.service.intent.reply:
+    does: learns which skill would take a plan's command, without running it
+  ovos.when.add:
+    does: makes a plan from a sentence that says what and when ("turn off the lights at ten")
+    data: '{utterance, lang?} – what and when, as said'
+    reply: '{ok, plan, text} or {ok: false, error, text}'
+  ovos.when.cancel:
+    does: cancels a plan
+    data: '{id}'
+    reply: '{ok}'
+  ovos.when.condition.check.response:
+    does: a source's answer whether a rule's condition holds now
+  ovos.when.condition.parse.response:
+    does: a source read an "if …" part of a rule
+  ovos.when.list:
+    does: answers with the plans
+    reply: '{plans}'
+  ovos.when.plans:
+    does: 'control panel: the plans, for the page'
+  ovos.when.prepare.response:
+    does: takes the ready command the matched skill prepared for a plan
+  ovos.when.skip:
+    does: leaves out a plan's next run
+    data: '{id} – leave out the next run'
+    reply: '{ok}'
+  ovos.when.source.ready:
+    does: a source of events started – tells it again what to watch
+    data: '{source}'
+    reply: send it when you start, and you are told again what to watch
+  ovos.when.sources.describe.response:
+    does: what a source can watch, with examples, for "what can I say?"
+  ovos.when.trigger.parse.response:
+    does: a source read the "when …" part of a rule
+  ovos.when.triggered:
+    does: a source saw something happen that a rule waits for – runs the rule
+    data: '{rule_id, name?, say?}'
+    reply: 'send it when it happens – on the change, not the state. name: the person it is about ("remind **her**");
+      say: what *"tell me"* says'
