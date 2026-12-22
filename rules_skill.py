@@ -308,7 +308,7 @@ class RulesMixin:
         trig = rule["trigger"]["trigger"]
         when = sun.next_time(trig["event"], int(trig.get("offset", 0)), after or self._now(), *place)
         if when is not None:
-            self.schedule_event(self._sun_due, when, data={"rule_id": rule["id"], "at": when.isoformat()}, name=name)
+            self.schedule_event(self._sun_due, self._instant(when), data={"rule_id": rule["id"], "at": when.isoformat()}, name=name)
 
     def _sun_due(self, message):
         rule_id = message.data.get("rule_id")

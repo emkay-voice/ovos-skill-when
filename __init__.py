@@ -44,15 +44,16 @@ scheduler (`schedule_event`), which Emkay drives on its event loop.
 import random
 import re
 import uuid
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 from ovos_bus_client.message import Message
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
+from ovos_utils.time import get_config_tz, now_local
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills.converse import ConversationalSkill
 
-from . import screen
+from . import screen, sun
 from .plans import GRACE, Plans, iso, next_run, parse, due_since
 from .rules_skill import RulesMixin
 from .understand import understand, short
@@ -96,6 +97,7 @@ class WhenSkill(RulesMixin, ConversationalSkill):
     # -- start ------------------------------------------------------------------
 
     def initialize(self):
+        sun.zone = lambda: get_config_tz()
         self.plans = Plans(self.file_system.path, clock=self._now)
         self._pending = {}      # token -> a plan being made (probe / prepare)
         self._confirm = None    # {"until": datetime} while "cancel all?" waits
@@ -112,7 +114,16 @@ class WhenSkill(RulesMixin, ConversationalSkill):
         self._init_rules()
 
     def _now(self):
-        return datetime.now().replace(second=0, microsecond=0) if not hasattr(self, "_clock") else self._clock()
+        """The time where OVOS is (its location), as a clock on the wall shows it. The machine's own clock may be
+        another one: a container is on UTC, and "in an hour" would then be at once."""
+        if hasattr(self, "_clock"):
+            return self._clock()
+        return now_local().replace(second=0, microsecond=0, tzinfo=None)
+
+    @staticmethod
+    def _instant(when):
+        """A time on that clock as a point in time, for the scheduler."""
+        return when if when.tzinfo else when.replace(tzinfo=get_config_tz())
 
     def _setting(self, key):
         return self.settings.get(key, DEFAULTS[key])
@@ -382,7 +393,7 @@ class WhenSkill(RulesMixin, ConversationalSkill):
     # -- running a plan ---------------------------------------------------------
 
     def _later(self, seconds, handler, data, name):
-        self.schedule_event(handler, datetime.now() + timedelta(seconds=seconds), data=data, name=name)
+        self.schedule_event(handler, datetime.now(timezone.utc) + timedelta(seconds=seconds), data=data, name=name)
 
     def _schedule(self, plan, now=None):
         if plan["kind"] == "rule":
@@ -392,7 +403,7 @@ class WhenSkill(RulesMixin, ConversationalSkill):
         when = next_run(plan, now or self._now())
         if when is None:
             return None
-        self.schedule_event(self._run, when, data={"id": plan["id"], "at": iso(when)}, name=f"run-{plan['id']}")
+        self.schedule_event(self._run, self._instant(when), data={"id": plan["id"], "at": iso(when)}, name=f"run-{plan['id']}")
         return when
 
     def _run(self, message):

@@ -225,3 +225,17 @@ def test_said_to_the_device_itself(skill):
     assert "site_id" not in plan
     fire(skill, f"run-{plan['id']}")
     assert "session_id" not in sent(skill, HOME["intent_name"])[-1].context["session"]      # as before
+
+
+def test_the_clock_is_where_ovos_is(skill, monkeypatch):
+    """A container is on UTC while the house is in Copenhagen: "in an hour" is an hour from now, not at once."""
+    from datetime import timezone, timedelta
+    from dateutil.tz import gettz
+    import ovos_skill_when as when
+    monkeypatch.setattr(when, "get_config_tz", lambda: gettz("Asia/Tokyo"))
+    monkeypatch.setattr(when, "now_local", lambda: datetime.now(gettz("Asia/Tokyo")))
+    del skill._clock
+    skill.plans.clock = skill._now
+    plan = make(skill, "tænd for varmen i bilen om en time", HOME)
+    at = skill.instants[f"run-{plan['id']}"]
+    assert abs((at - datetime.now(timezone.utc)) - timedelta(hours=1)) < timedelta(minutes=2)

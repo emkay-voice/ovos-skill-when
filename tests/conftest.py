@@ -54,8 +54,16 @@ def skill():
     s.said = []
     s.speak = lambda text, *a, **k: s.said.append(text)
     s.timers = {}
-    s.schedule_event = lambda handler, when, data=None, name=None, **k: s.timers.__setitem__(
-        name, (when, handler, data))
+    # OVOS stands where the tests do; kept as the clock on the wall shows it
+    from dateutil.tz import gettz
+    import ovos_skill_when
+    ovos_skill_when.get_config_tz = lambda: gettz(os.environ["TZ"])
+    s.instants = {}
+
+    def schedule(handler, when, data=None, name=None, **k):
+        s.instants[name] = when
+        s.timers[name] = (when.astimezone(gettz(os.environ["TZ"])).replace(tzinfo=None) if when.tzinfo else when, handler, data)
+    s.schedule_event = schedule
     s.cancel_scheduled_event = lambda name: s.timers.pop(name, None)
     s.shown = []
     import ovos_skill_when.screen as screen

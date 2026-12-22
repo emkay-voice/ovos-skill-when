@@ -19,7 +19,7 @@ Sunrise and sunset are a calculation from where the device is – no home, no
 hub, no internet – so this source lives in the skill itself. The sunrise
 equation (as NOAA and Wikipedia give it) is good to about a minute, which is
 plenty for turning on a lamp. Times are local and naive, like the rest of the
-skill's (``datetime.fromtimestamp``).
+skill's (in ``zone``).
 
 The sun goes up and down at the official horizon (-0.833°); it gets dark and
 light at civil twilight (-6°), which is also what "it is dark" means.
@@ -32,6 +32,13 @@ from datetime import date, datetime, timedelta
 from typing import Optional
 
 SOURCE = "sun"
+
+
+def zone():
+    """The time zone the clock on the wall shows: the machine's, unless the skill says where OVOS is."""
+    return None
+
+
 #: how far below the horizon the sun's centre is, per event
 HORIZON = {"sunrise": -0.833, "sunset": -0.833, "dawn": -6.0, "dusk": -6.0}
 RISING = {"sunrise": True, "dawn": True, "sunset": False, "dusk": False}
@@ -75,7 +82,7 @@ def event_time(day: date, event: str, lat: float, lon: float) -> Optional[dateti
         return None
     w = math.degrees(math.acos(cos_w))
     jd = transit - w / 360.0 if RISING[event] else transit + w / 360.0
-    return datetime.fromtimestamp((jd - 2440587.5) * 86400.0).replace(microsecond=0)
+    return datetime.fromtimestamp((jd - 2440587.5) * 86400.0, zone()).replace(microsecond=0, tzinfo=None)
 
 
 def next_time(event: str, offset: int, after: datetime, lat: float, lon: float) -> Optional[datetime]:
