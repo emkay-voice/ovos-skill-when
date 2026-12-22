@@ -234,7 +234,7 @@ class RulesMixin:
             key, values = own_line(rule["own"], happened, self._words(lang))
             text = self._line(key, lang, **values).strip()
             if text:
-                self.speak(text)
+                self._tell(rule, text)
             self.bus.emit(Message(BUS + "done", {"plan": self._row(rule)}))
         else:
             self._do(rule)
