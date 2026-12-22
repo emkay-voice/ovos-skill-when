@@ -44,15 +44,16 @@ scheduler (`schedule_event`), which Emkay drives on its event loop.
 import random
 import re
 import uuid
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 from ovos_bus_client.message import Message
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
+from ovos_utils.time import get_config_tz, now_local
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills.converse import ConversationalSkill
 
-from . import screen
+from . import screen, sun
 from .plans import GRACE, Plans, iso, next_run, parse, due_since
 from .rules_skill import RulesMixin
 from .understand import understand, short
@@ -96,6 +97,7 @@ class WhenSkill(RulesMixin, ConversationalSkill):
     # -- start ------------------------------------------------------------------
 
     def initialize(self):
+        sun.zone = lambda: get_config_tz()
         self.plans = Plans(self.file_system.path, clock=self._now)
         self._pending = {}      # token -> a plan being made (probe / prepare)
         self._confirm = None    # {"until": datetime} while "cancel all?" waits
@@ -112,7 +114,16 @@ class WhenSkill(RulesMixin, ConversationalSkill):
         self._init_rules()
 
     def _now(self):
-        return datetime.now().replace(second=0, microsecond=0) if not hasattr(self, "_clock") else self._clock()
+        """The time where OVOS is (its location), as a clock on the wall shows it. The machine's own clock may be
+        another one: a container is on UTC, and "in an hour" would then be at once."""
+        if hasattr(self, "_clock"):
+            return self._clock()
+        return now_local().replace(second=0, microsecond=0, tzinfo=None)
+
+    @staticmethod
+    def _instant(when):
+        """A time on that clock as a point in time, for the scheduler."""
+        return when if when.tzinfo else when.replace(tzinfo=get_config_tz())
 
     def _setting(self, key):
         return self.settings.get(key, DEFAULTS[key])
@@ -321,8 +332,36 @@ class WhenSkill(RulesMixin, ConversationalSkill):
         if job and job["stage"] == "prepare":
             self._finish(token)
 
+    @staticmethod
+    def _site(message):
+        """Where it was said, when that was another device (a satellite): its own site, which stays when its
+        session is long gone. None for this device itself, the "default" session."""
+        session = (message.context or {}).get("session") if message is not None else None
+        if not isinstance(session, dict) or session.get("session_id", "default") == "default":
+            return None
+        site = session.get("site_id")
+        return site if site and site != "unknown" else None
+
+    def _there(self, plan, **session):
+        """The session for what is done or said at the time: the place it was asked for in, so "the light" is
+        that room's, and a house with several devices knows which one to say it on."""
+        # a session of its own: one without an id is taken for this device's, and loses the site
+        site = {"session_id": f"when-{plan['id']}", "site_id": plan["site_id"]} if plan.get("site_id") else {}
+        return {"lang": plan.get("lang") or self.lang, **site, **session}
+
+    def _tell(self, plan, text):
+        """Say something about a plan, where it was asked for."""
+        self._speak_for(Message(BUS + "run", {}, {"source": self.skill_id, "session": self._there(plan)}), text)
+
+    def _speak_for(self, message, text):
+        """speak() takes its context from the message among its callers' arguments: this one."""
+        self.speak(text)
+
     def _finish(self, token):
         job = self._pending.pop(token)
+        site = self._site(job["message"])
+        if site:
+            job["plan"]["site_id"] = site
         plan = self.plans.add(job["plan"])
         self._last_id = plan["id"]
         self._schedule(plan)
@@ -354,7 +393,7 @@ class WhenSkill(RulesMixin, ConversationalSkill):
     # -- running a plan ---------------------------------------------------------
 
     def _later(self, seconds, handler, data, name):
-        self.schedule_event(handler, datetime.now() + timedelta(seconds=seconds), data=data, name=name)
+        self.schedule_event(handler, datetime.now(timezone.utc) + timedelta(seconds=seconds), data=data, name=name)
 
     def _schedule(self, plan, now=None):
         if plan["kind"] == "rule":
@@ -364,7 +403,7 @@ class WhenSkill(RulesMixin, ConversationalSkill):
         when = next_run(plan, now or self._now())
         if when is None:
             return None
-        self.schedule_event(self._run, when, data={"id": plan["id"], "at": iso(when)}, name=f"run-{plan['id']}")
+        self.schedule_event(self._run, self._instant(when), data={"id": plan["id"], "at": iso(when)}, name=f"run-{plan['id']}")
         return when
 
     def _run(self, message):
@@ -377,10 +416,10 @@ class WhenSkill(RulesMixin, ConversationalSkill):
     def _do(self, plan):
         lang = plan.get("lang") or self.lang
         if self._setting("say_before"):
-            self._say("doing", lang, command=self._what(plan))
+            self._tell(plan, self._line("doing", lang, command=self._what(plan)))
         context = {"source": self.skill_id, "lang": lang, "ovos_when_plan": plan["id"],
                    "ovos_when": {"plan": plan["id"], "quiet_if_empty": bool(plan.get("quiet_if_empty"))},
-                   "session": {"lang": lang}}
+                   "session": self._there(plan)}
         if plan.get("message") and not plan.get("replay"):
             data = dict(plan["message"].get("data") or {})
             data.setdefault("lang", lang)
@@ -391,8 +430,7 @@ class WhenSkill(RulesMixin, ConversationalSkill):
         else:
             self.bus.emit(Message("recognizer_loop:utterance",
                                   {"utterances": [plan["command"]], "lang": lang},
-                                  {**context, "session": {"lang": lang,
-                                                          "blacklisted_skills": [self.skill_id]}}))
+                                  {**context, "session": self._there(plan, blacklisted_skills=[self.skill_id])}))
         self.bus.emit(Message(BUS + "done", {"plan": self._row(plan)}))
         if self._setting("show"):
             screen.show_done(self, self._what(plan))
@@ -428,9 +466,10 @@ class WhenSkill(RulesMixin, ConversationalSkill):
                     continue
             if plan["id"] in self.plans.items:
                 self._schedule(plan, now)
-        if missed:
-            lang = missed[0].get("lang") or self.lang
-            self._say("missed", lang, commands=self._join([self._what(p) for p in missed], lang))
+        for site in dict.fromkeys(p.get("site_id") for p in missed):
+            there = [p for p in missed if p.get("site_id") == site]
+            lang = there[0].get("lang") or self.lang
+            self._tell(there[0], self._line("missed", lang, commands=self._join([self._what(p) for p in there], lang)))
 
     # -- hearing and seeing what's planned -------------------------------------
 

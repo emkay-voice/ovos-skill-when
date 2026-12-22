@@ -198,3 +198,44 @@ def test_ovos_core_is_told(skill):
     assert asked("ja") is True
     assert asked("hvad er klokken") is False
     assert asked("ja") is False          # the question was over: nothing is cancelled by a later yes
+
+
+def test_where_it_was_said(skill):
+    """In a house with several devices: done and said where it was asked for, long after the session is gone."""
+    from ovos_workshop.skills import OVOSSkill
+    kitchen = {"source": "Kitchen::abc", "session": {"session_id": "abc", "site_id": "emkay-kitchen", "lang": "en-US"}}
+    skill.settings["say_before"] = True
+    skill._test_lang = "en-US"
+    skill.handle_plan(Message("plan.intent", {"utterance": "turn on the heat in an hour", "lang": "en-US"}, kitchen))
+    answer_probe(skill, HOME)
+    fire(skill, next(n for n in skill.timers if n.startswith("prepare-")))
+    plan = list(skill.plans.items.values())[-1]
+    assert plan["site_id"] == "emkay-kitchen"
+    skill.speak = lambda text: OVOSSkill.speak(skill, text)
+    fire(skill, f"run-{plan['id']}")
+    done = sent(skill, HOME["intent_name"])[-1]
+    assert done.context["session"]["site_id"] == "emkay-kitchen"
+    assert done.context["session"]["session_id"] not in ("abc", "default")
+    said = (sent(skill, "speak") + sent(skill, "ovos.utterance.speak"))[-1]     # its name differs with the workshop
+    assert said.context["session"]["site_id"] == "emkay-kitchen"
+
+
+def test_said_to_the_device_itself(skill):
+    plan = make(skill, "tænd for varmen i bilen om en time", HOME)
+    assert "site_id" not in plan
+    fire(skill, f"run-{plan['id']}")
+    assert "session_id" not in sent(skill, HOME["intent_name"])[-1].context["session"]      # as before
+
+
+def test_the_clock_is_where_ovos_is(skill, monkeypatch):
+    """A container is on UTC while the house is in Copenhagen: "in an hour" is an hour from now, not at once."""
+    from datetime import timezone, timedelta
+    from dateutil.tz import gettz
+    import ovos_skill_when as when
+    monkeypatch.setattr(when, "get_config_tz", lambda: gettz("Asia/Tokyo"))
+    monkeypatch.setattr(when, "now_local", lambda: datetime.now(gettz("Asia/Tokyo")))
+    del skill._clock
+    skill.plans.clock = skill._now
+    plan = make(skill, "tænd for varmen i bilen om en time", HOME)
+    at = skill.instants[f"run-{plan['id']}"]
+    assert abs((at - datetime.now(timezone.utc)) - timedelta(hours=1)) < timedelta(minutes=2)
