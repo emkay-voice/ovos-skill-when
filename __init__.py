@@ -50,7 +50,7 @@ from ovos_bus_client.message import Message
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler
-from ovos_workshop.skills import OVOSSkill
+from ovos_workshop.skills.converse import ConversationalSkill
 
 from . import screen
 from .plans import GRACE, Plans, iso, next_run, parse, due_since
@@ -84,7 +84,7 @@ def words(text):
     return {w for w in WORD.findall((text or "").lower()) if len(w) > 1}
 
 
-class WhenSkill(RulesMixin, OVOSSkill):
+class WhenSkill(RulesMixin, ConversationalSkill):
 
     @classproperty
     def runtime_requirements(self):
@@ -534,6 +534,17 @@ class WhenSkill(RulesMixin, OVOSSkill):
             return
         self._confirm = {"until": datetime.now() + timedelta(seconds=CONFIRM_WINDOW), "lang": lang}
         self.speak(self._line("confirm_all", lang, count=count), expect_response=True)
+
+    def can_converse(self, message=None):
+        """Only a yes or a no to "cancel all of them?". Anything else is for others, and the question is over."""
+        if not self._confirm or message is None:
+            return False
+        said = (message.data.get("utterances") or [""])[0]
+        lang = self._confirm["lang"]
+        if datetime.now() <= self._confirm["until"] and any(self.voc_match(said, v, lang=lang) for v in ("yes", "no")):
+            return True
+        self._confirm = None
+        return False
 
     def converse(self, message=None):
         if not self._confirm or datetime.now() > self._confirm["until"]:
