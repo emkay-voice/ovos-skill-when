@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-when"
-version = "0.1.0a8"
+version = "0.1.0a9"
 description = "Say it now, have it done when you want: anything you can ask, at 7, every weekday or when something happens - and hear and see what's planned. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Home Automation",
 ]
 dependencies = [
-    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-workshop>=5.0.0,<10.0.0",
     "ovos-date-parser>=0.45.0a1",
     "chronologia>=0.62.8a1",
 ]

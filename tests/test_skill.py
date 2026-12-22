@@ -173,3 +173,19 @@ def test_a_skill_may_ask_first(skill):
     assert (when - datetime.now()).total_seconds() > 20
     skill.bus.emit(Message("ovos.when.prepare.response", {"token": token, "refuse": "Jeg kan ikke finde lyset."}))
     assert skill.said[-1] == "Jeg kan ikke finde lyset." and not skill.plans.items
+
+
+def test_ovos_core_is_told(skill):
+    """ovos-core gives a sentence only to a skill that says it wants it: a plain skill's answer is always no."""
+    make(skill, "tænd for varmen i bilen om en time", HOME)
+    say(skill, "aflys alle planer", intent="cancel_all.intent")
+
+    def asked(utterance):
+        skill.bus.emit(Message("ovos.converse.ping", {"utterances": [utterance], "lang": "da-DK"}, {"session": {
+            "session_id": "kitchen", "converse_handlers": [{"skill_id": skill.skill_id, "activated_at": 9e9}]}}))
+        return heard.pop()
+    heard = []
+    skill.bus.on("ovos.converse.pong", lambda m: heard.append((m if hasattr(m, "data") else Message.deserialize(m)).data["result"]))
+    assert asked("ja") is True
+    assert asked("hvad er klokken") is False
+    assert asked("ja") is False          # the question was over: nothing is cancelled by a later yes
