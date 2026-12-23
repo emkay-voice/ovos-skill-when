@@ -35,9 +35,6 @@ emits:
   ovos.when.watch:
     when: tells a source to start watching for a rule's trigger
     data: '{rule_id, source, trigger?}'
-  prepare.response.response:
-    when: answers prepare.response
-    data: '{error, ok, text}'
   recognizer_loop:utterance:
     when: runs a plan's command, as if it was said
     data: '{lang, utterances}'
