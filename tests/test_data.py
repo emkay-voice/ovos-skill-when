@@ -15,13 +15,11 @@ def fields(value):
     return [set(FIELD.findall(t)) for t in texts]
 
 
-def test_languages_are_emkays():
-    want = load(ROOT.parent / "design" / "languages.json") if (ROOT.parent / "design" / "languages.json").exists() \
-        else None
-    assert LANGS == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
-                     "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
-    if isinstance(want, list):
-        assert set(LANGS) == set(want)
+def test_emkays_languages_are_here():
+    assert set(LANGS) <= {p.name for p in (ROOT / "locale").iterdir() if p.is_dir()}
+    design = ROOT.parent / "design" / "languages.json"
+    if design.exists():
+        assert set(LANGS) == set(load(design)["languages"])
 
 
 def test_every_language_has_every_text():
